@@ -1,7 +1,7 @@
 ---
 title: "Ako prejsť na nové granule bez hnačky: plán na 2–3 týždne"
 slug: ako-spravne-prejst-na-nove-granule
-status: draft
+status: published
 id: F1
 category: "Problémy"
 priority: P1
@@ -10,7 +10,7 @@ author: marcela-glezgova
 hero: img/blog/ako-spravne-prejst-na-nove-granule/hero.webp
 hero_alt: "Zlatý retríver položil hlavu a labku na drevený kuchynský stôl a pozerá do objektívu. Na stole stoja dve misky: v modrej na kuchynskej váhe sú staré tmavohnedé granule, v zelenej nové svetlé trojuholníkové."
 hero_caption: "Pri prechode na nové granule pomáha hlavne trpezlivosť. Staré krmivo uberáš a nové pridávaš po malých krokoch. Ilustrácia vygenerovaná AI."
-published: 2026-11-18
+published: 2026-11-30
 updated: 2026-11-30
 tldr: >
   Na nové granule prechádzaj postupne 2–3 týždne. Nové krmivo primiešavaj do starého
@@ -23,6 +23,7 @@ key_points:
   - "Staré a nové granule miešaj podľa gramov, nie podľa odmerky."
   - "Najčastejšia chyba: držať sa kalendára. Ďalší krok urob, až keď má pes pevnú stolicu."
 changelog:
+  - "2026-11-30: Publikované po schválení redakciou a autorkou"
   - "2026-11-30: Podľa autorky: plán na 2–3 týždne (každý krok asi 3 dni), citlivé psy 4–6 týždňov, k veterinárovi pri hnačke dlhšej ako 1 deň"
   - "2026-11-24: Nové, realistickejšie fotky (ilustrácie vygenerované AI); hlavná fotka vygenerovaná nanovo"
   - "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"
