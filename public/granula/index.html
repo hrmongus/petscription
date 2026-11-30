@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,900&display=swap">
-<link rel="stylesheet" href="granula.css?v=20261126v">
+<link rel="stylesheet" href="granula.css?v=20261130">
 <style>
 /* ---------- hero: polovica text (Mlieko), polovica fotka na celú výšku ---------- */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:clamp(560px,calc(100vh - 150px),760px);border-bottom:0}
@@ -183,6 +183,7 @@
       </div>
       <dialog class="gd" id="gd" aria-labelledby="gd-h">
         <div class="gd-top">
+          <button type="button" class="gd-back" data-gd-close aria-label="Späť"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Späť</span></button>
           <button type="button" class="gd-x" data-gd-close aria-label="Zavrieť"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
           <span class="gd-tag">Bez rizika</span>
           <h2 class="display" id="gd-h">Garancia spokojného <span>psa</span> <i class="gd-fl"><svg viewBox="-52 -52 104 104" aria-hidden="true"><g fill="currentColor"><rect x="-50" y="-15" width="100" height="30" rx="15" transform="rotate(90)"/><rect x="-50" y="-15" width="100" height="30" rx="15" transform="rotate(30)"/><rect x="-50" y="-15" width="100" height="30" rx="15" transform="rotate(150)"/></g></svg></i></h2>
@@ -194,7 +195,6 @@
             <li><span class="gd-n">02</span><div><b>Nechutí mu? Pošli ho späť</b><p>Do 15 dní od doručenia vyplň formulár na webe. Vrecko v pôvodnom obale pošli poštou a pribaľ vytlačenú faktúru.</p></div></li>
             <li><span class="gd-n">03</span><div><b>Nový recept alebo peniaze späť</b><p>Keď vrecko príde, vyber si: pošleme iný recept zadarmo, alebo ti do 30 dní vrátime peniaze na kartu.</p></div></li>
           </ol>
-          <p class="gd-note"><span class="gd-g" aria-hidden="true">G!</span>Platí pre prvú objednávku, raz na domácnosť. Z vrecka môže chýbať najviac 15 denných dávok a musí v ňom ostať aspoň polovica. Poštovné a dopravu nevraciame.</p>
           <div class="gd-act"><a class="link-under" href="garancia.html">Celé podmienky garancie →</a><button type="button" class="btn btn-o" data-gd-close>Rozumiem →</button></div>
         </div>
       </dialog>

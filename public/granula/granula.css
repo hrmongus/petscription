@@ -515,9 +515,12 @@ section[id]{scroll-margin-top:96px}
 /* okno „Garancia spokojného psa“ (produktová sekcia) */
 .gd{width:min(760px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:0;border:2px solid var(--n);background:var(--m);color:var(--n);overflow:auto}
 .gd::backdrop{background:rgba(0,0,0,.55)}
-.gd-top{position:relative;background:var(--ml);border-bottom:2px solid var(--n);padding:40px 44px 32px;display:flex;flex-direction:column;gap:14px}
+.gd-top{position:relative;background:var(--ml);border-bottom:2px solid var(--n);padding:84px 44px 32px;display:flex;flex-direction:column;gap:14px}
 .gd-x{position:absolute;right:16px;top:16px;width:46px;height:46px;border:2px solid var(--n);background:var(--ml);color:var(--n);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
 .gd-x:hover{background:var(--n);color:var(--m)}
+/* späť vľavo hore (30. 11.): zavrie okno rovnako ako „Rozumiem“ a krížik */
+.gd-back{position:absolute;left:16px;top:16px;height:46px;display:inline-flex;align-items:center;gap:8px;padding:0 14px 0 12px;border:2px solid var(--n);background:var(--ml);color:var(--n);font:800 14px var(--font);text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+.gd-back:hover{background:var(--n);color:var(--m)}
 .gd-tag{align-self:flex-start;background:var(--k);color:var(--m);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px}
 .gd-top h2{font-size:clamp(28px,4.4vw,46px);line-height:1;padding-right:48px}
 .gd-top h2 span{color:var(--k)}
@@ -537,8 +540,9 @@ section[id]{scroll-margin-top:96px}
 .gd-act .link-under{color:var(--k);font-weight:800}
 @media (max-width:640px){
   .gd{width:100%;max-height:100dvh;height:100dvh;border:0}
-  .gd-top{padding:28px 16px 22px}
+  .gd-top{padding:74px 16px 22px}
   .gd-x{position:fixed;right:12px;top:12px;z-index:2}
+  .gd-back{position:fixed;left:12px;top:12px;z-index:2}
   .gd-body{padding:20px 16px 24px}
   .gd-steps li{gap:14px;padding:16px 0}
   .gd-steps b{font-size:16px}
