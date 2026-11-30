@@ -182,7 +182,7 @@
       if (t.value === "nic" && t.checked) boxes.forEach(function (b) { if (b !== t) b.checked = false; });
       if (t.value !== "nic" && t.checked) quiz.querySelector('input[value="nic"]').checked = false;
     }
-    // krok 7: „Na nič nie je alergický“ sa vylučuje s ostatnými
+    // krok 7: „Nič / Neviem“ sa vylučuje s ostatnými
     if (t.name === "allergies") {
       var al = quiz.querySelectorAll('input[name="allergies"]');
       if (t.value === "ziadne" && t.checked) al.forEach(function (b) { if (b !== t) b.checked = false; });
