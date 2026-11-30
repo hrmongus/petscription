@@ -148,7 +148,7 @@
   var sel = $("breed");
   function breedOf(id) { return E.BREEDS.filter(function (x) { return x.id === id; })[0]; }
   // vyhľadávanie plemena (breed-search.js, rovnaké ako v produktovej sekcii na úvodnej stránke)
-  var breedUI = GranulaBreedSearch($("breed-q").closest(".bs"), sel, { onPick: function () { state.breedSet = true; } }); // plemeno vybrané (aj kríženec): os Veľkosť granule sa odomkne
+  var breedUI = GranulaBreedSearch($("breed-q").closest(".bs"), sel, { onPick: function () { state.breedSet = true; }, isSet: function () { return !!state.breedSet; } }); // plemeno vybrané (aj kríženec): os Veľkosť granule sa odomkne
   function paintBreed() { breedUI.paint(); }
   var kg = $("kg"), kgOut = $("kg-out");
   function paintKg() {

@@ -1,7 +1,8 @@
 /* Granula — vyhľadávanie plemena (dotazník krok 2 aj produktová sekcia na úvodnej stránke).
    Pole s lupou, zoznam v skupinách (krížence, potom od najmenších), filtrovanie bez diakritiky,
    v prázdnom poli sa „píšu“ príklady. Hodnotu drží <select> (sel).
-   GranulaBreedSearch(wrap, sel, { onPick: function (breed) {}, emptyId: "krizenec-stredny" }) → { paint } */
+   GranulaBreedSearch(wrap, sel, { onPick: function (breed) {}, emptyId: "krizenec-stredny", isSet: function () {} }) → { paint }
+   isSet: plemeno zákazník naozaj vybral → v poli sa ukáže aj vtedy, keď je to predvolené emptyId (napr. stredný kríženec). */
 (function () {
   "use strict";
   var uid = 0;
@@ -23,7 +24,8 @@
     var bOpts = [], bActive = -1;
     function paint() {
       var b = breedOf(sel.value);
-      bq.value = b && sel.value !== EMPTY ? b.name : "";
+      var chosen = sel.value !== EMPTY || (opts.isSet && opts.isSet()); // vybraný stredný kríženec sa nesmie „stratiť“ (30. 11.)
+      bq.value = b && chosen ? b.name : "";
       wrap.classList.toggle("has-value", !!bq.value);
     }
     function render() {
@@ -63,7 +65,7 @@
       if (!blist.hidden) return;
       render(); blist.hidden = false; bq.setAttribute("aria-expanded", "true"); wrap.classList.add("is-open");
       var cur = blist.querySelector('[aria-selected="true"]');
-      if (cur && sel.value !== EMPTY) blist.scrollTop = cur.offsetTop - blist.clientHeight / 2;
+      if (cur && (sel.value !== EMPTY || (opts.isSet && opts.isSet()))) blist.scrollTop = cur.offsetTop - blist.clientHeight / 2;
     }
     function close() { blist.hidden = true; bq.setAttribute("aria-expanded", "false"); wrap.classList.remove("is-open"); setActive(-1); }
     function pick(b) {
