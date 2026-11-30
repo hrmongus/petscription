@@ -514,3 +514,4 @@ Celé prihlásenie s 2FA som neprešiel: vytvoriť testovací admin účet v pro
 - **Recenzie (30. 11.):** pás sa nezastavuje prejdením kurzorom, ale kliknutím (ďalšie kliknutie ho znova rozbehne, klávesnica Enter/medzerník). `reviews.js?v=20261130`, `granula.css?v=20261130b`.
 - **Porovnanie (30. 11.):** poznámka pod tlačidlom bez slova „lacné“: „Bežné granule = ilustrácia typického zloženia bežných granúl, nie konkrétna značka.“ (úvodná stránka aj výsledok dotazníka).
 - **Nadpis „Granula! znamená NULA…“ (30. 11.):** riadkovanie 1 → 1,28, logo už neprekrýva mäkčeň v „Čo“.
+- **Výsledok, „Ako kŕmiť prvé 2 týždne“ (30. 11.):** „Chudne“ → „Ak nechcene chudne“, „Priberá“ → „Ak nechcene priberá“; „264 g / deň“ sa na úzkom mobile nezalomí. `kviz.js?v=20261130b`.

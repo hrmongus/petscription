@@ -372,9 +372,9 @@
     $("r-allergy").hidden = !algs.length;
     $("r-allergy").textContent = algs.length ? "Bez alergénov: " + algs.map(function (a) { return a.label.toLowerCase(); }).join(", ") : "";
     renderSwap(r);
-    $("f-keep").textContent = r.dose.grams + " g";
-    $("f-up").textContent = Math.round(r.dose.grams * 1.1) + " g";
-    $("f-down").textContent = Math.round(r.dose.grams * 0.9) + " g";
+    $("f-keep").textContent = r.dose.grams + "\u00a0g";
+    $("f-up").textContent = Math.round(r.dose.grams * 1.1) + "\u00a0g";
+    $("f-down").textContent = Math.round(r.dose.grams * 0.9) + "\u00a0g";
 
     $("r-bags").innerHTML = r.bags.map(function (x) {
       return '<label class="ro"><input type="radio" name="bag" value="' + x.bag.id + '"' + (x.bag.id === state.bag ? " checked" : "") + ">" +
