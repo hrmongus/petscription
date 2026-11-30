@@ -7,7 +7,7 @@
   "use strict";
   var D = "img/porovnanie/";
   var DEFAULT = "jelen-kralik";
-  // bežné granule: ilustrácia typického zloženia lacných granúl z regálu
+  // bežné granule: ilustrácia typického zloženia bežných granúl (nie konkrétna značka)
   var BAD = [
     ["b-obilniny", "Obilniny", null, "pšenica, kukurica", 45],
     ["b-masove-produkty", "Mäsové vedľajšie produkty", "Mäsokostná múčka", "mäsokostná múčka", 15],
