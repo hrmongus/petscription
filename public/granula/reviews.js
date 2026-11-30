@@ -104,6 +104,12 @@
     var wraps = [].slice.call(document.querySelectorAll("[data-reviews]"));
     if (!wraps.length) return;
     wraps.forEach(render);
+    // pás sa zastaví kliknutím (nie prejdením kurzorom), ďalším kliknutím sa znova rozbehne; klávesnica: Enter / medzerník
+    wraps.forEach(function (w) {
+      var toggle = function () { w.classList.toggle("is-paused"); };
+      w.addEventListener("click", function (e) { if (!e.target.closest("a")) toggle(); });
+      w.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+    });
     var tm;
     window.addEventListener("resize", function () { clearTimeout(tm); tm = setTimeout(function () { wraps.forEach(render); }, 200); });
     // sekcia môže byť pri načítaní skrytá (výsledok konfigurátora): vykresliť, keď sa ukáže

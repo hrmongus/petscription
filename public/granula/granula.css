@@ -273,7 +273,7 @@ a.topbar-cta{display:inline-block;text-decoration:none}
 .rw-row.rw-b{animation-name:rw-right}
 @keyframes rw-left{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 6px))}}
 @keyframes rw-right{from{transform:translateX(calc(-50% - 6px))}to{transform:translateX(0)}}
-.rw-wrap:hover .rw-row,.rw-wrap:focus-within .rw-row{animation-play-state:paused}
+.rw-wrap{cursor:pointer}.rw-wrap.is-paused .rw-row{animation-play-state:paused} /* zastaví sa až kliknutím (30. 11.), nie prejdením kurzorom */
 .rw-c{flex:none;height:240px;border:2px solid var(--n);background:var(--ml)}
 .rw-ph{position:relative;width:240px;overflow:hidden}
 .rw-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
