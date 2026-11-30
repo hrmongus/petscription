@@ -11,9 +11,8 @@
 ## 2. Otvor Claude Code
 
 - Na claude.ai/code otvor novú session s repozitárom **hrmongus/petscription**.
-- Prvá správa (stačí raz za session):
-
-  > Pracuješ na blogu Granula. Prečítaj si content/blog/CLAUDE.md, content/blog/STYL.md a content/blog/NAVOD.md. Zmeny pushuj priamo na main.
+- Pokyny si Claude načíta sám. Stačí v prvej správe napísať, že ide o blog, napríklad: „Pracujeme na blogu, článok *…*“.
+- Keby sa správal, akoby pravidlá nepoznal, napíš: „Prečítaj si content/blog/HANDOVER.md a riaď sa ním.“
 
 ## 3. Napíš, čo zmeniť
 

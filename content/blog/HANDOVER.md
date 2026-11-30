@@ -8,7 +8,7 @@ Budeš pripravovať a dokončovať články na blogu Granula. Robíš to cez **C
 
 1. **Redakcia:** https://www.granula.sk/admin-blog/ (prehľad článkov a náhľady).
 2. **Claude Code:** na claude.ai/code otvor session s repozitárom **hrmongus/petscription**.
-3. **Prvá správa v každej novej session:** „Prečítaj si content/blog/HANDOVER.md a riaď sa ním.“ (alebo vlož celý tento súbor).
+3. **Prvá správa:** pokyny si Claude načíta sám, stačí napísať, čo chceš (napr. „Pracujeme na blogu, článok *…*“). Keby sa správal, akoby pravidlá nepoznal, napíš: „Prečítaj si content/blog/HANDOVER.md a riaď sa ním.“
 4. Potom píš, čo chceš. Vždy uveď **názov článku**. Fotky vkladaj priamo do chatu s poznámkou, kam patria.
 
 ### Stavy článkov
