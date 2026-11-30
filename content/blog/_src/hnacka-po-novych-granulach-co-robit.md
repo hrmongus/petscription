@@ -5,7 +5,7 @@ status: draft
 id: F2
 category: "Problémy"
 priority: P1
-description: "Hnačka po nových granulách zvyčajne odznie za 1–3 dni. Vráť sa k starému krmivu a prechod spomaľ. K veterinárovi pri krvi, zvracaní, apatii alebo po 2 dňoch."
+description: "Hnačka po nových granulách zvyčajne odznie za 1–3 dni. Vráť sa k starému krmivu a prechod spomaľ. K veterinárovi pri krvi, zvracaní, apatii alebo po 1 dni."
 author: marcela-glezgova
 hero: img/blog/hnacka-po-novych-granulach-co-robit/hero.webp
 hero_alt: "Francúzsky buldoček s červeným obojkom pije vodu z kovovej misky na podlahe kuchyne, okolo misky je rozliata voda. Žena v béžovom svetri kľačí vedľa a má ruku na jeho chrbte, pri nej stojí miska so zvyškom granúl."
@@ -14,19 +14,20 @@ cta_title: "Granule pre psa s citlivým trávením"
 cta_text: "Povedz nám o svojom psovi. Vyberieme granule, ktoré sedia jeho tráveniu, a dennú dávku spočítame na gramy."
 cta_button: "Nájdi granule pre svojho psa"
 published: 2026-11-18
-updated: 2026-11-24
+updated: 2026-11-30
 tldr: >
   Hnačku po nových granulách najčastejšie spôsobí príliš rýchla zmena krmiva.
   Ak sa pes správa normálne a má chuť do jedla, hnačka väčšinou prejde za 1–3 dni. Daj psovi znova
-  staré krmivo a dbaj, aby mal dosť vody. Na nové granule potom prechádzaj pomalšie, počas 1–2 týždňov.
-  K veterinárovi choď pri hnačke dlhšej ako 2 dni, pri krvi, zvracaní alebo apatii.
+  staré krmivo a dbaj, aby mal dosť vody. Na nové granule potom prechádzaj pomalšie, počas 2–3 týždňov.
+  K veterinárovi choď pri hnačke dlhšej ako 1 deň, pri krvi, zvracaní alebo apatii.
 key_points:
   - "Väčšina psov s hnačkou po zmene krmiva sa zotaví za 1–3 dni."
   - "Po náhlej zmene krmiva sa trávenie psa ustáli asi za 6 dní."
-  - "K veterinárovi choď, ak hnačka trvá viac ako 2 dni. Hneď, ak vidíš krv, čiernu stolicu, zvracanie alebo apatiu."
+  - "K veterinárovi choď, ak hnačka trvá dlhšie ako 1 deň. Hneď choď, ak vidíš krv, čiernu stolicu, zvracanie alebo apatiu."
   - "Granule nemusia byť vinníkom. Veterinári zapísali zmenu krmiva ako možnú príčinu hnačky len pri 4,6 % psov."
   - "Najčastejšia chyba: zmeniť granule zo dňa na deň a pri hnačke hneď skúšať ďalšie nové krmivo."
 changelog:
+  - "2026-11-30: Podľa autorky: k veterinárovi už pri hnačke dlhšej ako 1 deň (malé plemená), nový prechod počas 2–3 týždňov"
   - "2026-11-24: Nové, realistickejšie fotky: hlavná, buldoček pri jedle a telefonát veterinárovi (ilustrácie vygenerované AI)"
   - "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
@@ -82,7 +83,7 @@ odkaz: granule-na-mieru.html
 
 **Mierna hnačka po zmene granúl je bežná. Ak pes nemá iné zdravotné problémy, väčšinou prejde za 1–3 dni.** Väčšina psov sa podľa PDSA zotaví za 1–3 dni, často aj bez liečby. Akútna hnačka u psov trvá v 78 % prípadov najviac 2 dni.[^pegram]
 
-„Normálna“ je však len vtedy, keď je pes aktívny ako vždy, má chuť do jedla, pije, nezvracia a v stolici nie je krv ani hlien. Kašovitá stolica je pri prechode bežnejšia ako vodnatá. Ak sa stolica 1–2 dni po návrate k starému krmivu zlepšuje, ide to dobrým smerom.
+„Normálna“ je však len vtedy, keď je pes aktívny ako vždy, má chuť do jedla, pije, nezvracia a v stolici nie je krv ani hlien. Kašovitá stolica je pri prechode bežnejšia ako vodnatá. Ak sa stolica po návrate k starému krmivu do druhého dňa zlepšuje, ide to dobrým smerom.
 
 ==Za hnačku nemusia vždy môcť granule.== Veterinári zapísali zmenu krmiva ako možnú príčinu len pri 4,6 % psov s náhlou hnačkou. Častejšie pes zjedol niečo nevhodné. Pri 40,1 % psov príčinu nezapísali vôbec.[^oneill]
 
@@ -108,12 +109,12 @@ Ak sa hnačka objavila hneď po zmene granúl, súvislosť je pravdepodobná. Ak
 
 ## Kedy ísť s hnačkou po zmene krmiva k veterinárovi?
 
-**K veterinárovi choď, ak hnačka trvá viac ako 2 dni. Hneď choď, ak vidíš krv alebo čiernu stolicu, pes zvracia, je apatický alebo prestane jesť.** Tak to radia veterinári z Cornellu. Keď pes popri hnačke aj zvracia, rýchlejšie sa odvodní.[^cornell]
+**K veterinárovi choď, ak hnačka trvá dlhšie ako 1 deň. Hneď choď, ak vidíš krv alebo čiernu stolicu, pes zvracia, je apatický alebo prestane jesť.** Najmä pri malých plemenách môže hnačka už za dva dni prerásť do zápalu, preto s návštevou veterinára neotáľaj. Varovné príznaky uvádzajú aj veterinári z Cornellu. Keď pes popri hnačke aj zvracia, rýchlejšie sa odvodní.[^cornell]
 
 | Situácia | Čo to znamená | Čo urobiť |
 | --- | --- | --- |
-| Kašovitá stolica 1–2 dni, pes je aktívny, má chuť do jedla a pije | bežná reakcia na zmenu krmiva | vráť sa k starému krmivu a sleduj psa |
-| Riedka stolica dlhšie ako 2 dni | stav sa nezlepšuje | zavolaj veterinárovi |
+| Kašovitá stolica do 1 dňa, pes je aktívny, má chuť do jedla a pije | bežná reakcia na zmenu krmiva | vráť sa k starému krmivu a sleduj psa |
+| Riedka stolica dlhšie ako 1 deň | stav sa nezlepšuje | zavolaj veterinárovi |
 | Čerstvá krv v stolici alebo čierna stolica ako decht | možné krvácanie v tráviacom trakte | k veterinárovi ešte v ten deň |
 | Hnačka a k tomu zvracanie | pes sa rýchlejšie odvodní | zavolaj veterinárovi |
 | Opakovaná hnačka alebo zvracanie počas 24 hodín a k tomu krv, apatia alebo odmietanie jedla | môže ísť o vážnejší problém | na pohotovosť |
@@ -131,20 +132,20 @@ Veterinár pri hnačke posudzuje hlavne to, ako dlho trvá, či pes zvracia, pij
 
 ## Čo robiť, keď má pes po nových granulách hnačku: 6 krokov
 
-**Daj psovi znova staré krmivo a dbaj, aby mal dosť vody. Keď sa stolica spevní, skús nové granule znova, tentoraz pomalšie, počas 1–2 týždňov.** Postup vychádza z odporúčaní Cornellu a PDSA.
+**Daj psovi znova staré krmivo a dbaj, aby mal dosť vody. Keď sa stolica spevní, skús nové granule znova, tentoraz pomalšie, počas 2–3 týždňov.** Postup vychádza z odporúčaní Cornellu a PDSA.
 
 1. **Skontroluj varovné príznaky.** Ak má pes v stolici krv, má čiernu stolicu, zvracia, je apatický alebo ide o šteňa, najprv zavolaj veterinárovi.
 2. **Daj psovi znova staré krmivo.** Kŕm ho ním, kým sa stolica nespevní. Ak staré granule nemáš, poraď sa s veterinárom.
 3. **Uisti sa, že má pes stále čerstvú vodu.** Pri hnačke stráca veľa tekutín.
 4. **Vynechaj pamlsky a zvyšky zo stola.** Kým hnačka neprejde, pes má dostávať len svoje staré krmivo.
-5. **Pár dní psa sleduj.** Všímaj si, či sa stolica zlepšuje a či má pes chuť do jedla a správa sa ako zvyčajne. Ak sa to do 2 dní nezlepší, zavolaj veterinárovi.
-6. **Na nové granule prechádzaj pomaly.** Keď je stolica znova v poriadku, pridávaj nové granule k starým postupne, počas 1–2 týždňov. Dávku vždy odváž v gramoch.
+5. **Pár dní psa sleduj.** Všímaj si, či sa stolica zlepšuje a či má pes chuť do jedla a správa sa ako zvyčajne. Ak sa to do 1 dňa nezlepší, zavolaj veterinárovi.
+6. **Na nové granule prechádzaj pomaly.** Keď je stolica znova v poriadku, pridávaj nové granule k starým postupne, počas 2–3 týždňov. Dávku vždy odváž v gramoch.
 
 Citlivému psovi môžeš každý krok prechodu predĺžiť o pár dní. ==Ak sa hnačka vracia pri každom pokuse o zmenu alebo stolica nie je v poriadku ani na starom krmive, nejde o bežnú reakciu.== Vtedy sa poraď s veterinárom.
 
 ## Časté otázky
 
-**Môžem psovi pri hnačke dať varenú ryžu s mäsom?** Áno, ľahká strava je pri miernej hnačke bežná rada vo veterinárnej praxi. Veterinári z Cornellu odporúčajú napríklad varené kuracie alebo chudé hovädzie mäso s bielou ryžou, nie však natrvalo. Ak sa stolica na ľahkej strave do 2–3 dní nezlepší, choď so psom k veterinárovi.
+**Môžem psovi pri hnačke dať varenú ryžu s mäsom?** Áno, ľahká strava je pri miernej hnačke bežná rada vo veterinárnej praxi. Veterinári z Cornellu odporúčajú napríklad varené kuracie alebo chudé hovädzie mäso s bielou ryžou, nie však natrvalo. Ak hnačka ani na ľahkej strave neprestane do druhého dňa, choď so psom k veterinárovi.
 
 **Mám psa pri hnačke nechať hladovať?** Veterinári z Cornellu pripúšťajú, že pes môže 12–24 hodín vynechať jedlo a potom dostať ľahkú stravu. Pri šteňati, starom alebo chorom psovi sa najprv poraď s veterinárom. Vodu musí mať pes stále.
 
@@ -160,5 +161,5 @@ Citlivému psovi môžeš každý krok prechodu predĺžiť o pár dní. ==Ak sa
 
 - Hnačku po nových granulách najčastejšie spôsobí príliš rýchla zmena. Ak sa pes správa normálne, hnačka väčšinou prejde za 1–3 dni.
 - Doma: daj psovi znova staré krmivo, dosť vody, žiadne pamlsky a pár dní ho sleduj.
-- K veterinárovi: hnačka dlhšie ako 2 dni, krv alebo čierna stolica, zvracanie, apatia, odmietanie jedla. So šteňaťom, starým alebo chorým psom vždy.
-- Ďalší krok: keď sa stolica spevní, začni nový prechod pomalšie, počas 1–2 týždňov, a dávku vždy odváž v gramoch.
+- K veterinárovi: hnačka dlhšie ako 1 deň, krv alebo čierna stolica, zvracanie, apatia, odmietanie jedla. So šteňaťom, starým alebo chorým psom vždy.
+- Ďalší krok: keď sa stolica spevní, začni nový prechod pomalšie, počas 2–3 týždňov, a dávku vždy odváž v gramoch.

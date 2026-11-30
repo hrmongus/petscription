@@ -2,7 +2,7 @@
 # Autor blogu. V článku: author: marcela-glezgova
 name: "MVDr. Marcela Glezgová"
 bio: "Veterinárka so zameraním na malé zvieratá, hlavne psy a mačky, a majiteľka veterinárnej kliniky [KiraVet](https://kiravet.sk/) v Handlovej."
-photo: placeholder
+photo: img/autori/marcela-glezgova.webp
 web: https://kiravet.sk/
 web_label: "kiravet.sk"
 ---

@@ -6,8 +6,8 @@ window.GRANULA_POSTS = {
    "name": "MVDr. Marcela Glezgová",
    "bio": "Veterinárka so zameraním na malé zvieratá, hlavne psy a mačky, a majiteľka veterinárnej kliniky KiraVet v Handlovej.",
    "web": "https://kiravet.sk/",
-   "photo": "placeholder",
-   "photoOk": false,
+   "photo": "img/autori/marcela-glezgova.webp",
+   "photoOk": true,
    "page": "../blog/autori/marcela-glezgova/index.html",
    "articles": [
     "ako-spravne-prejst-na-nove-granule",
@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-11-30 09:33",
+ "built": "2026-11-30 13:44",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -81,18 +81,18 @@ window.GRANULA_POSTS = {
   {
    "slug": "ako-spravne-prejst-na-nove-granule",
    "file": "content/blog/_src/ako-spravne-prejst-na-nove-granule.md",
-   "title": "Ako prejsť na nové granule bez hnačky: plán na 7 dní",
+   "title": "Ako prejsť na nové granule bez hnačky: plán na 2–3 týždne",
    "status": "draft",
    "wanted": "draft",
    "example": false,
    "published": "2026-11-18",
-   "updated": "2026-11-24",
+   "updated": "2026-11-30",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
-   "authorPhoto": "placeholder",
+   "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/ako-spravne-prejst-na-nove-granule/hero.webp",
-   "words": 1170,
-   "description": "Na nové granule prechádzaj postupne aspoň 7 dní. Nové krmivo pridávaj po krokoch 10, 25, 50, 75 a 90 %. Citlivý pes potrebuje 2 týždne aj viac.",
+   "words": 1199,
+   "description": "Na nové granule prechádzaj 2–3 týždne. Nové krmivo pridávaj po krokoch 10, 25, 50, 75 a 90 %, každý asi 3 dni. Citlivý pes potrebuje aj 4–6 týždňov.",
    "id": "F1",
    "category": "Problémy",
    "priority": "P1",
@@ -113,7 +113,7 @@ window.GRANULA_POSTS = {
      "id": "title-length",
      "level": "warn",
      "ok": true,
-     "msg": "Titulok má najviac 70 znakov (má 52)",
+     "msg": "Titulok má najviac 70 znakov (má 57)",
      "details": []
     },
     {
@@ -127,7 +127,7 @@ window.GRANULA_POSTS = {
      "id": "description",
      "level": "warn",
      "ok": true,
-     "msg": "Meta popis má 120–160 znakov (má 143)",
+     "msg": "Meta popis má 120–160 znakov (má 148)",
      "details": []
     },
     {
@@ -140,9 +140,11 @@ window.GRANULA_POSTS = {
     {
      "id": "author-photo",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Fotka autora (author_photo, súbor v public/granula/img/autori/)",
-     "details": []
+     "details": [
+      "img/autori/marcela-glezgova.webp"
+     ]
     },
     {
      "id": "dates",
@@ -157,9 +159,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-11-30: Podľa autorky: plán na 2–3 týždne (každý krok asi 3 dni), citlivé psy 4–6 týždňov, k veterinárovi pri hnačke dlhšej ako 1 deň",
       "2026-11-24: Nové, realistickejšie fotky (ilustrácie vygenerované AI); hlavná fotka vygenerovaná nanovo",
-      "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov",
-      "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
+      "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"
      ]
     },
     {
@@ -194,7 +196,7 @@ window.GRANULA_POSTS = {
      "id": "tldr-numbers",
      "level": "warn",
      "ok": true,
-     "msg": "Krátka odpoveď a kľúčové body obsahujú aspoň 3 čísla (majú 11)",
+     "msg": "Krátka odpoveď a kľúčové body obsahujú aspoň 3 čísla (majú 14)",
      "details": []
     },
     {
@@ -378,7 +380,7 @@ window.GRANULA_POSTS = {
      "id": "atomic",
      "level": "info",
      "ok": true,
-     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 21)",
+     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 24)",
      "details": []
     },
     {
@@ -420,7 +422,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1170 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1199 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -448,8 +450,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako dlho má trvať prechod na nové granule?",
      "kind": "main",
-     "words": 188,
-     "numbers": 9,
+     "words": 200,
+     "numbers": 15,
      "question": true,
      "firstBold": true,
      "table": true,
@@ -462,7 +464,7 @@ window.GRANULA_POSTS = {
      "title": "Koľko starých a koľko nových granúl dať v ktorý deň?",
      "kind": "main",
      "words": 148,
-     "numbers": 24,
+     "numbers": 27,
      "question": true,
      "firstBold": true,
      "table": false,
@@ -487,8 +489,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako prejsť na nové granule: 7 krokov",
      "kind": "main",
-     "words": 147,
-     "numbers": 9,
+     "words": 153,
+     "numbers": 13,
      "question": false,
      "firstBold": true,
      "table": false,
@@ -513,8 +515,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Časté otázky",
      "kind": "faq",
-     "words": 142,
-     "numbers": 0,
+     "words": 141,
+     "numbers": 2,
      "question": false,
      "firstBold": true,
      "table": false,
@@ -526,8 +528,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Zhrnutie",
      "kind": "summary",
-     "words": 79,
-     "numbers": 7,
+     "words": 91,
+     "numbers": 10,
      "question": false,
      "firstBold": false,
      "table": false,
@@ -653,7 +655,7 @@ window.GRANULA_POSTS = {
    "updated": "2026-11-25",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
-   "authorPhoto": "placeholder",
+   "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/cerstve-maso-dehydrovane-maso-masova-mucka/hero.webp",
    "words": 1479,
    "description": "Surové mäso je zo 67–75 % voda, múčka z menej ako 10 %. Zloženie sa radí podľa hmotnosti pri miešaní, preto je čerstvé mäso na obale často prvé.",
@@ -704,9 +706,11 @@ window.GRANULA_POSTS = {
     {
      "id": "author-photo",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Fotka autora (author_photo, súbor v public/granula/img/autori/)",
-     "details": []
+     "details": [
+      "img/autori/marcela-glezgova.webp"
+     ]
     },
     {
      "id": "dates",
@@ -1937,13 +1941,13 @@ window.GRANULA_POSTS = {
    "wanted": "draft",
    "example": false,
    "published": "2026-11-18",
-   "updated": "2026-11-24",
+   "updated": "2026-11-30",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
-   "authorPhoto": "placeholder",
+   "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/hnacka-po-novych-granulach-co-robit/hero.webp",
-   "words": 1143,
-   "description": "Hnačka po nových granulách zvyčajne odznie za 1–3 dni. Vráť sa k starému krmivu a prechod spomaľ. K veterinárovi pri krvi, zvracaní, apatii alebo po 2 dňoch.",
+   "words": 1164,
+   "description": "Hnačka po nových granulách zvyčajne odznie za 1–3 dni. Vráť sa k starému krmivu a prechod spomaľ. K veterinárovi pri krvi, zvracaní, apatii alebo po 1 dni.",
    "id": "F2",
    "category": "Problémy",
    "priority": "P1",
@@ -1978,7 +1982,7 @@ window.GRANULA_POSTS = {
      "id": "description",
      "level": "warn",
      "ok": true,
-     "msg": "Meta popis má 120–160 znakov (má 157)",
+     "msg": "Meta popis má 120–160 znakov (má 155)",
      "details": []
     },
     {
@@ -1991,9 +1995,11 @@ window.GRANULA_POSTS = {
     {
      "id": "author-photo",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Fotka autora (author_photo, súbor v public/granula/img/autori/)",
-     "details": []
+     "details": [
+      "img/autori/marcela-glezgova.webp"
+     ]
     },
     {
      "id": "dates",
@@ -2008,9 +2014,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-11-30: Podľa autorky: k veterinárovi už pri hnačke dlhšej ako 1 deň (malé plemená), nový prechod počas 2–3 týždňov",
       "2026-11-24: Nové, realistickejšie fotky: hlavná, buldoček pri jedle a telefonát veterinárovi (ilustrácie vygenerované AI)",
-      "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov",
-      "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
+      "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"
      ]
     },
     {
@@ -2229,7 +2235,7 @@ window.GRANULA_POSTS = {
      "id": "atomic",
      "level": "info",
      "ok": true,
-     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 16)",
+     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 14)",
      "details": []
     },
     {
@@ -2271,7 +2277,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1143 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1164 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -2312,8 +2318,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Je hnačka po zmene granúl normálna a ako dlho trvá?",
      "kind": "main",
-     "words": 164,
-     "numbers": 10,
+     "words": 165,
+     "numbers": 8,
      "question": true,
      "firstBold": true,
      "table": false,
@@ -2325,8 +2331,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Kedy ísť s hnačkou po zmene krmiva k veterinárovi?",
      "kind": "main",
-     "words": 219,
-     "numbers": 5,
+     "words": 239,
+     "numbers": 4,
      "question": true,
      "firstBold": true,
      "table": true,
@@ -2352,7 +2358,7 @@ window.GRANULA_POSTS = {
      "title": "Časté otázky",
      "kind": "faq",
      "words": 184,
-     "numbers": 4,
+     "numbers": 2,
      "question": false,
      "firstBold": true,
      "table": false,
@@ -2491,7 +2497,7 @@ window.GRANULA_POSTS = {
    "updated": "2026-11-24",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
-   "authorPhoto": "placeholder",
+   "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "placeholder",
    "words": 1269,
    "description": "Varenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé.",
@@ -2542,9 +2548,11 @@ window.GRANULA_POSTS = {
     {
      "id": "author-photo",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Fotka autora (author_photo, súbor v public/granula/img/autori/)",
-     "details": []
+     "details": [
+      "img/autori/marcela-glezgova.webp"
+     ]
     },
     {
      "id": "dates",
@@ -3280,7 +3288,7 @@ window.GRANULA_POSTS = {
    "updated": "2026-11-24",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
-   "authorPhoto": "placeholder",
+   "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "placeholder",
    "words": 1593,
    "description": "Kuracie mäso je pre väčšinu psov dobrá bielkovina. Vyhýbaj sa mu len pri potvrdenej alergii. Tá sa týka 15 % psov s alergiou na krmivo.",
@@ -3331,9 +3339,11 @@ window.GRANULA_POSTS = {
     {
      "id": "author-photo",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Fotka autora (author_photo, súbor v public/granula/img/autori/)",
-     "details": []
+     "details": [
+      "img/autori/marcela-glezgova.webp"
+     ]
     },
     {
      "id": "dates",
@@ -3952,7 +3962,7 @@ window.GRANULA_POSTS = {
    "updated": "2026-11-24",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
-   "authorPhoto": "placeholder",
+   "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "placeholder",
    "words": 1391,
    "description": "Pes s nadváhou má chudnúť o 1–2 % hmotnosti týždenne. Dávku počítaj z ideálnej hmotnosti, maškrty drž pod 10 % energie a psa váž každé 2 týždne.",
@@ -4003,9 +4013,11 @@ window.GRANULA_POSTS = {
     {
      "id": "author-photo",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Fotka autora (author_photo, súbor v public/granula/img/autori/)",
-     "details": []
+     "details": [
+      "img/autori/marcela-glezgova.webp"
+     ]
     },
     {
      "id": "dates",
@@ -4559,7 +4571,7 @@ window.GRANULA_POSTS = {
    "updated": "2026-11-24",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
-   "authorPhoto": "placeholder",
+   "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "placeholder",
    "words": 1585,
    "description": "Väčšina psov obilniny v granulách strávi. Pšenica vadí 13 % psov s alergiou na krmivo, hovädzie 34 %. Granule bez obilia zdravému psovi nepomáhajú.",
@@ -4610,9 +4622,11 @@ window.GRANULA_POSTS = {
     {
      "id": "author-photo",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Fotka autora (author_photo, súbor v public/granula/img/autori/)",
-     "details": []
+     "details": [
+      "img/autori/marcela-glezgova.webp"
+     ]
     },
     {
      "id": "dates",
@@ -5282,7 +5296,7 @@ window.GRANULA_POSTS = {
    "updated": "2026-11-24",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
-   "authorPhoto": "placeholder",
+   "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "placeholder",
    "words": 1546,
    "description": "Zdravý pes nové granule často odmieta zo strachu z neznámeho jedla. V štúdii to prešlo do 8–9 dní. Ak neje viac ako 24 hodín, patrí k veterinárovi.",
@@ -5333,9 +5347,11 @@ window.GRANULA_POSTS = {
     {
      "id": "author-photo",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Fotka autora (author_photo, súbor v public/granula/img/autori/)",
-     "details": []
+     "details": [
+      "img/autori/marcela-glezgova.webp"
+     ]
     },
     {
      "id": "dates",
@@ -5905,7 +5921,7 @@ window.GRANULA_POSTS = {
    "updated": "2026-11-24",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
-   "authorPhoto": "placeholder",
+   "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "placeholder",
    "words": 1100,
    "description": "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie. Potvrdí ju eliminačná diéta aspoň 8 týždňov, nie test z krvi ani zo srsti.",
@@ -5956,9 +5972,11 @@ window.GRANULA_POSTS = {
     {
      "id": "author-photo",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Fotka autora (author_photo, súbor v public/granula/img/autori/)",
-     "details": []
+     "details": [
+      "img/autori/marcela-glezgova.webp"
+     ]
     },
     {
      "id": "dates",
