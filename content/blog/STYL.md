@@ -12,6 +12,20 @@
 - Pravidlo neprepisuj ticho. Keď nový feedback mení staršie pravidlo, staré prepíš a pri novom uveď dátum.
 - Píš stručne. Jedno pravidlo = jedna odrážka.
 
+## Kontrolný zoznam pre každý ďalší článok (redakcia, 2026-11-30)
+
+Všetky pravidlá, ktoré platili pri prvých 3 publikovaných článkoch, platia pre všetky ostatné. Koncepty sa neprepisujú hromadne vopred: zoznam uplatni na článok vo chvíli, keď sa naň začne pracovať, a návrhy najprv ukáž redakcii v chate.
+
+1. **Zámer článku pre značku:** najprv si ujasni, prečo článok píšeme a čo má čitateľ o Granule pochopiť. Článok nesmie škodiť značke ani spochybňovať náš produkt.
+2. **Postoj k múčke a vedľajším produktom** (sekcia Čo nerobiť): žiadne „nie je automaticky zlá“, „nie je dôvod na poplach“ ani „výhody múčky“.
+3. **Odporúčania autorky (veterinárky)** majú prednosť pred všeobecnými zdrojmi: prechod na nové krmivo **2–3 týždne** pre každého psa (citlivý pes 4–6 týždňov), pri hnačke **k veterinárovi už po 1 dni** (malé plemená môžu dostať zápal). Píš ich ako naše odporúčanie, nie ako výsledok štúdie.
+4. **Jazyk:** prirodzená slovenčina, žiadna „slovenská maďarčina“, žiadne „čulý“, kroky ľudskými vetami. Pred odovzdaním samostatná štylistická korektúra celého článku.
+5. **Zdroje** pri prvej zmienke predstav (kto to je a prečo mu veriť), ustálenými opismi.
+6. **Hinty z veterinárnej praxe:** aspoň 2, len všeobecné a podložené zdrojom.
+7. **Ponuky:** sľubujú len to, čo dotazník naozaj robí (napr. „druh aj percento“ pri mäse, nie „formu“).
+8. **Fakty o našich receptúrach** over v `public/granula/engine.js` (zloženie). Zoznam všetkých receptúr nevypisuj (prezrádza ich počet), stačia 2–3 príklady.
+9. **Obrázky:** realistické, „fotka z iPhonu 13“, nikdy nie AI vzhľad. Postup v sekcii Obrázky, grafy, ponuky.
+
 ## Jazyk: prirodzená slovenčina (NAJDÔLEŽITEJŠIE)
 
 Najväčší problém prvých konceptov (review 2026-11-18): text znel ako doslovný preklad z angličtiny, ťažko sa čítal a niektoré vety nedávali zmysel. Platí:
@@ -83,6 +97,8 @@ Najväčší problém prvých konceptov (review 2026-11-18): text znel ako doslo
 - **Ponuky:** 1 v prvej polovici článku (za sekciou, s ktorou súvisí) + záverečná pod zhrnutím (build ju dáva nad zdroje). Viac nie; na konci článku je ich málokto uvidí. (review 2026-11-18)
 - **Každá ponuka má vizuál, ktorý zaujme.** Bez `obrazok:` ho build doplní sám: vejár troch vreciek granúl (nesľubuje konkrétnu receptúru). Vlastný `obrazok:` (konkrétne vrecko, grafika) daj len vtedy, keď presne sedí s textom ponuky (monoproteín → len receptúra s `monoprotein: true`). (používateľ + redakcia, 2026-11-18)
 - Ponuka nesľubuje konkrétnu receptúru, ak ju dotazník nemusí vybrať (pravidlá R1–R10 majú poradie). (redakcia, 2026-11-18)
+
+- **Realistické obrázky (redakcia, 2026-11-24 až 30):** kolegyňa generuje v Higgsfielde podľa promptov od Claude. Prvý obrázok článku generuj **len z textu, nikdy so starou AI predlohou ako referenciou** (preberie AI vzhľad). Ďalšie obrázky článku generuj s týmto novým realistickým obrázkom ako referenciou (rovnaký pes, osoba, byt). Do promptu: amatérska fotka z iPhonu 13 (Smart HDR, presvetlené okno, jemný šum, trochu nakrivo), pohľad zhora z výšky stojaceho človeka, slnko z okna a tmavšia zvyšná miestnosť, bežné veci v pozadí, uprataný ale obývaný byt (nie starý ani špinavý), drobné prirodzené nedokonalosti, nič aranžované. Pozor na ruky (musia niečo držať), zdvojené predmety a vymyslený text. Formát: hlavná fotka 16:9, fotky v texte 3:2 (pri prompte ho vždy uveď). Etiketu nech AI nechá prázdnu bielu; skutočné zloženie na ňu vloží Claude (`scratchpad` skript blend). Na neznačkovom vreci nepíš v popise, že ide o náš obal.
 
 ## Čo nerobiť
 
