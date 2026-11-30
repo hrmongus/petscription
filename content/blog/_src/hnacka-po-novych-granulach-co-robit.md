@@ -1,7 +1,7 @@
 ---
 title: "Pes má po nových granulách hnačku: čo robiť a kedy k veterinárovi"
 slug: hnacka-po-novych-granulach-co-robit
-status: draft
+status: published
 id: F2
 category: "Problémy"
 priority: P1
@@ -13,7 +13,7 @@ hero_caption: "Keď má pes po zmene krmiva hnačku, uisti sa, že má dosť vod
 cta_title: "Granule pre psa s citlivým trávením"
 cta_text: "Povedz nám o svojom psovi. Vyberieme granule, ktoré sedia jeho tráveniu, a dennú dávku spočítame na gramy."
 cta_button: "Nájdi granule pre svojho psa"
-published: 2026-11-18
+published: 2026-11-30
 updated: 2026-11-30
 tldr: >
   Hnačku po nových granulách najčastejšie spôsobí príliš rýchla zmena krmiva.
@@ -27,6 +27,7 @@ key_points:
   - "Granule nemusia byť vinníkom. Veterinári zapísali zmenu krmiva ako možnú príčinu hnačky len pri 4,6 % psov."
   - "Najčastejšia chyba: zmeniť granule zo dňa na deň a pri hnačke hneď skúšať ďalšie nové krmivo."
 changelog:
+  - "2026-11-30: Publikované po schválení redakciou a autorkou"
   - "2026-11-30: Podľa autorky: k veterinárovi už pri hnačke dlhšej ako 1 deň (malé plemená), nový prechod počas 2–3 týždňov"
   - "2026-11-24: Nové, realistickejšie fotky: hlavná, buldoček pri jedle a telefonát veterinárovi (ilustrácie vygenerované AI)"
   - "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"

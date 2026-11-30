@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-11-30 13:44",
+ "built": "2026-11-30 15:47",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -82,10 +82,10 @@ window.GRANULA_POSTS = {
    "slug": "ako-spravne-prejst-na-nove-granule",
    "file": "content/blog/_src/ako-spravne-prejst-na-nove-granule.md",
    "title": "Ako prejsť na nové granule bez hnačky: plán na 2–3 týždne",
-   "status": "draft",
-   "wanted": "draft",
+   "status": "published",
+   "wanted": "published",
    "example": false,
-   "published": "2026-11-18",
+   "published": "2026-11-30",
    "updated": "2026-11-30",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
@@ -100,7 +100,7 @@ window.GRANULA_POSTS = {
    "angle": "",
    "preview": "../blog/nahlad/ako-spravne-prejst-na-nove-granule/index.html",
    "pdf": "../blog/nahlad-pdf/ako-spravne-prejst-na-nove-granule.pdf",
-   "live": null,
+   "live": "../blog/ako-spravne-prejst-na-nove-granule/index.html",
    "lint": [
     {
      "id": "title",
@@ -159,9 +159,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-11-30: Publikované po schválení redakciou a autorkou",
       "2026-11-30: Podľa autorky: plán na 2–3 týždne (každý krok asi 3 dni), citlivé psy 4–6 týždňov, k veterinárovi pri hnačke dlhšej ako 1 deň",
-      "2026-11-24: Nové, realistickejšie fotky (ilustrácie vygenerované AI); hlavná fotka vygenerovaná nanovo",
-      "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"
+      "2026-11-24: Nové, realistickejšie fotky (ilustrácie vygenerované AI); hlavná fotka vygenerovaná nanovo"
      ]
     },
     {
@@ -648,11 +648,11 @@ window.GRANULA_POSTS = {
    "slug": "cerstve-maso-dehydrovane-maso-masova-mucka",
    "file": "content/blog/_src/cerstve-maso-dehydrovane-maso-masova-mucka.md",
    "title": "Čerstvé mäso, sušené či múčka: koľko mäsa je naozaj v granulách",
-   "status": "draft",
-   "wanted": "draft",
+   "status": "published",
+   "wanted": "published",
    "example": false,
-   "published": "2026-11-18",
-   "updated": "2026-11-25",
+   "published": "2026-11-30",
+   "updated": "2026-11-30",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
@@ -666,7 +666,7 @@ window.GRANULA_POSTS = {
    "angle": "",
    "preview": "../blog/nahlad/cerstve-maso-dehydrovane-maso-masova-mucka/index.html",
    "pdf": "../blog/nahlad-pdf/cerstve-maso-dehydrovane-maso-masova-mucka.pdf",
-   "live": null,
+   "live": "../blog/cerstve-maso-dehydrovane-maso-masova-mucka/index.html",
    "lint": [
     {
      "id": "title",
@@ -725,9 +725,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-11-30: Publikované po schválení redakciou a autorkou",
       "2026-11-25: Nový postoj k mäsovej múčke: pomleté zvyšky z bitúnkov a mäsového priemyslu, do kvalitných granúl nepatria",
-      "2026-11-24: Nové, realistickejšie fotky: hlavná a čítanie etikety (ilustrácie vygenerované AI, etiketa so skutočným zložením)",
-      "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"
+      "2026-11-24: Nové, realistickejšie fotky: hlavná a čítanie etikety (ilustrácie vygenerované AI, etiketa so skutočným zložením)"
      ]
     },
     {
@@ -1937,10 +1937,10 @@ window.GRANULA_POSTS = {
    "slug": "hnacka-po-novych-granulach-co-robit",
    "file": "content/blog/_src/hnacka-po-novych-granulach-co-robit.md",
    "title": "Pes má po nových granulách hnačku: čo robiť a kedy k veterinárovi",
-   "status": "draft",
-   "wanted": "draft",
+   "status": "published",
+   "wanted": "published",
    "example": false,
-   "published": "2026-11-18",
+   "published": "2026-11-30",
    "updated": "2026-11-30",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
@@ -1955,7 +1955,7 @@ window.GRANULA_POSTS = {
    "angle": "",
    "preview": "../blog/nahlad/hnacka-po-novych-granulach-co-robit/index.html",
    "pdf": "../blog/nahlad-pdf/hnacka-po-novych-granulach-co-robit.pdf",
-   "live": null,
+   "live": "../blog/hnacka-po-novych-granulach-co-robit/index.html",
    "lint": [
     {
      "id": "title",
@@ -2014,9 +2014,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-11-30: Publikované po schválení redakciou a autorkou",
       "2026-11-30: Podľa autorky: k veterinárovi už pri hnačke dlhšej ako 1 deň (malé plemená), nový prechod počas 2–3 týždňov",
-      "2026-11-24: Nové, realistickejšie fotky: hlavná, buldoček pri jedle a telefonát veterinárovi (ilustrácie vygenerované AI)",
-      "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"
+      "2026-11-24: Nové, realistickejšie fotky: hlavná, buldoček pri jedle a telefonát veterinárovi (ilustrácie vygenerované AI)"
      ]
     },
     {
