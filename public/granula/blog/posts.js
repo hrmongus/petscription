@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-11-30 13:27",
+ "built": "2026-11-30 13:35",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
