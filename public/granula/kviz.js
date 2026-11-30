@@ -705,6 +705,13 @@
     this.setAttribute("aria-expanded", String(open));
     $("pp-help").hidden = !open;
   });
+  // „i“ pri kastrácii: jedna veta, prečo sa pýtame (faktor energie 1,6 vs. 1,8 v engine.js ≈ o desatinu menej)
+  $("neut-i").addEventListener("click", function (e) {
+    e.preventDefault();
+    var open = this.getAttribute("aria-expanded") !== "true";
+    this.setAttribute("aria-expanded", String(open));
+    $("neut-help").hidden = !open;
+  });
   var pay = null, paying = false; // pay = { key, clientSecret, publishableKey, delivery, checkout, express, element, ready }
   var paypage = $("paypage");
   // zmena doručenia alebo plánu po pripravení platby: stará Checkout Session neplatí, treba ju pripraviť znova

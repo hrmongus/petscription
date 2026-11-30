@@ -515,3 +515,4 @@ Celé prihlásenie s 2FA som neprešiel: vytvoriť testovací admin účet v pro
 - **Porovnanie (30. 11.):** poznámka pod tlačidlom bez slova „lacné“: „Bežné granule = ilustrácia typického zloženia bežných granúl, nie konkrétna značka.“ (úvodná stránka aj výsledok dotazníka).
 - **Nadpis „Granula! znamená NULA…“ (30. 11.):** riadkovanie 1 → 1,28, logo už neprekrýva mäkčeň v „Čo“.
 - **Výsledok, „Ako kŕmiť prvé 2 týždne“ (30. 11.):** „Chudne“ → „Ak nechcene chudne“, „Priberá“ → „Ak nechcene priberá“; „264 g / deň“ sa na úzkom mobile nezalomí. `kviz.js?v=20261130b`.
+- **Dotazník, kastrácia (30. 11.):** „i“ pri otázke „Je kastrovaný?“ rozbalí vetu „Po kastrácii pes spáli denne asi o desatinu menej energie, preto mu podľa toho upravíme dávku, aby nepriberal.“ (engine: faktor 1,6 vs. 1,8 ≈ −11 %). `kviz.js?v=20261130c`.
