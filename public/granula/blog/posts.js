@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-11-30 13:35",
+ "built": "2026-11-30 13:44",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -81,18 +81,18 @@ window.GRANULA_POSTS = {
   {
    "slug": "ako-spravne-prejst-na-nove-granule",
    "file": "content/blog/_src/ako-spravne-prejst-na-nove-granule.md",
-   "title": "Ako prejsť na nové granule bez hnačky: plán na 7 dní",
+   "title": "Ako prejsť na nové granule bez hnačky: plán na 2–3 týždne",
    "status": "draft",
    "wanted": "draft",
    "example": false,
    "published": "2026-11-18",
-   "updated": "2026-11-24",
+   "updated": "2026-11-30",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/ako-spravne-prejst-na-nove-granule/hero.webp",
-   "words": 1170,
-   "description": "Na nové granule prechádzaj postupne aspoň 7 dní. Nové krmivo pridávaj po krokoch 10, 25, 50, 75 a 90 %. Citlivý pes potrebuje 2 týždne aj viac.",
+   "words": 1199,
+   "description": "Na nové granule prechádzaj 2–3 týždne. Nové krmivo pridávaj po krokoch 10, 25, 50, 75 a 90 %, každý asi 3 dni. Citlivý pes potrebuje aj 4–6 týždňov.",
    "id": "F1",
    "category": "Problémy",
    "priority": "P1",
@@ -113,7 +113,7 @@ window.GRANULA_POSTS = {
      "id": "title-length",
      "level": "warn",
      "ok": true,
-     "msg": "Titulok má najviac 70 znakov (má 52)",
+     "msg": "Titulok má najviac 70 znakov (má 57)",
      "details": []
     },
     {
@@ -127,7 +127,7 @@ window.GRANULA_POSTS = {
      "id": "description",
      "level": "warn",
      "ok": true,
-     "msg": "Meta popis má 120–160 znakov (má 143)",
+     "msg": "Meta popis má 120–160 znakov (má 148)",
      "details": []
     },
     {
@@ -159,9 +159,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-11-30: Podľa autorky: plán na 2–3 týždne (každý krok asi 3 dni), citlivé psy 4–6 týždňov, k veterinárovi pri hnačke dlhšej ako 1 deň",
       "2026-11-24: Nové, realistickejšie fotky (ilustrácie vygenerované AI); hlavná fotka vygenerovaná nanovo",
-      "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov",
-      "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
+      "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"
      ]
     },
     {
@@ -196,7 +196,7 @@ window.GRANULA_POSTS = {
      "id": "tldr-numbers",
      "level": "warn",
      "ok": true,
-     "msg": "Krátka odpoveď a kľúčové body obsahujú aspoň 3 čísla (majú 11)",
+     "msg": "Krátka odpoveď a kľúčové body obsahujú aspoň 3 čísla (majú 14)",
      "details": []
     },
     {
@@ -380,7 +380,7 @@ window.GRANULA_POSTS = {
      "id": "atomic",
      "level": "info",
      "ok": true,
-     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 21)",
+     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 24)",
      "details": []
     },
     {
@@ -422,7 +422,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1170 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1199 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -450,8 +450,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako dlho má trvať prechod na nové granule?",
      "kind": "main",
-     "words": 188,
-     "numbers": 9,
+     "words": 200,
+     "numbers": 15,
      "question": true,
      "firstBold": true,
      "table": true,
@@ -464,7 +464,7 @@ window.GRANULA_POSTS = {
      "title": "Koľko starých a koľko nových granúl dať v ktorý deň?",
      "kind": "main",
      "words": 148,
-     "numbers": 24,
+     "numbers": 27,
      "question": true,
      "firstBold": true,
      "table": false,
@@ -489,8 +489,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako prejsť na nové granule: 7 krokov",
      "kind": "main",
-     "words": 147,
-     "numbers": 9,
+     "words": 153,
+     "numbers": 13,
      "question": false,
      "firstBold": true,
      "table": false,
@@ -515,8 +515,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Časté otázky",
      "kind": "faq",
-     "words": 142,
-     "numbers": 0,
+     "words": 141,
+     "numbers": 2,
      "question": false,
      "firstBold": true,
      "table": false,
@@ -528,8 +528,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Zhrnutie",
      "kind": "summary",
-     "words": 79,
-     "numbers": 7,
+     "words": 91,
+     "numbers": 10,
      "question": false,
      "firstBold": false,
      "table": false,

@@ -1,28 +1,29 @@
 ---
-title: "Ako prejsť na nové granule bez hnačky: plán na 7 dní"
+title: "Ako prejsť na nové granule bez hnačky: plán na 2–3 týždne"
 slug: ako-spravne-prejst-na-nove-granule
 status: draft
 id: F1
 category: "Problémy"
 priority: P1
-description: "Na nové granule prechádzaj postupne aspoň 7 dní. Nové krmivo pridávaj po krokoch 10, 25, 50, 75 a 90 %. Citlivý pes potrebuje 2 týždne aj viac."
+description: "Na nové granule prechádzaj 2–3 týždne. Nové krmivo pridávaj po krokoch 10, 25, 50, 75 a 90 %, každý asi 3 dni. Citlivý pes potrebuje aj 4–6 týždňov."
 author: marcela-glezgova
 hero: img/blog/ako-spravne-prejst-na-nove-granule/hero.webp
 hero_alt: "Zlatý retríver položil hlavu a labku na drevený kuchynský stôl a pozerá do objektívu. Na stole stoja dve misky: v modrej na kuchynskej váhe sú staré tmavohnedé granule, v zelenej nové svetlé trojuholníkové."
 hero_caption: "Pri prechode na nové granule pomáha hlavne trpezlivosť. Staré krmivo uberáš a nové pridávaš po malých krokoch. Ilustrácia vygenerovaná AI."
 published: 2026-11-18
-updated: 2026-11-24
+updated: 2026-11-30
 tldr: >
-  Na nové granule prechádzaj postupne, zvyčajne aspoň 7 dní. Nové krmivo primiešavaj do starého
-  a jeho podiel zvyšuj približne od 10 % cez 50 % až na 100 %. Citlivý pes môže potrebovať
-  2 týždne aj viac. Keď stolica zmäkne, vráť sa o krok späť. Pri krvi, zvracaní alebo hnačke
-  dlhšej ako 2 dni choď k veterinárovi.
+  Na nové granule prechádzaj postupne 2–3 týždne. Nové krmivo primiešavaj do starého
+  a jeho podiel zvyšuj od 10 % cez 50 % až na 100 %, každý krok asi 3 dni. Citlivý pes
+  môže potrebovať 4–6 týždňov. Keď stolica zmäkne, vráť sa o krok späť. Pri krvi, zvracaní
+  alebo hnačke dlhšej ako 1 deň choď k veterinárovi.
 key_points:
-  - "Väčšine psov stačí na prechod 4–7 dní. Niektoré potrebujú 4–6 týždňov."
+  - "Odporúčame prechod 2–3 týždne. Citlivé psy potrebujú aj 4–6 týždňov."
   - "Po náhlej zmene krmiva sa trávenie psa prispôsobuje asi 6 dní."
   - "Staré a nové granule miešaj podľa gramov, nie podľa odmerky."
   - "Najčastejšia chyba: držať sa kalendára. Ďalší krok urob, až keď má pes pevnú stolicu."
 changelog:
+  - "2026-11-30: Podľa autorky: plán na 2–3 týždne (každý krok asi 3 dni), citlivé psy 4–6 týždňov, k veterinárovi pri hnačke dlhšej ako 1 deň"
   - "2026-11-24: Nové, realistickejšie fotky (ilustrácie vygenerované AI); hlavná fotka vygenerovaná nanovo"
   - "2026-11-24: Štylistická korektúra: prirodzenejší slovosled a formulácie krokov"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
@@ -57,7 +58,7 @@ Postupne prechádzaj pri každej zmene: na inú značku, na inú receptúru tej 
 
 ## Ako dlho má trvať prechod na nové granule?
 
-**Väčšine zdravých dospelých psov stačí približne týždeň. Citlivý pes potrebuje 2 týždne aj viac.** Presný počet dní nestanovila žiadna štúdia. Ide o zaužívanú prax a veterinárne fakulty odporúčajú rôzne dĺžky.[^dlzka]
+**Na nové granule prechádzaj 2–3 týždne. Týždeň je pre mnohých psov málo, aj keď niektorým stačí. Citlivé psy potrebujú aj 4–6 týždňov.** Presný počet dní nestanovila žiadna štúdia. Veterinárne fakulty odporúčajú rôzne dĺžky, od 4 dní po niekoľko týždňov.[^dlzka]
 
 Tabuľka ukazuje odporúčania dvoch amerických univerzít. Cornellova univerzita má jednu z najuznávanejších veterinárnych fakúlt v USA. Na Tuftsovej univerzite píšu rady o kŕmení veterinárni špecialisti na výživu.
 
@@ -68,7 +69,7 @@ Tabuľka ukazuje odporúčania dvoch amerických univerzít. Cornellova univerzi
 | Cornell, Diarrhea | 1–2 týždne | pes, ktorý mal po zmene krmiva hnačku |
 | Tufts Petfoodology, 2019 | 4–6 týždňov | citlivé zvieratá |
 
-Niektoré psy zvládnu zmenu krmiva aj zo dňa na deň. Vopred však nevieš, či je tvoj pes medzi nimi. ==Týždeň je preto rozumný začiatok.== Ak by pes zvládol aj rýchlejšiu zmenu, stratíš len pár dní. Ak nie, predídeš hnačke.
+Niektoré psy zvládnu zmenu krmiva aj zo dňa na deň. Vopred však nevieš, či je tvoj pes medzi nimi. ==Preto odporúčame každému psovi prechod na 2–3 týždne.== Ak by pes zvládol aj rýchlejšiu zmenu, stratíš len pár dní. Ak nie, predídeš hnačke.
 
 Prechod spomaľ, ak:
 
@@ -82,31 +83,30 @@ Tempo určuje pes, nie kalendár. Ďalší krok urob, až keď má pes pevnú st
 
 ## Koľko starých a koľko nových granúl dať v ktorý deň?
 
-**Pri 7-dňovom prechode dávaj psovi postupne 10, 25, 50, 50, 75, 90 a 100 % nových granúl.** Pomer platí pre celú dennú dávku. Ak psa kŕmiš viackrát denne, dodrž pomer v každej porcii.[^schema]
+**Pri prechode na 2–3 týždne dávaj psovi postupne 10, 25, 50, 75, 90 a 100 % nových granúl a každý pomer drž asi 3 dni.** Pomer platí pre celú dennú dávku. Ak psa kŕmiš viackrát denne, dodrž pomer v každej porcii.[^schema]
 
 ::: graf
-nazov: Koľko percent dennej dávky tvoria nové granule v jednotlivé dni
+nazov: Koľko percent dennej dávky tvoria nové granule pri prechode na 2–3 týždne
 jednotka: %
-os: Deň prechodu
-zdroj: Tufts Petfoodology, Linder 2019
-zvyraznit: 7. deň
-1. deň | 10
-2. deň | 25
-3. deň | 50
-4. deň | 50
-5. deň | 75
-6. deň | 90
-7. deň | 100
+os: Dni prechodu
+zdroj: Kroky podľa Tufts Petfoodology (Linder 2019), každý krok 3 dni podľa odporúčania autorky
+zvyraznit: od 16. dňa
+1.–3. deň | 10
+4.–6. deň | 25
+7.–9. deň | 50
+10.–12. deň | 75
+13.–15. deň | 90
+od 16. dňa | 100
 :::
 
 ==Percentá počítaj z gramov, nie z odmerky.== Nové granule sú inak výdatné ako staré. Denná dávka v gramoch sa preto často líši. Podiel starých granúl počítaj z ich dennej dávky, podiel nových z dávky nových.
 
 Príklad: pes zje denne 300 g starých granúl. Jeho dávka nových granúl je 270 g.
 
-- 2. deň: 75 % zo 300 g je 225 g starých granúl, 25 % z 270 g je asi 68 g nových.
-- 5. deň: 75 g starých granúl a asi 203 g nových.
+- 4.–6. deň: 75 % zo 300 g je 225 g starých granúl, 25 % z 270 g je asi 68 g nových.
+- 10.–12. deň: 75 g starých granúl a asi 203 g nových.
 
-Citlivému psovi môžeš každý krok z grafu predĺžiť na 2 dni. Prechod potom trvá 14 dní. Zodpovedá to odporúčaniu Cornellu rozložiť prechod na 1–2 týždne, ak mal pes po zmene krmiva hnačku.
+Citlivému psovi nechaj každý krok z grafu 5–7 dní. Prechod potom trvá zhruba 4–6 týždňov, ako pri citlivých zvieratách odporúča aj Tufts.
 
 [^schema]: Schému uvádza Tufts Petfoodology (Linder, 2019) ako všeobecný návod, nie ako výsledok výskumu. Tufts tiež upozorňuje, že rovnaká odmerka dvoch krmív nemusí mať rovnaký počet kalórií.
 
@@ -136,10 +136,10 @@ Súvislosť potvrdzujú aj záznamy z veterinárnych ambulancií. Psy, ktoré ne
 **Zisti dávku, priprav si zásobu, miešaj podľa gramov a sleduj stolicu.**
 
 1. **Zisti dennú dávku oboch krmív v gramoch.** Nové granule sú inak výdatné. Percentá preto počítaj z dávky každého krmiva zvlášť.
-2. **Kúp nové granule skôr, než ti dôjdu staré.** Počas 7-dňového prechodu minieš ešte asi 3 plné denné dávky starých granúl.
+2. **Kúp nové granule skôr, než ti dôjdu staré.** Počas prechodu na 2–3 týždne minieš ešte asi 7–8 plných denných dávok starých granúl.
 3. **Odvažuj porcie na kuchynskej váhe.** Rovnaká odmerka dvoch krmív nemá rovnakú hmotnosť ani energiu. Veterinárni špecialisti na výživu preto radia krmivo vážiť, nie odmeriavať.
-4. **Začni malým podielom.** Prvý deň daj asi 10 % nových granúl, druhý deň 25 %.
-5. **Pridávaj, len keď je stolica pevná.** Na 50 % zostaň 2 dni. Potom pokračuj na 75 %, 90 % a 100 %.
+4. **Začni malým podielom.** Prvé 3 dni daj asi 10 % nových granúl, ďalšie 3 dni 25 %.
+5. **Pridávaj, len keď je stolica pevná.** Každý pomer drž asi 3 dni. Potom pokračuj na 50 %, 75 %, 90 % a 100 %.
 6. **Nepridávaj nič nové.** ==Pri nových maškrtách, zvyškoch zo stola alebo doplnkoch nespoznáš, čo spôsobilo mäkšiu stolicu.==
 7. **Sleduj stolicu, chuť do jedla a správanie psa.** Varovné znaky sú hnačka, zvracanie, veľa plynov, zápcha, bolesť a apatia.[^znaky]
 
@@ -149,13 +149,13 @@ Súvislosť potvrdzujú aj záznamy z veterinárnych ambulancií. Psy, ktoré ne
 
 ## Kedy prechod spomaliť a kedy ísť k veterinárovi?
 
-**Pri trochu mäkšej stolici prechod spomaľ. K veterinárovi choď, keď hnačka trvá dlhšie ako 2 dni alebo sa pridajú ďalšie príznaky.** Trochu mäkšia stolica je počas zmeny krmiva bežná.[^spomalit]
+**Pri trochu mäkšej stolici prechod spomaľ. K veterinárovi choď, keď hnačka trvá dlhšie ako 1 deň alebo sa pridajú ďalšie príznaky.** Trochu mäkšia stolica je počas zmeny krmiva bežná.[^spomalit]
 
-==Ak stolica zmäkne, ale pes sa správa ako zvyčajne, zostaň 1–2 dni na poslednom pomere, ktorý bol v poriadku.== Pokračuj, až keď sa stolica upraví. Pri hnačke daj psovi znova staré krmivo. Keď sa stolica spevní, začni prechod znova a pomalšie.
+==Ak stolica zmäkne, ale pes sa správa ako zvyčajne, zostaň 2–3 dni na poslednom pomere, ktorý bol v poriadku.== Pokračuj, až keď sa stolica upraví. Pri hnačke daj psovi znova staré krmivo. Keď sa stolica spevní, začni prechod znova a pomalšie.
 
 K veterinárovi choď, ak:
 
-- hnačka trvá dlhšie ako 2 dni,
+- hnačka trvá dlhšie ako 1 deň,
 - stolica je čierna ako decht alebo je v nej čerstvá krv,
 - pes opakovane zvracia,
 - je apatický, zdá sa, že ho niečo bolí, alebo dlho nechce jesť,
@@ -169,7 +169,7 @@ Ak sa hnačka vracia pri každom pokuse o prechod, problém nemusí byť v rých
 
 ## Časté otázky
 
-**Môžem prejsť na nové granule zo dňa na deň?** Niektoré psy to zvládnu, ale vopred to nevieš. Po náhlej zmene stolica často zmäkne. Bezpečnejšie je rozložiť prechod aspoň na pár dní.
+**Môžem prejsť na nové granule zo dňa na deň?** Niektoré psy to zvládnu, ale vopred to nevieš. Po náhlej zmene stolica často zmäkne. Bezpečnejšie je rozložiť prechod na 2–3 týždne.
 
 **Čo mám robiť, keď mi staré granule dôjdu skôr?** Kúp čo najmenšie balenie starých granúl a prechod dokonči. Ak sa to nedá, rozdeľ nové krmivo na viac menších porcií za deň a sleduj stolicu.
 
@@ -181,8 +181,8 @@ Ak sa hnačka vracia pri každom pokuse o prechod, problém nemusí byť v rých
 
 ## Zhrnutie
 
-- Na nové granule prechádzaj postupne, zvyčajne aspoň 7 dní. Podiel nového krmiva zvyšuj približne od 10 % po 100 %.
-- Dĺžka 4–14 dní je zaužívaná prax, nie výsledok štúdie. Rozhoduje stolica a správanie psa.
-- Citlivému psovi nechaj každý krok 2 dni. Pri mäkšej stolici sa vráť o krok späť.
-- K veterinárovi choď pri hnačke dlhšej ako 2 dni, krvi v stolici, zvracaní alebo apatii.
+- Na nové granule prechádzaj postupne 2–3 týždne. Podiel nového krmiva zvyšuj od 10 % po 100 %, každý krok asi 3 dni.
+- Odporúčania sa líšia od 4 dní po 6 týždňov a nevychádzajú zo štúdií. Týždeň je pre mnohých psov málo. Rozhoduje stolica a správanie psa.
+- Citlivému psovi nechaj každý krok 5–7 dní. Pri mäkšej stolici sa vráť o krok späť.
+- K veterinárovi choď pri hnačke dlhšej ako 1 deň, krvi v stolici, zvracaní alebo apatii.
 - Ďalší krok: zisti dennú dávku nových granúl v gramoch a odváž si prvý deň prechodu.
