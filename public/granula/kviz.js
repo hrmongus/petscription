@@ -18,6 +18,7 @@
   var BLANK = { dogname: "", sex: "", breed: "krizenec-stredny", kg: 17, years: "", months: "", weeks: "",
     activity: "", neutered: "", pregnant: "", body: "", focus: [], allergies: [], breedSet: false, bag: "", plan: "mesiac", ordered: false, recipe: "", recipeFor: "", bagKey: "" };
   var state = JSON.parse(JSON.stringify(BLANK));
+  var SWAP_OFF = true; // „… neznáša tento proteín?“ zatiaľ skryté (30. 11. 2026), viac pri renderSwap
   try { Object.assign(state, JSON.parse(sessionStorage.getItem(KEY)) || {}); } catch (e) {}
   if (!(state.plan in E.PARAMS.plans)) state.plan = "mesiac";
   if (state.breed !== BLANK.breed) state.breedSet = true; // starší uložený stav bez príznaku // napr. zrušená možnosť „na 3 mesiace“
@@ -141,7 +142,10 @@
   var shipEur = function (n) { return n === 0 ? "zadarmo" : eur(n); }; // doprava: 0 = zadarmo
   var num = function (n, d) { return (d ? n.toFixed(d) : String(Math.round(n))).replace(".", ","); };
   function plural(n, one, few, many) { return n === 1 ? one : (n >= 2 && n <= 4 ? few : many); }
-  function result() { return E.compute(state, params); }
+  function result() {
+    if (SWAP_OFF && state.recipe) { state.recipe = ""; state.recipeFor = ""; } // výmena receptúry je zatiaľ skrytá
+    return E.compute(state, params);
+  }
 
 
   /* ---------------- plemeno, váha, vek ---------------- */
@@ -414,6 +418,7 @@
     if (blocked.length) return "Výrobca ju neodporúča pri: " + blocked.map(function (x) { return lower(x.label); }).join(", ") + ".";
     return "Výrobca ju určuje pre: " + e.fitFor.map(function (x) { return lower(x.label); }).join("; ") + ".";
   }
+  // „… neznáša tento proteín?“ (výmena receptúry) je od 30. 11. 2026 zatiaľ skrytá (mätúce); kód ostáva, zapne sa SWAP_OFF = false
   function renderSwap(r) {
     var p = r.product, rec = r.recommended;
     var note = $("swap-note");
@@ -422,7 +427,7 @@
     $("swap-q").textContent = state.dogname + " neznáša tento proteín?";
     // všetky ostatné receptúry; spoločné mäso so súčasnou je pri nich vyznačené
     var alts = E.PRODUCTS.filter(function (x) { return x !== p; });
-    $("r-swap").hidden = !alts.length;
+    $("r-swap").hidden = SWAP_OFF || !alts.length;
     if (alts.every(function (x) { return x.id !== swapPick; })) swapPick = null;
     $("swap-list").innerHTML = alts.map(function (x) {
       var ok = r.products.filter(function (e) { return e.product === x; })[0].eligible;
