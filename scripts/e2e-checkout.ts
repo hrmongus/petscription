@@ -104,7 +104,7 @@ async function main() {
     const peText = (await frame.locator('body').innerText()).replace(/\s+/g, ' ');
     const pageText = (await page.locator('#pay-stripe').innerText()).replace(/\s+/g, ' ');
     check(!/odber|každ[éý]ch? \d|telef|krajina|country|ulož|e-mail/i.test(peText), `Payment Element bez odberu, intervalu, e-mailu, telefónu, krajiny, ukladania do Link („${peText.slice(0, 120)}“)`);
-    const stars = await page.evaluate(() => ['email', 'phone', 'fname', 'lname'].map((id) => getComputedStyle(document.getElementById(id)!.closest('label')!.querySelector('span')!, '::after').content));
+    const stars = await page.evaluate(() => ['email', 'phone', 'fname', 'lname'].map((id) => getComputedStyle(document.getElementById(id)!.closest('.pf')!.querySelector(':scope > span, :scope > label')!, '::after').content));
     check(stars.every((c: string) => c.includes('*')), `povinné polia s hviezdičkou (${stars.join(' ')})`);
     console.log('   sekcia Platba:', pageText.slice(0, 160));
     const btnLabel = (await page.locator('#p-submit').innerText()).trim();
