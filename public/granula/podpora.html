@@ -33,6 +33,12 @@
 .sp-topic{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px 20px 22px;border:2px solid var(--n);background:var(--ml);color:var(--n);text-decoration:none}
 .sp-topic b{font-size:17px;font-weight:900;text-transform:uppercase;line-height:1.15}
 .sp-topic span{font-size:14px;line-height:1.45}
+.sp-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.sp-list a{display:flex;flex-direction:column;gap:8px;height:100%;padding:20px;border:2px solid var(--n);background:var(--ml);color:var(--n);text-decoration:none}
+.sp-list a:hover{background:var(--n);color:var(--m)}
+.sp-list b{font-size:17px;font-weight:900;line-height:1.2}
+.sp-list span{font-size:14px;line-height:1.45}
+.sp-guides .head{margin-bottom:28px}
 .sp-topic i{position:absolute;left:20px;bottom:16px;font-style:normal;font-weight:900;font-size:20px}
 
 .sp-tips{font-size:14px;line-height:1.5}
@@ -105,6 +111,17 @@
   </div>
 </section>
 
+<!-- PODPORA-CLANKY:START (vygenerované build.py) -->
+<section id="navody" class="sec sp-guides bt" hidden>
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Návody</div>
+      <h2 class="h2">Poradíš si <span class="ac">aj sám.</span></h2>
+    </div>
+    <ul class="sp-list"></ul>
+  </div>
+</section>
+<!-- PODPORA-CLANKY:END -->
 <section id="otazky" class="sec faq bt">
   <div class="wrap">
     <div class="head">

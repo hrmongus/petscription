@@ -191,3 +191,7 @@ html.embed .topbar,html.embed .site-head,html.embed .foot,html.embed .cookie-bar
   .bl-log ul{display:block}
   .bl-sources a::after{content:none}
 }
+/* podporné články (build.py support_html, zadanie 12/2026) */
+.sp-article .sp-lead{font-size:18px;line-height:1.5;margin-top:12px}
+.sp-more{margin:40px 0 0;padding:20px 22px;border:2px solid var(--n);background:var(--ml);font-size:15px;line-height:1.55}
+.sp-more a{color:var(--n);font-weight:800;text-decoration:underline;text-underline-offset:3px;margin-left:4px}

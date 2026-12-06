@@ -83,5 +83,6 @@ export function headers(): Header[] {
     // interné stránky: meta noindex majú v HTML, hlavička je druhá poistka (SPEC P0); admin-vypocet je od P3 v admin/ (manazer.granula.sk)
     { source: '/admin-blog/:path*', headers: NOINDEX },
     { source: '/blog/nahlad/:path*', headers: NOINDEX },
+    { source: '/podpora/nahlad/:path*', headers: NOINDEX },
   ];
 }

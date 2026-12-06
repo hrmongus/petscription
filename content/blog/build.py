@@ -9,7 +9,11 @@ Výstup:
   public/granula/blog/index.html                 zoznam publikovaných článkov
   public/granula/blog/<slug>/index.html          publikovaný článok (statické HTML, bez JS)
   public/granula/blog/nahlad/<slug>/index.html   náhľad každého článku (noindex), aj konceptov
-  public/granula/blog/posts.js                   dáta pre /admin-blog/ (kontrola, sekcie)
+  public/granula/blog/posts.js                   dáta pre /admin-blog/ (kontrola, sekcie; blog aj podpora)
+Podporné články (zadanie 12/2026, spravujú sa rovnako ako blog, v redakcii záložka „Support“):
+  content/blog/_podpora/*.md                     zdroje (rovnaký formát; kontrola iba SUPPORT_RULES, bez GEO pravidiel blogu)
+  public/granula/podpora/<slug>/index.html       publikovaný článok, zoznam na public/granula/podpora.html
+  public/granula/podpora/nahlad/<slug>/index.html  náhľad (noindex)
   public/granula/sitemap.xml, public/robots.txt
 
 Bez závislostí: len štandardná knižnica Pythonu 3.
@@ -29,6 +33,10 @@ REPO = os.path.dirname(os.path.dirname(HERE))
 SITE_DIR = os.path.join(REPO, "public", "granula")  # web (Next.js ho servíruje z koreňa domény, next.config.ts)
 OUT = os.path.join(SITE_DIR, "blog")                # výstup buildu: public/granula/blog/
 SRC = os.path.join(HERE, "_src")
+SUPPORT_SRC = os.path.join(HERE, "_podpora")
+SUPPORT_OUT = os.path.join(SITE_DIR, "podpora")      # celý priečinok je vygenerovaný (build ho zmaže a zapíše znova)
+# podporné články: iba pravidlá, ktoré dávajú zmysel pre krátky návod (nie autor, sumár, zdroje… z GEO blogu)
+SUPPORT_RULES = {"title", "title-length", "description", "dates", "changelog", "img-alt", "img-placeholder", "img-files", "footnotes", "claims", "recipe-names", "ty-form", "emoji"}
 
 # Verejná adresa webu (bez lomky na konci). Zmeniť, keď bude doména nasmerovaná inak.
 BASE_URL = "https://www.granula.sk"  # web je v public/granula/, Next.js ho servíruje z koreňa (next.config.ts)
@@ -581,7 +589,7 @@ def relink(fragment, pre):
     return re.sub(r'(href|src)="([^"]*)"', fix, fragment)
 
 
-def page(*, pre, title, description, canonical, body, noindex=False, jsonld=None, current_blog=True, image=None):
+def page(*, pre, title, description, canonical, body, noindex=False, jsonld=None, current_blog=True, image=None, og_type="article"):
     topbar, header, footer = site_parts()
     header = relink(header, pre)
     if current_blog:
@@ -598,7 +606,7 @@ def page(*, pre, title, description, canonical, body, noindex=False, jsonld=None
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{html.escape(description)}">
 {robots}{embed}<link rel="canonical" href="{canonical}">
-<meta property="og:type" content="article">
+<meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(description)}">
 <meta property="og:url" content="{canonical}">{og_img}
@@ -714,6 +722,74 @@ def article_html(post, pre, preview):
     {src_html}
   </div>
 </article>"""
+
+
+def support_html(post, pre, preview):
+    """Podporný článok: rovnaké telo ako blog (md_blocks), bez autora, sumáru a zdrojov; na konci kontakt na podporu."""
+    m = post["meta"]
+    banner = ""
+    if preview:
+        st = {"draft": "Koncept", "published": "Publikované", "blocked": "Zablokované kontrolou"}[post["status"]]
+        banner = ('<div class="bl-preview" role="note"><b>Náhľad · %s</b> Táto stránka nie je verejná ani indexovaná. '
+                  '<a href="%sadmin-blog/#%s">Späť do redakcie</a></div>' % (st, pre, post["slug"]))
+    FN["order"] = []
+    body_html = render_blocks(post["blocks"], pre)
+    notes = post.get("notes") or {}
+    fn_html = ""
+    if FN["order"]:
+        fn_html = ('<section class="bl-notes" aria-labelledby="poznamky"><h2 id="poznamky">Poznámky</h2><ol>%s</ol></section>'
+                   % "".join('<li id="fn-%s">%s <a href="#fnref-%s" aria-label="Späť do textu">↩</a></li>' % (slugify(f), inline(notes.get(f, "")), slugify(f))
+                             for f in list(FN["order"])))
+    upd = str(m.get("updated", ""))
+    lead = '<p class="sp-lead">%s</p>' % inline(m["lead"]) if m.get("lead") else ""
+    return f"""{banner}<article class="bl-article sp-article">
+  <div class="wrap bl-col">
+    <nav class="bl-crumbs" aria-label="Omrvinky"><a href="{pre}index.html">Granula</a> / <a href="{pre}podpora.html">Podpora</a></nav>
+    <header class="bl-head">
+      <p class="bl-date">Aktualizované <time datetime="{upd}">{num_date(upd)}</time></p>
+      <h1>{inline(m["title"])}</h1>
+      {lead}
+    </header>
+    <div class="bl-body">
+{body_html}
+    </div>
+    {fn_html}
+    <aside class="sp-more" aria-label="Kontakt na podporu"><b>Nenašiel si odpoveď?</b> Napíš nám na <b>podpora@granula.sk</b>, odpovieme do 24 hodín v pracovné dni. <a href="{pre}podpora.html">Späť na Podporu</a></aside>
+  </div>
+</article>"""
+
+
+SUPPORT_START, SUPPORT_END = "<!-- PODPORA-CLANKY:START (vygenerované build.py) -->", "<!-- PODPORA-CLANKY:END -->"
+
+
+def support_section(posts):
+    """Zoznam publikovaných podporných článkov na public/granula/podpora.html. Bez článkov je skrytý."""
+    items = "".join('<li><a href="podpora/%s/"><b>%s</b><span>%s</span></a></li>' % (p["slug"], inline(p["meta"]["title"]), html.escape(plain(p["meta"].get("description", ""))))
+                    for p in posts)
+    hidden = "" if posts else " hidden"
+    return f"""{SUPPORT_START}
+<section id="navody" class="sec sp-guides bt"{hidden}>
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">Návody</div>
+      <h2 class="h2">Poradíš si <span class="ac">aj sám.</span></h2>
+    </div>
+    <ul class="sp-list">{items}</ul>
+  </div>
+</section>
+{SUPPORT_END}"""
+
+
+def write_support_list(posts):
+    path = os.path.join(SITE_DIR, "podpora.html")
+    s = open(path, encoding="utf-8").read()
+    if SUPPORT_START not in s or SUPPORT_END not in s:
+        print("PROBLÉM public/granula/podpora.html nemá značky %s … %s, zoznam návodov sa nevložil" % (SUPPORT_START, SUPPORT_END))
+        return
+    a, b = s.index(SUPPORT_START), s.index(SUPPORT_END) + len(SUPPORT_END)
+    new = s[:a] + support_section(posts) + s[b:]
+    if new != s:
+        write(path, new)
 
 
 def author_page(a, posts):
@@ -873,15 +949,17 @@ def apply_author(meta, authors):
     meta["author_web"] = a.get("web", "")
 
 
-def load_posts():
+def load_posts(src=None, kind="blog"):
+    src = src or SRC
     posts, problems = [], []
     AUTH.update(load_authors()[0])
-    if not os.path.isdir(SRC):
+    if not os.path.isdir(src):
         return posts, problems
-    for fn in sorted(os.listdir(SRC)):
+    rel = "content/blog/%s/" % os.path.basename(src)
+    for fn in sorted(os.listdir(src)):
         if not fn.endswith(".md") or fn.startswith("_"):
             continue
-        path = os.path.join(SRC, fn)
+        path = os.path.join(src, fn)
         try:
             meta, body = parse_frontmatter(open(path, encoding="utf-8").read())
         except ValueError as e:
@@ -892,7 +970,7 @@ def load_posts():
             problems.append("%s: slug „%s“ smie mať len malé písmená bez diakritiky, číslice a pomlčky" % (fn, slug))
             continue
         if meta.get("status") == "namet":
-            posts.append({"file": "content/blog/_src/" + fn, "slug": slug, "meta": meta, "blocks": [], "sections": [],
+            posts.append({"kind": kind, "file": rel + fn, "slug": slug, "meta": meta, "blocks": [], "sections": [],
                           "lint": [], "words": 0, "status": "namet", "wanted": "namet"})
             continue
         apply_author(meta, AUTH)
@@ -905,10 +983,12 @@ def load_posts():
         missing_fn = sorted(set(re.findall(r"\[\^([^\]]+)\]", body)) - set(notes))
         results.append({"id": "footnotes", "level": "error", "ok": not missing_fn,
                         "msg": "Každá poznámka [^id] v texte má definíciu „[^id]: text“", "details": missing_fn})
+        if kind == "support":
+            results = [r for r in results if r["id"] in SUPPORT_RULES]
         errors = [r for r in results if r["level"] == "error" and not r["ok"]]
         want = meta.get("status", "draft")
         status = "published" if want == "published" and not errors else ("blocked" if want == "published" else "draft")
-        posts.append({"file": "content/blog/_src/" + fn, "slug": slug, "meta": meta, "blocks": blocks, "sections": secs, "notes": notes,
+        posts.append({"kind": kind, "file": rel + fn, "slug": slug, "meta": meta, "blocks": blocks, "sections": secs, "notes": notes,
                       "lint": results, "words": total, "status": status, "wanted": want})
     slugs = [p["slug"] for p in posts]
     for s in set(slugs):
@@ -1002,12 +1082,17 @@ def jsonld(post, url):
 
 def build(check_only=False):
     posts, problems = load_posts()
+    support, sproblems = load_posts(SUPPORT_SRC, "support")
+    problems += sproblems
+    blog_slugs = {p["slug"] for p in posts}
+    problems += ["podpora: slug „%s“ je použitý aj v blogu (redakcia ich rozlišuje podľa slugu)" % p["slug"] for p in support if p["slug"] in blog_slugs]
+    spub = sorted([p for p in support if p["status"] == "published"], key=lambda p: str(p["meta"].get("order", "999")).zfill(3) + str(p["meta"].get("title", "")))
     pub = sorted([p for p in posts if p["status"] == "published"], key=lambda p: str(p["meta"].get("updated", "")), reverse=True)
 
     ideas = [p for p in posts if p["status"] == "namet"]
     if ideas:
         print("NÁMETY       %d (%s)" % (len(ideas), ", ".join("%s: %d" % (k, sum(1 for p in ideas if p["meta"].get("priority") == k)) for k in ("P1", "P2", "P3"))))
-    for p in posts:
+    for p in posts + support:
         if p["status"] == "namet":
             continue
         e = [r for r in p["lint"] if r["level"] == "error" and not r["ok"]]
@@ -1020,7 +1105,7 @@ def build(check_only=False):
     for x in problems:
         print("PROBLÉM", x)
     if check_only:
-        return 1 if problems or any(p["status"] == "blocked" for p in posts) else 0
+        return 1 if problems or any(p["status"] == "blocked" for p in posts + support) else 0
 
     # vyčistiť staré výstupy (článkové priečinky a náhľady), ponechať zdroje a statické súbory
     keep = {"blog.css", "nahlad-pdf"}
@@ -1047,6 +1132,23 @@ def build(check_only=False):
                   page(pre="../../", title=title, description=m.get("description", ""), canonical=url,
                        body=article_html(p, "../../", False), jsonld=jsonld(p, url), image=str(m.get("hero", ""))))
     write(os.path.join(OUT, "index.html"), index_html(pub))
+    # podporné články: celý public/granula/podpora/ je vygenerovaný
+    if os.path.isdir(SUPPORT_OUT):
+        shutil.rmtree(SUPPORT_OUT)
+    for p in support:
+        if p["status"] == "namet":
+            continue
+        url = "%s/podpora/%s/" % (BASE_URL, p["slug"])
+        m = p["meta"]
+        title = "%s — Podpora Granula" % m["title"]
+        write(os.path.join(SUPPORT_OUT, "nahlad", p["slug"], "index.html"),
+              page(pre="../../../", title="Náhľad: " + title, description=m.get("description", ""), canonical=url,
+                   body=support_html(p, "../../../", True), noindex=True, current_blog=False))
+        if p["status"] == "published":
+            write(os.path.join(SUPPORT_OUT, p["slug"], "index.html"),
+                  page(pre="../../", title=title, description=m.get("description", ""), canonical=url,
+                       body=support_html(p, "../../", False), current_blog=False))
+    write_support_list(spub)
     for aid, a in AUTH.items():
         mine = [p for p in pub if p["meta"].get("author_id") == aid]
         write(os.path.join(OUT, "autori", aid, "index.html"), author_page(a, mine))
@@ -1057,19 +1159,24 @@ def build(check_only=False):
                   "photo": str(a.get("photo", "")), "photoOk": bool(a.get("photo")) and not is_placeholder(str(a.get("photo"))),
                   "page": "../blog/autori/%s/index.html" % aid,
                   "articles": [p["slug"] for p in posts if p["meta"].get("author_id") == aid]} for aid, a in AUTH.items()]
+    def preview_of(p):
+        return ("../podpora/nahlad/%s/index.html" if p["kind"] == "support" else "../blog/nahlad/%s/index.html") % p["slug"]
+
+    def live_of(p):
+        return ("../podpora/%s/index.html" if p["kind"] == "support" else "../blog/%s/index.html") % p["slug"]
     manifest = {"authors": authors_m, "built": dt.datetime.now().strftime("%Y-%m-%d %H:%M"), "base": BASE_URL, "problems": problems, "posts": [{
-        "slug": p["slug"], "file": p["file"], "title": p["meta"].get("title", ""), "status": p["status"], "wanted": p["wanted"],
+        "kind": p["kind"], "slug": p["slug"], "file": p["file"], "title": p["meta"].get("title", ""), "status": p["status"], "wanted": p["wanted"],
         "example": bool(p["meta"].get("example")), "published": str(p["meta"].get("published", "")), "updated": str(p["meta"].get("updated", "")),
         "author": p["meta"].get("author", ""), "authorId": p["meta"].get("author_id", ""), "authorPhoto": str(p["meta"].get("author_photo", "")), "hero": str(p["meta"].get("hero", "")), "words": p["words"], "description": p["meta"].get("description", ""),
         "id": p["meta"].get("id", ""), "category": p["meta"].get("category", ""), "priority": p["meta"].get("priority", ""),
         "brief": p["meta"].get("brief", ""), "angle": p["meta"].get("angle", ""),
-        "preview": "../blog/nahlad/%s/index.html" % p["slug"] if p["status"] != "namet" else None,
-        "pdf": ("../blog/nahlad-pdf/%s.pdf" % p["slug"]) if p["slug"] in pdfs else None, "live": "../blog/%s/index.html" % p["slug"] if p["status"] == "published" else None,
+        "preview": preview_of(p) if p["status"] != "namet" else None,
+        "pdf": ("../blog/nahlad-pdf/%s.pdf" % p["slug"]) if p["slug"] in pdfs and p["kind"] == "blog" else None, "live": live_of(p) if p["status"] == "published" else None,
         "lint": p["lint"],
         "sections": [{"title": s["title"], "kind": s["kind"], "words": s["words"], "numbers": s["numbers"], "question": s["question"],
                       "firstBold": s["first_bold"], "table": s["has_table"], "steps": s["has_ol"],
                       "images": s["images"], "charts": s["charts"], "offers": s["offers"]} for s in p["sections"]],
-    } for p in posts]}
+    } for p in posts + support]}
     write(os.path.join(OUT, "posts.js"), "/* vygenerované build.py — needitovať */\nwindow.GRANULA_POSTS = %s;\n" % json.dumps(manifest, ensure_ascii=False, indent=1))
 
     # statické stránky bez lastmod (dátum buildu by klamal); blog podľa najnovšieho článku, články podľa `updated`
@@ -1077,17 +1184,18 @@ def build(check_only=False):
     urls = [(BASE_URL + "/", ""), (BASE_URL + "/granule-na-mieru", ""), (BASE_URL + "/podpora", ""), (BASE_URL + "/garancia", ""), (BASE_URL + "/blog/", last)]
     urls += [("%s/blog/%s/" % (BASE_URL, p["slug"]), str(p["meta"].get("updated", ""))) for p in pub]
     urls += [("%s/blog/autori/%s/" % (BASE_URL, aid), "") for aid in AUTH if any(p["meta"].get("author_id") == aid for p in pub)]
+    urls += [("%s/podpora/%s/" % (BASE_URL, p["slug"]), str(p["meta"].get("updated", ""))) for p in spub]
     write(os.path.join(SITE_DIR, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n'
           % "".join("  <url><loc>%s</loc>%s</url>\n" % (html.escape(u), "<lastmod>%s</lastmod>" % d if d else "") for u, d in urls))
     bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Claude-User", "Claude-SearchBot", "Google-Extended", "Bingbot", "Googlebot"]
     path = BASE_URL.split("://", 1)[1].split("/", 1)[1] if BASE_URL.count("/") > 2 else ""
     pfx = "/" + path if path else ""
-    dis = ["%s/admin-blog/" % pfx, "%s/blog/nahlad/" % pfx, "%s/blog/nahlad-pdf/" % pfx, "%s/admin-vypocet" % pfx]
+    dis = ["%s/admin-blog/" % pfx, "%s/blog/nahlad/" % pfx, "%s/blog/nahlad-pdf/" % pfx, "%s/podpora/nahlad/" % pfx, "%s/admin-vypocet" % pfx]
     robots = "# vygenerované content/blog/build.py\n# AI vyhľadávače sú výslovne povolené (GEO); súkromné stránky zakázané všetkým.\n\n"
     robots += "".join("User-agent: %s\n" % b for b in bots) + "".join("Disallow: %s\n" % d for d in dis) + "Allow: /\n\n"
     robots += "User-agent: *\n" + "".join("Disallow: %s\n" % d for d in dis) + "Allow: /\n\nSitemap: %s/sitemap.xml\n" % BASE_URL
     write(os.path.join(REPO, "public", "robots.txt"), robots)
-    print("\nHotovo: %d článkov (%d publikovaných), %d námetov. Redakcia: public/granula/admin-blog/" % (len(posts) - len(ideas), len(pub), len(ideas)))
+    print("\nHotovo: %d článkov (%d publikovaných), %d námetov, %d podporných (%d publikovaných). Redakcia: public/granula/admin-blog/" % (len(posts) - len(ideas), len(pub), len(ideas), len(support), len(spub)))
     return 1 if problems else 0
 
 

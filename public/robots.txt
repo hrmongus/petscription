@@ -14,6 +14,7 @@ User-agent: Googlebot
 Disallow: /admin-blog/
 Disallow: /blog/nahlad/
 Disallow: /blog/nahlad-pdf/
+Disallow: /podpora/nahlad/
 Disallow: /admin-vypocet
 Allow: /
 
@@ -21,6 +22,7 @@ User-agent: *
 Disallow: /admin-blog/
 Disallow: /blog/nahlad/
 Disallow: /blog/nahlad-pdf/
+Disallow: /podpora/nahlad/
 Disallow: /admin-vypocet
 Allow: /
 

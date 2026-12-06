@@ -22,11 +22,12 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-11-30 15:47",
+ "built": "2026-12-06 09:13",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
   {
+   "kind": "blog",
    "slug": "ako-citat-zlozenie-granul",
    "file": "content/blog/_src/ako-citat-zlozenie-granul.md",
    "title": "Ako čítať zloženie granúl (a nenechať sa oklamať)",
@@ -53,6 +54,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "ako-skladovat-granule",
    "file": "content/blog/_src/ako-skladovat-granule.md",
    "title": "Ako skladovať granule a ako dlho vydržia po otvorení",
@@ -79,6 +81,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "ako-spravne-prejst-na-nove-granule",
    "file": "content/blog/_src/ako-spravne-prejst-na-nove-granule.md",
    "title": "Ako prejsť na nové granule bez hnačky: plán na 2–3 týždne",
@@ -541,6 +544,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "ako-zistit-ci-ma-pes-idealnu-vahu",
    "file": "content/blog/_src/ako-zistit-ci-ma-pes-idealnu-vahu.md",
    "title": "Ako zistiť, či má pes ideálnu váhu (BCS)",
@@ -567,6 +571,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "aktivny-a-sportovy-pes-co-potrebuje-navyse",
    "file": "content/blog/_src/aktivny-a-sportovy-pes-co-potrebuje-navyse.md",
    "title": "Aktívny a športový pes: čo potrebuje navyše",
@@ -593,6 +598,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "bataty-a-zemiaky-v-granulach",
    "file": "content/blog/_src/bataty-a-zemiaky-v-granulach.md",
    "title": "Batáty a zemiaky v granulách",
@@ -619,6 +625,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "bielkoviny-nicia-oblicky",
    "file": "content/blog/_src/bielkoviny-nicia-oblicky.md",
    "title": "Bielkoviny ničia obličky",
@@ -645,6 +652,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "cerstve-maso-dehydrovane-maso-masova-mucka",
    "file": "content/blog/_src/cerstve-maso-dehydrovane-maso-masova-mucka.md",
    "title": "Čerstvé mäso, sušené či múčka: koľko mäsa je naozaj v granulách",
@@ -1121,6 +1129,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "co-pes-nesmie-jest-kompletny-zoznam",
    "file": "content/blog/_src/co-pes-nesmie-jest-kompletny-zoznam.md",
    "title": "Čo pes nesmie jesť: kompletný zoznam",
@@ -1147,6 +1156,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "co-znamena-26-16-na-vreci",
    "file": "content/blog/_src/co-znamena-26-16-na-vreci.md",
    "title": "Čo znamená 26/16 na vreci? Bielkoviny, tuk, vláknina, popol",
@@ -1173,6 +1183,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "dokedy-krmit-stenacie-granule",
    "file": "content/blog/_src/dokedy-krmit-stenacie-granule.md",
    "title": "Dokedy kŕmiť šteňacie granule?",
@@ -1199,6 +1210,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "drahsie-krmivo-lepsie-krmivo",
    "file": "content/blog/_src/drahsie-krmivo-lepsie-krmivo.md",
    "title": "Drahšie krmivo = lepšie krmivo",
@@ -1225,6 +1237,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "eliminacna-dieta-krok-za-krokom",
    "file": "content/blog/_src/eliminacna-dieta-krok-za-krokom.md",
    "title": "Eliminačná diéta krok za krokom",
@@ -1251,6 +1264,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "farba-a-konzistencia-stolice-psa-tabulka",
    "file": "content/blog/_src/farba-a-konzistencia-stolice-psa-tabulka.md",
    "title": "Farba a konzistencia stolice psa: tabuľka",
@@ -1277,6 +1291,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "glukozamin-a-chondroitin-funguju-naozaj",
    "file": "content/blog/_src/glukozamin-a-chondroitin-funguju-naozaj.md",
    "title": "Glukozamín a chondroitín: fungujú naozaj?",
@@ -1303,6 +1318,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "grain-free-granule-ano-alebo-nie",
    "file": "content/blog/_src/grain-free-granule-ano-alebo-nie.md",
    "title": "Grain-free granule: áno alebo nie?",
@@ -1329,6 +1345,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "grain-free-je-vzdy-zdravsie",
    "file": "content/blog/_src/grain-free-je-vzdy-zdravsie.md",
    "title": "Grain-free je vždy zdravšie",
@@ -1355,6 +1372,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "granula-vs-psi-bufet",
    "file": "content/blog/_src/granula-vs-psi-bufet.md",
    "title": "Granula alebo PsiBufet? Zloženie, cena na deň a skladovanie",
@@ -1856,6 +1874,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "granule-barf-konzervy-alebo-varene",
    "file": "content/blog/_src/granule-barf-konzervy-alebo-varene.md",
    "title": "Granule, BARF, konzervy alebo varené: čo je najlepšie?",
@@ -1882,6 +1901,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "granule-cistia-zuby",
    "file": "content/blog/_src/granule-cistia-zuby.md",
    "title": "Granule čistia zuby",
@@ -1908,6 +1928,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "gravidna-a-dojciaca-suka-ako-krmit",
    "file": "content/blog/_src/gravidna-a-dojciaca-suka-ako-krmit.md",
    "title": "Gravidná a dojčiaca suka: ako kŕmiť",
@@ -1934,6 +1955,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "hnacka-po-novych-granulach-co-robit",
    "file": "content/blog/_src/hnacka-po-novych-granulach-co-robit.md",
    "title": "Pes má po nových granulách hnačku: čo robiť a kedy k veterinárovi",
@@ -2383,6 +2405,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "hnede-fliaky-pod-ocami-slzenie",
    "file": "content/blog/_src/hnede-fliaky-pod-ocami-slzenie.md",
    "title": "Hnedé fliaky pod očami a slzenie: súvis s krmivom?",
@@ -2409,6 +2432,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "hrach-strukoviny-granule-ochorenie-srdca",
    "file": "content/blog/_src/hrach-strukoviny-granule-ochorenie-srdca.md",
    "title": "Hrach a strukoviny v granulách: súvis s ochorením srdca?",
@@ -2435,6 +2459,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "hypoalergenne-holisticke-human-grade",
    "file": "content/blog/_src/hypoalergenne-holisticke-human-grade.md",
    "title": "Hypoalergénne“, „holistické“, „human grade“, „superprémiové“: čo je regulované a čo marketing",
@@ -2461,6 +2486,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "idealna-vaha-psa-test-kondicie",
    "file": "content/blog/_src/idealna-vaha-psa-test-kondicie.md",
    "title": "Ideálna váha psa / test kondície (BCS)",
@@ -2487,6 +2513,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "je-kukurica-v-granulach-zla",
    "file": "content/blog/_src/je-kukurica-v-granulach-zla.md",
    "title": "Kukurica v granulách: kedy psovi nevadí a kedy je problém",
@@ -2966,6 +2993,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "jedovate-rastliny-pre-psov",
    "file": "content/blog/_src/jedovate-rastliny-pre-psov.md",
    "title": "Jedovaté rastliny pre psov (izbové aj záhradné)",
@@ -2992,6 +3020,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kalkulacka-kolko-granul-denne",
    "file": "content/blog/_src/kalkulacka-kolko-granul-denne.md",
    "title": "Kalkulačka: koľko granúl denne",
@@ -3018,6 +3047,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kastrovany-pes-pribera-co-s-tym",
    "file": "content/blog/_src/kastrovany-pes-pribera-co-s-tym.md",
    "title": "Kastrovaný pes priberá: čo s tým",
@@ -3044,6 +3074,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kedy-je-vhodne-nasadit-monoproteinove-granule",
    "file": "content/blog/_src/kedy-je-vhodne-nasadit-monoproteinove-granule.md",
    "title": "Kedy je vhodné nasadiť monoproteínové granule?",
@@ -3070,6 +3101,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kedy-prejst-na-senior-krmivo",
    "file": "content/blog/_src/kedy-prejst-na-senior-krmivo.md",
    "title": "Kedy prejsť na senior krmivo?",
@@ -3096,6 +3128,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kolko-granul-denne-pes",
    "file": "content/blog/_src/kolko-granul-denne-pes.md",
    "title": "Koľko granúl denne má môj pes dostať?",
@@ -3122,6 +3155,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kolko-krmiva-zje-stena",
    "file": "content/blog/_src/kolko-krmiva-zje-stena.md",
    "title": "Koľko krmiva zje šteňa: tabuľka podľa veku a plemena",
@@ -3148,6 +3182,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kolko-ma-pes-pit-pri-granulach",
    "file": "content/blog/_src/kolko-ma-pes-pit-pri-granulach.md",
    "title": "Koľko má pes piť pri granulách",
@@ -3174,6 +3209,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kolko-stoji-pes-mesacne",
    "file": "content/blog/_src/kolko-stoji-pes-mesacne.md",
    "title": "Koľko stojí pes mesačne",
@@ -3200,6 +3236,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kompletne-vs-doplnkove-krmivo",
    "file": "content/blog/_src/kompletne-vs-doplnkove-krmivo.md",
    "title": "Kompletné vs. doplnkové krmivo, FEDIAF štandardy",
@@ -3226,6 +3263,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "konzervanty-v-granulach-co-je-bezpecne",
    "file": "content/blog/_src/konzervanty-v-granulach-co-je-bezpecne.md",
    "title": "Konzervanty v granulách: čo je bezpečné?",
@@ -3252,6 +3290,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "krmit-raz-alebo-dvakrat-denne",
    "file": "content/blog/_src/krmit-raz-alebo-dvakrat-denne.md",
    "title": "Kŕmiť raz alebo dvakrát denne?",
@@ -3278,6 +3317,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "kuracie-maso-v-granulach-ano-alebo-nie",
    "file": "content/blog/_src/kuracie-maso-v-granulach-ano-alebo-nie.md",
    "title": "Kuracie mäso v granulách: kedy je v poriadku a kedy sa mu vyhnúť",
@@ -3770,6 +3810,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "makke-vs-tvrde-granule",
    "file": "content/blog/_src/makke-vs-tvrde-granule.md",
    "title": "Mäkké vs. tvrdé granule, veľkosť granule",
@@ -3796,6 +3837,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "male-plemena-vyziva",
    "file": "content/blog/_src/male-plemena-vyziva.md",
    "title": "Malé plemená: vyššia energia na kg, veľkosť granule, zuby",
@@ -3822,6 +3864,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "maskrty-kolko-je-ok",
    "file": "content/blog/_src/maskrty-kolko-je-ok.md",
    "title": "Maškrty: koľko je ok?",
@@ -3848,6 +3891,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "matna-srst-a-lupiny",
    "file": "content/blog/_src/matna-srst-a-lupiny.md",
    "title": "Matná srsť a lupiny: súvis s krmivom",
@@ -3874,6 +3918,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "mena-pre-psov",
    "file": "content/blog/_src/mena-pre-psov.md",
    "title": "Mená pre psov (pes, suka, podľa plemena)",
@@ -3900,6 +3945,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "monoprotein-vs-hypoalergenne-vs-hydrolyzovane",
    "file": "content/blog/_src/monoprotein-vs-hypoalergenne-vs-hydrolyzovane.md",
    "title": "Monoproteín vs. hypoalergénne vs. hydrolyzované krmivo",
@@ -3926,6 +3972,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "moze-pes-jest",
    "file": "content/blog/_src/moze-pes-jest.md",
    "title": "Môže pes jesť…? (banán, jablko, mrkva, vajíčko, syr, ryžu, mlieko, jahody, melón, avokádo, cesnak, hrozno…)",
@@ -3952,6 +3999,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "nadvaha-ako-s-psom-bezpecne-schudnut",
    "file": "content/blog/_src/nadvaha-ako-s-psom-bezpecne-schudnut.md",
    "title": "Pes má nadváhu? Ako schudne bezpečne a koľko mu dávať",
@@ -4431,6 +4479,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "namacat-granule",
    "file": "content/blog/_src/namacat-granule.md",
    "title": "Namáčať granule?",
@@ -4457,6 +4506,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "novy-zdroj-bielkovin-jelen-kralik",
    "file": "content/blog/_src/novy-zdroj-bielkovin-jelen-kralik.md",
    "title": "Nový zdroj bielkovín (jeleň, králik): kedy dáva zmysel",
@@ -4483,6 +4533,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "ockovanie-a-odcervenie-stenata-kalendar",
    "file": "content/blog/_src/ockovanie-a-odcervenie-stenata-kalendar.md",
    "title": "Očkovanie a odčervenie šteňaťa: kalendár",
@@ -4509,6 +4560,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "ovocie-a-zelenina-v-granulach",
    "file": "content/blog/_src/ovocie-a-zelenina-v-granulach.md",
    "title": "Ovocie a zelenina v granulách: funkcia alebo marketing?",
@@ -4535,6 +4587,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "pankreatitida-a-tuk-v-krmive",
    "file": "content/blog/_src/pankreatitida-a-tuk-v-krmive.md",
    "title": "Pankreatitída a tuk v krmive",
@@ -4561,6 +4614,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "patria-obilniny-do-granul",
    "file": "content/blog/_src/patria-obilniny-do-granul.md",
    "title": "Sú obilniny v granulách pre psa zlé? Kedy áno a kedy nie",
@@ -5052,6 +5106,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "pes-je-vlk-sacharidy-nepotrebuje",
    "file": "content/blog/_src/pes-je-vlk-sacharidy-nepotrebuje.md",
    "title": "Pes je vlk, sacharidy nepotrebuje",
@@ -5078,6 +5133,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "pes-ma-jest-stale-to-iste",
    "file": "content/blog/_src/pes-ma-jest-stale-to-iste.md",
    "title": "Pes má jesť stále to isté“ vs. „nudné jedlo",
@@ -5104,6 +5160,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "pes-s-citlivym-travenim",
    "file": "content/blog/_src/pes-s-citlivym-travenim.md",
    "title": "Pes s citlivým trávením",
@@ -5130,6 +5187,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "pes-stale-hlada-jedlo-je-stale-hladny",
    "file": "content/blog/_src/pes-stale-hlada-jedlo-je-stale-hladny.md",
    "title": "Pes stále hladá jedlo / je stále hladný",
@@ -5156,6 +5214,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "pes-zjeda-trus-suvis-s-krmivom",
    "file": "content/blog/_src/pes-zjeda-trus-suvis-s-krmivom.md",
    "title": "Pes zjedá trus (koprofágia): súvis s krmivom?",
@@ -5182,6 +5241,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "pes-zjedol-cokoladu-hrozno-xylitol",
    "file": "content/blog/_src/pes-zjedol-cokoladu-hrozno-xylitol.md",
    "title": "Pes zjedol čokoládu / hrozno / xylitol: čo robiť",
@@ -5208,6 +5268,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "pes-zvracia-po-jedle",
    "file": "content/blog/_src/pes-zvracia-po-jedle.md",
    "title": "Pes zvracia po jedle (alebo žltú penu ráno)",
@@ -5234,6 +5295,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "plynatost-u-psa",
    "file": "content/blog/_src/plynatost-u-psa.md",
    "title": "Plynatosť u psa",
@@ -5260,6 +5322,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "popol-v-granulach",
    "file": "content/blog/_src/popol-v-granulach.md",
    "title": "Popol v granulách: čo to je a koľko je ok?",
@@ -5286,6 +5349,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "preco-moj-pes-nechce-jest-nove-granule",
    "file": "content/blog/_src/preco-moj-pes-nechce-jest-nove-granule.md",
    "title": "Pes nechce jesť nové granule: prečo a ako mu pomôcť zvyknúť si",
@@ -5781,6 +5845,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "preco-su-premiove-granule-drahsie",
    "file": "content/blog/_src/preco-su-premiove-granule-drahsie.md",
    "title": "Prečo sú prémiové granule drahšie? Kde idú peniaze",
@@ -5807,6 +5872,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "prve-stena-co-kupit-a-pripravit",
    "file": "content/blog/_src/prve-stena-co-kupit-a-pripravit.md",
    "title": "Prvé šteňa: čo kúpiť a pripraviť",
@@ -5833,6 +5899,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "psie-letne-horucavy-a-krmenie-v-teple",
    "file": "content/blog/_src/psie-letne-horucavy-a-krmenie-v-teple.md",
    "title": "Psie letné horúčavy a kŕmenie v teple",
@@ -5859,6 +5926,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "ryza-v-granulach-plnac-alebo-dobry-sacharid",
    "file": "content/blog/_src/ryza-v-granulach-plnac-alebo-dobry-sacharid.md",
    "title": "Ryža v granulách: plnáč alebo dobrý sacharid?",
@@ -5885,6 +5953,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "stena-velkeho-plemena-rychly-rast",
    "file": "content/blog/_src/stena-velkeho-plemena-rychly-rast.md",
    "title": "Šteňa veľkého plemena: prečo nesmie rásť príliš rýchlo",
@@ -5911,6 +5980,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "svrbenie-skrabanie-alergia-na-krmivo",
    "file": "content/blog/_src/svrbenie-skrabanie-alergia-na-krmivo.md",
    "title": "Pes sa škriabe a olizuje si labky: môže za to krmivo?",
@@ -6390,6 +6460,7 @@ window.GRANULA_POSTS = {
    ]
   },
   {
+   "kind": "blog",
    "slug": "taurin-a-l-karnitin-potrebuje-ich-pes",
    "file": "content/blog/_src/taurin-a-l-karnitin-potrebuje-ich-pes.md",
    "title": "Taurín a L-karnitín: potrebuje ich pes?",
@@ -6416,6 +6487,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "torzia-zaludka-a-krmenie",
    "file": "content/blog/_src/torzia-zaludka-a-krmenie.md",
    "title": "Torzia žalúdka u veľkých plemien: súvis s kŕmením",
@@ -6442,6 +6514,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "treba-psovi-menit-krmivo",
    "file": "content/blog/_src/treba-psovi-menit-krmivo.md",
    "title": "Treba psovi meniť krmivo (rotácia)?",
@@ -6468,6 +6541,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "tuky-v-granulach-omega-3-omega-6",
    "file": "content/blog/_src/tuky-v-granulach-omega-3-omega-6.md",
    "title": "Tuky v granulách: omega-3, omega-6, lososový olej",
@@ -6494,6 +6568,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vapnik-fosfor-a-vitamin-d",
    "file": "content/blog/_src/vapnik-fosfor-a-vitamin-d.md",
    "title": "Vápnik, fosfor a vitamín D",
@@ -6520,6 +6595,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vek-psa-v-ludskych-rokoch",
    "file": "content/blog/_src/vek-psa-v-ludskych-rokoch.md",
    "title": "Vek psa v ľudských rokoch",
@@ -6546,6 +6622,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vela-stolice-alebo-makka-stolica",
    "file": "content/blog/_src/vela-stolice-alebo-makka-stolica.md",
    "title": "Veľa stolice alebo mäkká stolica: o čom to hovorí",
@@ -6572,6 +6649,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "veterinarne-krmiva-pre-zdraveho-psa",
    "file": "content/blog/_src/veterinarne-krmiva-pre-zdraveho-psa.md",
    "title": "Veterinárne krmivá sú najlepšie pre zdravého psa",
@@ -6598,6 +6676,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vianoce-a-pes-co-zo-stola-nesmie",
    "file": "content/blog/_src/vianoce-a-pes-co-zo-stola-nesmie.md",
    "title": "Vianoce a pes: čo zo stola nesmie",
@@ -6624,6 +6703,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vlaknina-repe-rezky-prebiotika",
    "file": "content/blog/_src/vlaknina-repe-rezky-prebiotika.md",
    "title": "Vláknina, repé rezky, prebiotiká (FOS, MOS, inulín)",
@@ -6650,6 +6730,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vnutornosti-a-vedlajsie-zivocisne-produkty",
    "file": "content/blog/_src/vnutornosti-a-vedlajsie-zivocisne-produkty.md",
    "title": "Vnútornosti a vedľajšie živočíšne produkty: zlé alebo dobré?",
@@ -6676,6 +6757,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vyberavy-pes-ako-ho-nerozmaznat",
    "file": "content/blog/_src/vyberavy-pes-ako-ho-nerozmaznat.md",
    "title": "Vyberavý pes: ako ho nerozmaznať",
@@ -6702,6 +6784,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vysokobielkovinova-strava-skodi-oblickam",
    "file": "content/blog/_src/vysokobielkovinova-strava-skodi-oblickam.md",
    "title": "Vysokobielkovinová strava: škodí obličkám?",
@@ -6728,6 +6811,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vyziva-podla-plemena",
    "file": "content/blog/_src/vyziva-podla-plemena.md",
    "title": "Výživa podľa plemena (labrador, nemecký ovčiak, francúzsky buldoček, jorkšír, border kólia, bígl, husky, maltézsky psík, mops, čivava, zlatý retriever, kokršpaniel…)",
@@ -6754,6 +6838,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "vyziva-stareho-psa-bielkoviny",
    "file": "content/blog/_src/vyziva-stareho-psa-bielkoviny.md",
    "title": "Výživa starého psa: menej alebo viac bielkovín?",
@@ -6780,6 +6865,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "yucca-zeolit-kvasnice-chelatove-mineraly",
    "file": "content/blog/_src/yucca-zeolit-kvasnice-chelatove-mineraly.md",
    "title": "Yucca, zeolit, kvasnice, chelátové minerály: čo robia?",
@@ -6806,6 +6892,7 @@ window.GRANULA_POSTS = {
    "sections": []
   },
   {
+   "kind": "blog",
    "slug": "zapachajuci-dych-cistia-granule-zuby",
    "file": "content/blog/_src/zapachajuci-dych-cistia-granule-zuby.md",
    "title": "Zapáchajúci dych: čistia granule zuby?",
@@ -6830,6 +6917,167 @@ window.GRANULA_POSTS = {
    "live": null,
    "lint": [],
    "sections": []
+  },
+  {
+   "kind": "support",
+   "slug": "ako-pozastavit-alebo-zmenit-bezodnu-granulu",
+   "file": "content/blog/_podpora/ako-pozastavit-alebo-zmenit-bezodnu-granulu.md",
+   "title": "Ako pozastavím alebo zmením Bezodnú Granulu?",
+   "status": "draft",
+   "wanted": "draft",
+   "example": false,
+   "published": "2026-12-06",
+   "updated": "2026-12-06",
+   "author": "",
+   "authorId": "",
+   "authorPhoto": "",
+   "hero": "",
+   "words": 86,
+   "description": "Dodávku posunieš, preskočíš alebo pozastavíš v Granula Portáli. Prihlásiš sa e-mailom z objednávky a kódom, heslo netreba.",
+   "id": "",
+   "category": "",
+   "priority": "",
+   "brief": "",
+   "angle": "",
+   "preview": "../podpora/nahlad/ako-pozastavit-alebo-zmenit-bezodnu-granulu/index.html",
+   "pdf": null,
+   "live": null,
+   "lint": [
+    {
+     "id": "title",
+     "level": "error",
+     "ok": true,
+     "msg": "Titulok je vyplnený",
+     "details": []
+    },
+    {
+     "id": "title-length",
+     "level": "warn",
+     "ok": true,
+     "msg": "Titulok má najviac 70 znakov (má 44)",
+     "details": []
+    },
+    {
+     "id": "description",
+     "level": "warn",
+     "ok": true,
+     "msg": "Meta popis má 120–160 znakov (má 122)",
+     "details": []
+    },
+    {
+     "id": "dates",
+     "level": "error",
+     "ok": true,
+     "msg": "Dátumy published a updated (RRRR-MM-DD), updated ≥ published",
+     "details": []
+    },
+    {
+     "id": "changelog",
+     "level": "warn",
+     "ok": true,
+     "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
+     "details": [
+      "2026-12-06: Vzor (koncept), text dodá Granula"
+     ]
+    },
+    {
+     "id": "img-alt",
+     "level": "error",
+     "ok": true,
+     "msg": "Každý obrázok má popis (alt)",
+     "details": []
+    },
+    {
+     "id": "img-placeholder",
+     "level": "error",
+     "ok": true,
+     "msg": "Zástupné obrázky sú nahradené skutočnými (pred publikovaním)",
+     "details": []
+    },
+    {
+     "id": "img-files",
+     "level": "error",
+     "ok": true,
+     "msg": "Súbory obrázkov existujú (cesta od granula/, napr. img/blog/<slug>/…)",
+     "details": []
+    },
+    {
+     "id": "claims",
+     "level": "warn",
+     "ok": true,
+     "msg": "Žiadne vyradené tvrdenia a superlatívy z dizajn systému",
+     "details": []
+    },
+    {
+     "id": "recipe-names",
+     "level": "warn",
+     "ok": true,
+     "msg": "Receptúry podľa mäsa (napr. „Jeleň & králik“), nie interné názvy Puppy/Energy",
+     "details": []
+    },
+    {
+     "id": "ty-form",
+     "level": "warn",
+     "ok": true,
+     "msg": "Tykanie („tvoj pes“), nie vykanie",
+     "details": []
+    },
+    {
+     "id": "emoji",
+     "level": "warn",
+     "ok": true,
+     "msg": "Bez emoji",
+     "details": []
+    },
+    {
+     "id": "footnotes",
+     "level": "error",
+     "ok": true,
+     "msg": "Každá poznámka [^id] v texte má definíciu „[^id]: text“",
+     "details": []
+    }
+   ],
+   "sections": [
+    {
+     "title": "Ako sa prihlásim",
+     "kind": "main",
+     "words": 16,
+     "numbers": 0,
+     "question": false,
+     "firstBold": false,
+     "table": false,
+     "steps": true,
+     "images": 0,
+     "charts": 0,
+     "offers": 0
+    },
+    {
+     "title": "Čo v portáli zmeníš",
+     "kind": "main",
+     "words": 52,
+     "numbers": 0,
+     "question": false,
+     "firstBold": false,
+     "table": false,
+     "steps": false,
+     "images": 0,
+     "charts": 0,
+     "offers": 0
+    },
+    {
+     "title": "Čo ak mi kód nepríde",
+     "kind": "main",
+     "words": 18,
+     "numbers": 1,
+     "question": false,
+     "firstBold": false,
+     "table": false,
+     "steps": false,
+     "images": 0,
+     "charts": 0,
+     "offers": 0
+    }
+   ]
   }
  ]
 };
