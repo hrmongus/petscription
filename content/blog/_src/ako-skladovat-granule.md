@@ -7,6 +7,6 @@ status: namet
 id: E6
 category: "Dávkovanie a kŕmny režim"
 priority: P1
-brief: "Oxidácia tukov, roztoče, vlhkosť; nesypáť do plastovej nádoby bez vreca; spotrebovať do ~4–6 týždňov"
+brief: "Oxidácia tukov, roztoče, vlhkosť; nesypáť do plastovej nádoby bez balenia; spotrebovať do ~4–6 týždňov"
 angle: "Prečo posielame balenie na mesiac (čerstvosť)"
 ---

@@ -303,7 +303,7 @@ def offer_html(d, pre, end=False):
     img = d.get("obrazok", "")
     if img and not is_placeholder(img):
         pic = '<div class="bl-offer-img"><img src="%s%s" alt="" loading="lazy"></div>' % (pre, html.escape(img))
-    else:  # predvolený vizuál: vejár vreciek, nesľubuje konkrétnu receptúru
+    else:  # predvolený vizuál: vejár balení, nesľubuje konkrétnu receptúru
         pic = '<div class="bl-offer-img bl-offer-bags" aria-hidden="true">%s</div>' % "".join(
             '<img class="b%d" src="%simg/produkty/%s.webp" alt="" loading="lazy">' % (i, pre, f) for i, f in enumerate(OFFER_BAGS))
     tag = "section" if end else "aside"

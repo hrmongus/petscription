@@ -8,19 +8,19 @@
   "use strict";
   var P = "img/produkty/";
   var PHOTOS = [
-    // foto recenzie zákazníkov (26. 11. 2026, „Reviews pre Granulu“): fotka, pes, majiteľ, vrece na fotke
-    { img: "img/recenzie/beny.webp", alt: "Maltézsky psík Beny vedľa vreca Granula Hovädzie, morka a jahňa s ryžou", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Beny, maltézsky psík, 4 roky", by: "Matej K." },
-    { img: "img/recenzie/lola-2.webp", alt: "Border kólia Lola sa hrá s lanom na tráve pred vrecom Granula Hovädzie, morka a jahňa", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Lola, border kólia, 4 mesiace", by: "Barbora L." },
-    { img: "img/recenzie/bruno-2.webp", alt: "Bernský salašnícky pes Bruno s vyplazeným jazykom sedí v kufri auta pri vreci Granula Morka, hus a kačica", bag: "morka-hus-kacica-s-tekvicou", dog: "Bruno, bernský salašnícky pes, 7 rokov", by: "Robert H." },
-    { img: "img/recenzie/bady.webp", alt: "Yorkshirský teriér Bady leží na gauči, pred ním vrece Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Bady, yorkshirský teriér, 12 rokov", by: "Martina F." },
-    { img: "img/recenzie/riky.webp", alt: "Šteňa kokeršpaniela Riky nesie papuču, v pozadí vrece Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Riky, anglický kokeršpaniel, 6 mesiacov", by: "Michal S." },
-    { img: "img/recenzie/sara.webp", alt: "Kríženka Sára leží v jesennom lístí s palicou, v pozadí vrece Granula", bag: "jahna-s-batatmi-cucoriedkami", dog: "Sára, veľký kríženec, 5 rokov", by: "Andrea M." },
-    { img: "img/recenzie/ema.webp", alt: "Jazvečík Ema ovoniava vrece Granula Jeleň a králik pri dverách", bag: "jelen-kralik-s-batatmi", dog: "Ema, jazvečík, 4 roky", by: "Julia O." },
-    { img: "img/recenzie/roko-2.webp", alt: "Francúzsky buldog Roko je z misky v kuchyni vedľa vreca Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Roko, francúzsky buldog, 9 rokov", by: "Boris F." },
-    { img: "img/recenzie/sunny-2.webp", alt: "Šteňa čivavy Sunny leží na chrbte na koberci a nechá sa škrabkať na brušku, vedľa vrece Granula Hovädzie, morka a jahňa", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Sunny, čivava, 4 mesiace", by: "Anastazia L." },
-    { img: "img/recenzie/spotty-2.webp", alt: "Dalmatín Spotty leží na schodoch pred domom vedľa vreca Granula Morka, hus a kačica", bag: "morka-hus-kacica-s-tekvicou", dog: "Spotty, dalmatín, 10 rokov", by: "Albert S." },
-    { img: "img/recenzie/emil.webp", alt: "Zlatý retríver Emil sedí pri Z-BOXe Packety vedľa vreca Granula", bag: "morka-hus-kacica-s-tekvicou", dog: "Emil, zlatý retríver, 1 rok", by: "Darina J." },
-    { img: "img/recenzie/lejdy.webp", alt: "Pudel Lejdy schádza po drevených schodoch k vrecu Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Lejdy, pudel, 4 roky", by: "Jaro A." }
+    // foto recenzie zákazníkov (26. 11. 2026, „Reviews pre Granulu“): fotka, pes, majiteľ, balenie na fotke
+    { img: "img/recenzie/beny.webp", alt: "Maltézsky psík Beny vedľa balenia Granula Hovädzie, morka a jahňa s ryžou", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Beny, maltézsky psík, 4 roky", by: "Matej K." },
+    { img: "img/recenzie/lola-2.webp", alt: "Border kólia Lola sa hrá s lanom na tráve pred balením Granula Hovädzie, morka a jahňa", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Lola, border kólia, 4 mesiace", by: "Barbora L." },
+    { img: "img/recenzie/bruno-2.webp", alt: "Bernský salašnícky pes Bruno s vyplazeným jazykom sedí v kufri auta pri balení Granula Morka, hus a kačica", bag: "morka-hus-kacica-s-tekvicou", dog: "Bruno, bernský salašnícky pes, 7 rokov", by: "Robert H." },
+    { img: "img/recenzie/bady.webp", alt: "Yorkshirský teriér Bady leží na gauči, pred ním balenie Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Bady, yorkshirský teriér, 12 rokov", by: "Martina F." },
+    { img: "img/recenzie/riky.webp", alt: "Šteňa kokeršpaniela Riky nesie papuču, v pozadí balenie Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Riky, anglický kokeršpaniel, 6 mesiacov", by: "Michal S." },
+    { img: "img/recenzie/sara.webp", alt: "Kríženka Sára leží v jesennom lístí s palicou, v pozadí balenie Granula", bag: "jahna-s-batatmi-cucoriedkami", dog: "Sára, veľký kríženec, 5 rokov", by: "Andrea M." },
+    { img: "img/recenzie/ema.webp", alt: "Jazvečík Ema ovoniava balenie Granula Jeleň a králik pri dverách", bag: "jelen-kralik-s-batatmi", dog: "Ema, jazvečík, 4 roky", by: "Julia O." },
+    { img: "img/recenzie/roko-2.webp", alt: "Francúzsky buldog Roko je z misky v kuchyni vedľa balenia Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Roko, francúzsky buldog, 9 rokov", by: "Boris F." },
+    { img: "img/recenzie/sunny-2.webp", alt: "Šteňa čivavy Sunny leží na chrbte na koberci a nechá sa škrabkať na brušku, vedľa balenie Granula Hovädzie, morka a jahňa", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Sunny, čivava, 4 mesiace", by: "Anastazia L." },
+    { img: "img/recenzie/spotty-2.webp", alt: "Dalmatín Spotty leží na schodoch pred domom vedľa balenia Granula Morka, hus a kačica", bag: "morka-hus-kacica-s-tekvicou", dog: "Spotty, dalmatín, 10 rokov", by: "Albert S." },
+    { img: "img/recenzie/emil.webp", alt: "Zlatý retríver Emil sedí pri Z-BOXe Packety vedľa balenia Granula", bag: "morka-hus-kacica-s-tekvicou", dog: "Emil, zlatý retríver, 1 rok", by: "Darina J." },
+    { img: "img/recenzie/lejdy.webp", alt: "Pudel Lejdy schádza po drevených schodoch k baleniu Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Lejdy, pudel, 4 roky", by: "Jaro A." }
   ];
   // poradie = priorita (prvé sa ukážu aj na menších obrazovkách)
   var TEXTS = [

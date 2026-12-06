@@ -1,4 +1,4 @@
-/* Granula — porovnanie „Rozrež vrecko. Uvidíš rozdiel.“ (jeden zdroj pre úvodnú stránku aj výsledok konfigurátora).
+/* Granula — porovnanie „Rozrež balenie. Uvidíš rozdiel.“ (jeden zdroj pre úvodnú stránku aj výsledok konfigurátora).
    <div data-compare></div>                     → úvodná stránka (receptúra DEFAULT)
    GranulaCompare.render(el, productId)         → výsledok konfigurátora (receptúra podľa výberu)
    Receptúra bez vlastných podkladov zatiaľ použije DEFAULT (Jeleň & králik); keď prídu fotky prierezu
@@ -24,7 +24,7 @@
     "jahna": {
       name: "Jahňa s batátmi",
       full: "Jahňa s batátmi a čučoriedkami",
-      bag: { src: D + "vrece-jahna.webp", w: 630, h: 1003, alt: "Rozrezané vrecko Granula Jahňa s batátmi a čučoriedkami: jahňacie mäso, batáty, tuk, zelenina, čučoriedky a jablká" },
+      bag: { src: D + "vrece-jahna.webp", w: 630, h: 1003, alt: "Rozrezané balenie Granula Jahňa s batátmi a čučoriedkami: jahňacie mäso, batáty, tuk, zelenina, čučoriedky a jablká" },
       items: [
         ["g-jahna", "Jahňacie mäso", null, null, 51],
         ["g-bataty", "Batáty", null, null, 19],
@@ -39,7 +39,7 @@
     "hovadzie-morka-jahna": {
       name: "Hovädzie, morka & jahňa",
       full: "Hovädzie, morka a jahňa s ryžou",
-      bag: { src: D + "vrece-hovadzie-morka-jahna.webp", w: 573, h: 890, alt: "Rozrezané vrecko Granula Hovädzie, morka a jahňa s ryžou: hovädzie, tuk, morka, ryža, zelenina, jahňacie a bylinky" },
+      bag: { src: D + "vrece-hovadzie-morka-jahna.webp", w: 573, h: 890, alt: "Rozrezané balenie Granula Hovädzie, morka a jahňa s ryžou: hovädzie, tuk, morka, ryža, zelenina, jahňacie a bylinky" },
       items: [
         ["g-hovadzie", "Hovädzie mäso", null, "čerstvé a sušené", 33],
         ["g-bravcovy-tuk", "Hovädzí a bravčový tuk", null, null, 15],
@@ -53,7 +53,7 @@
     "hovadzie": {
       name: "Hovädzie s ryžou",
       full: "Hovädzie s ryžou",
-      bag: { src: D + "vrece-hovadzie.webp", w: 663, h: 1072, alt: "Rozrezané vrecko Granula Hovädzie s ryžou: hovädzie mäso, ryža, tuk, zelenina a bylinky" },
+      bag: { src: D + "vrece-hovadzie.webp", w: 663, h: 1072, alt: "Rozrezané balenie Granula Hovädzie s ryžou: hovädzie mäso, ryža, tuk, zelenina a bylinky" },
       items: [
         ["g-hovadzie", "Hovädzie mäso", null, "čerstvé a sušené", 60],
         ["g-ryza", "Ryža", null, null, 13],
@@ -66,7 +66,7 @@
     "morka-hus-kacica": {
       name: "Morka, hus & kačica",
       full: "Morka, hus a kačica s tekvicou",
-      bag: { src: D + "vrece-morka-hus-kacica.webp", w: 598, h: 1014, alt: "Rozrezané vrecko Granula Morka, hus a kačica s tekvicou: hydina, tekvica, ryža, pečeň, ovocie a bylinky" },
+      bag: { src: D + "vrece-morka-hus-kacica.webp", w: 598, h: 1014, alt: "Rozrezané balenie Granula Morka, hus a kačica s tekvicou: hydina, tekvica, ryža, pečeň, ovocie a bylinky" },
       items: [
         ["g-morka", "Morčacie mäso", null, null, 25],
         ["g-hus", "Husacie mäso", null, null, 15],
@@ -84,7 +84,7 @@
     "jelen-kralik": {
       name: "Jeleň & králik",
       full: "Jeleň a králik s batátmi",
-      bag: { src: D + "vrece-granula.webp", w: 640, h: 947, alt: "Rozrezané vrecko Granula Jeleň a králik s batátmi: mäso, batáty, zelenina, bylinky a čučoriedky" },
+      bag: { src: D + "vrece-granula.webp", w: 640, h: 947, alt: "Rozrezané balenie Granula Jeleň a králik s batátmi: mäso, batáty, zelenina, bylinky a čučoriedky" },
       items: [
         ["g-jelen", "Jelenie mäso", null, null, 35],
         ["g-bataty", "Batáty", null, null, 23],
@@ -106,7 +106,7 @@
   function html(id) {
     var r = RECIPES[id] || RECIPES[DEFAULT];
     return '<div class="cp-wrap">' +
-      '<div class="cp-bag cp-bag-b"><img src="' + D + 'vrece-bezne.webp" alt="Rozrezané vrecko bežných granúl: obilniny, sója, múčka, oleje, cukor a farbivá" width="660" height="1060" loading="lazy">' +
+      '<div class="cp-bag cp-bag-b"><img src="' + D + 'vrece-bezne.webp" alt="Rozrezané balenie bežných granúl: obilniny, sója, múčka, oleje, cukor a farbivá" width="660" height="1060" loading="lazy">' +
       '<div class="cp-cap"><span class="plain">Bežné granule</span></div></div>' +
       '<div class="cp-vs display" aria-hidden="true">vs</div>' +
       '<div class="cp-bag cp-bag-g"><img src="' + r.bag.src + '" alt="' + r.bag.alt + '" width="' + r.bag.w + '" height="' + r.bag.h + '" loading="lazy">' +

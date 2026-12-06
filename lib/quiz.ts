@@ -80,7 +80,7 @@ export type QuizResult = {
   plan: string;
   grams_per_day: number;
   days_per_bag: number;
-  /** cena vreca po zľave plánu (centy) */
+  /** cena balenia po zľave plánu (centy) */
   unit_cents: number;
   per_day_cents: number;
 };
@@ -96,7 +96,7 @@ export function resultFromQuote(q: Quote): QuizResult {
 /** Výsledok zo servera (engine), ak sú odpovede úplné; inak null. */
 export function quizResult(answers: Record<string, unknown>, plan: string | undefined, bag: string | undefined): QuizResult | null {
   try {
-    // bez zvoleného balenia odporúčané vrece z engine (recBag), ako predvolí dotazník
+    // bez zvoleného balenia odporúčané balenie z engine (recBag), ako predvolí dotazník
     const bagId = bag ?? computeServer(answers).result.recBag;
     return resultFromQuote(quote({ answers, plan: plan ?? 'mesiac', bagId }));
   } catch {

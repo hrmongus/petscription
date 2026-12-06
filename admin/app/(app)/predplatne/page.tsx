@@ -62,7 +62,7 @@ export default async function Subscriptions({ searchParams }: { searchParams: Pr
               <th>Pes</th>
               <th>Receptúra</th>
               <th className="num">D</th>
-              <th className="num">Vrece</th>
+              <th className="num">Balenie</th>
               <th>Ďalšia platba a expedícia</th>
               <th>Stav</th>
             </tr>

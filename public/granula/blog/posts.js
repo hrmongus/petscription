@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-06 09:13",
+ "built": "2026-12-06 09:16",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -72,7 +72,7 @@ window.GRANULA_POSTS = {
    "id": "E6",
    "category": "Dávkovanie a kŕmny režim",
    "priority": "P1",
-   "brief": "Oxidácia tukov, roztoče, vlhkosť; nesypáť do plastovej nádoby bez vreca; spotrebovať do ~4–6 týždňov",
+   "brief": "Oxidácia tukov, roztoče, vlhkosť; nesypáť do plastovej nádoby bez balenia; spotrebovať do ~4–6 týždňov",
    "angle": "Prečo posielame balenie na mesiac (čerstvosť)",
    "preview": null,
    "pdf": null,
@@ -1159,7 +1159,7 @@ window.GRANULA_POSTS = {
    "kind": "blog",
    "slug": "co-znamena-26-16-na-vreci",
    "file": "content/blog/_src/co-znamena-26-16-na-vreci.md",
-   "title": "Čo znamená 26/16 na vreci? Bielkoviny, tuk, vláknina, popol",
+   "title": "Čo znamená 26/16 na balení? Bielkoviny, tuk, vláknina, popol",
    "status": "namet",
    "wanted": "namet",
    "example": false,
@@ -1575,8 +1575,8 @@ window.GRANULA_POSTS = {
      "details": [
       "hero: Dve misky vedľa seba na kuchynskej linke: v jednej suché granule, v druhej varené jedlo s kúskami mäsa, mrkvy a šošovice. Bez obalov, log a nápisov, za miskami sedí pes strednej veľkosti.",
       "obrázok: Kuchynská váha s dvoma porciami pre toho istého psa: malá kôpka suchých granúl a vedľa nej asi trikrát väčšia kôpka vareného jedla s mäsom a zeleninou, bez obalov a značiek",
-      "obrázok: Detail ruky, ktorá prstom ukazuje na riadok v zložení vytlačenom na zadnej strane vrecka s krmivom pre psov, text je rozmazaný okrem slov „kuracia pečeň“, bez loga a názvu značky",
-      "obrázok: Otvorená mraznička s naskladanými plochými kapsičkami vareného jedla bez nápisov a vedľa nej v špajzi zrolované vrece granúl so štipcom"
+      "obrázok: Detail ruky, ktorá prstom ukazuje na riadok v zložení vytlačenom na zadnej strane balenia s krmivom pre psov, text je rozmazaný okrem slov „kuracia pečeň“, bez loga a názvu značky",
+      "obrázok: Otvorená mraznička s naskladanými plochými kapsičkami vareného jedla bez nápisov a vedľa nej v špajzi zrolované balenie granúl so štipcom"
      ]
     },
     {
@@ -1807,7 +1807,7 @@ window.GRANULA_POSTS = {
      "offers": 1
     },
     {
-     "title": "Čo je praktickejšie: kapsičky z mrazničky alebo vrece granúl?",
+     "title": "Čo je praktickejšie: kapsičky z mrazničky alebo balenie granúl?",
      "kind": "definition",
      "words": 172,
      "numbers": 15,
@@ -2719,9 +2719,9 @@ window.GRANULA_POSTS = {
      "ok": false,
      "msg": "Zástupné obrázky sú nahradené skutočnými (pred publikovaním)",
      "details": [
-      "hero: Detail zadnej strany vreca granúl so zoznamom zloženia, v ktorom je zvýraznené slovo kukurica; vedľa vreca leží na drevenej doske hrsť granúl a niekoľko suchých kukuričných zŕn",
+      "hero: Detail zadnej strany balenia granúl so zoznamom zloženia, v ktorom je zvýraznené slovo kukurica; vedľa balenia leží na drevenej doske hrsť granúl a niekoľko suchých kukuričných zŕn",
       "obrázok: Na drevenom stole vedľa seba štyri misky so surovinami s popiskami: celé kukuričné zrná, žltá kukuričná múka, biely kukuričný škrob a zlatistý prášok kukuričného gluténu",
-      "obrázok: Ruka s perom podčiarkuje na zadnej strane vreca granúl všetky kukuričné zložky v zozname zloženia, prvé tri zložky sú zakrúžkované"
+      "obrázok: Ruka s perom podčiarkuje na zadnej strane balenia granúl všetky kukuričné zložky v zozname zloženia, prvé tri zložky sú zakrúžkované"
      ]
     },
     {
@@ -3523,8 +3523,8 @@ window.GRANULA_POSTS = {
      "ok": false,
      "msg": "Zástupné obrázky sú nahradené skutočnými (pred publikovaním)",
      "details": [
-      "hero: Majiteľ drží v ruke vrece granúl a číta zloženie na zadnej strane, prstom ukazuje na riadok so slovom kuracie, pri nohách mu sedí pes strednej veľkosti",
-      "obrázok: Detail zadnej strany vreca granúl so zoznamom zloženia, na ktorom je zvýraznený riadok kuracia múčka a o kúsok nižšie kurací tuk",
+      "hero: Majiteľ drží v ruke balenie granúl a číta zloženie na zadnej strane, prstom ukazuje na riadok so slovom kuracie, pri nohách mu sedí pes strednej veľkosti",
+      "obrázok: Detail zadnej strany balenia granúl so zoznamom zloženia, na ktorom je zvýraznený riadok kuracia múčka a o kúsok nižšie kurací tuk",
       "obrázok: Dve misky vedľa seba: v jednej kúsky surového kuracieho mäsa, v druhej svetlohnedá kuracia múčka, na stole medzi nimi lístok so zložením granúl"
      ]
     },
@@ -5558,7 +5558,7 @@ window.GRANULA_POSTS = {
      "details": [
       "hero: Dospelý pes strednej veľkosti stojí nad plnou miskou nových granúl, ovoniava ich, ale neje; v pozadí kuchyňa, prirodzené denné svetlo",
       "obrázok: Pes opatrne ovoniava jednu granulu na dlani majiteľa, telo trochu vzadu, uši nastražené; detailný záber",
-      "obrázok: Otvorené vrece granúl zrolované a zopnuté štipcom, uložené v suchej špajzi mimo slnka; vedľa čistá prázdna miska",
+      "obrázok: Otvorené balenie granúl zrolované a zopnuté štipcom, uložené v suchej špajzi mimo slnka; vedľa čistá prázdna miska",
       "obrázok: Veterinárka pri prehliadke pozerá psovi do papule na zuby a ďasná, pes sedí na vyšetrovacom stole",
       "obrázok: Majiteľ odváži dennú dávku granúl na kuchynskej váhe, vedľa stojí miska a malá kôpka maškŕt odložená bokom"
      ]

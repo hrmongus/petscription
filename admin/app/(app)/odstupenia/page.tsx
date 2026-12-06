@@ -31,7 +31,7 @@ export default async function Withdrawals({ searchParams }: { searchParams: Prom
         </Link>
       </div>
       <p className="small">
-        Peniaze treba vrátiť do <b>14 dní od prijatia odstúpenia</b> (lehota refund_due_at). Ak sa tovar vracia, najprv v detaile zapíš jeho prijatie a stav vrecka, až potom vráť peniaze. Červená = lehota prešvihnutá, oranžová = do 3 dní. Lehota na odstúpenie je 14 dní od prevzatia prvého tovaru; odstúpenie po lehote alebo bez zhody e-mailu je označené „na posúdenie“.
+        Peniaze treba vrátiť do <b>14 dní od prijatia odstúpenia</b> (lehota refund_due_at). Ak sa tovar vracia, najprv v detaile zapíš jeho prijatie a stav balenia, až potom vráť peniaze. Červená = lehota prešvihnutá, oranžová = do 3 dní. Lehota na odstúpenie je 14 dní od prevzatia prvého tovaru; odstúpenie po lehote alebo bez zhody e-mailu je označené „na posúdenie“.
       </p>
       {error ? <p className="msg err">{error.message}</p> : null}
       <div className="tablewrap">

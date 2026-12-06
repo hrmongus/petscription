@@ -230,7 +230,7 @@ export async function handleInvoicePaid(invoice: Stripe.Invoice, deps: Deps): Pr
   });
 
   if (created) {
-    // bez zmeny: Stripe naplánuje ďalšiu platbu o D dní; pri zmene D: dnešná platba + D_nové (nové vrece sa začne
+    // bez zmeny: Stripe naplánuje ďalšiu platbu o D dní; pri zmene D: dnešná platba + D_nové (nové balenie sa začne
     // používať o LEAD dní, keď sa minie predošlé, a vydrží D_nové)
     const next = chargeTime(addDays(now, changed ? q.daysPerBag : sub.days_per_bag));
     if (changed) {
@@ -257,7 +257,7 @@ export async function handleInvoicePaid(invoice: Stripe.Invoice, deps: Deps): Pr
   return order;
 }
 
-/** cena dopravy z faktúry (riadok s produktom dopravy), inak rozdiel sumy a ceny vreca */
+/** cena dopravy z faktúry (riadok s produktom dopravy), inak rozdiel sumy a ceny balenia */
 function shippingCentsOf(invoice: Stripe.Invoice, sub: Subscription): number {
   const line = invoice.lines?.data.find((l) => {
     const p = l.pricing?.price_details?.product;

@@ -162,7 +162,7 @@ Granule s jedným druhom mäsa majú zmysel, keď:
 - pes má po krmive s viacerými druhmi mäsa opakovane mäkšiu stolicu,
 - po diéte hľadáš bežné krmivo bez mäsa, na ktoré pes reaguje.
 
-Jeden druh mäsa ešte neznamená, že v granulách nie je nič iné zo zvierat. Napríklad naše granule Jahňa s batátmi & čučoriedkami majú okrem jahňacieho mäsa aj bravčový tuk a hovädzí kolagén. ==Pri potvrdenej alergii preto ukáž veterinárovi celé zloženie, nielen názov na vreci.==
+Jeden druh mäsa ešte neznamená, že v granulách nie je nič iné zo zvierat. Napríklad naše granule Jahňa s batátmi & čučoriedkami majú okrem jahňacieho mäsa aj bravčový tuk a hovädzí kolagén. ==Pri potvrdenej alergii preto ukáž veterinárovi celé zloženie, nielen názov na balení.==
 
 Psovi alergickému na hovädzie nepomôžu ani granule, ktoré majú len hovädzie.
 

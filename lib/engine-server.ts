@@ -65,16 +65,16 @@ export type Quote = {
   swapped: boolean;
   eligible: boolean;
   gramsPerDay: number;
-  /** D = dni, ktoré vrece vydrží = interval predplatného (SPEC §1) */
+  /** D = dni, ktoré balenie vydrží = interval predplatného (SPEC §1) */
   daysPerBag: number;
   bagId: BagId;
   plan: Plan;
   discount: number;
-  /** cena vreca po zľave plánu, v centoch */
+  /** cena balenia po zľave plánu, v centoch */
   unitAmountCents: number;
   shippingCents: number;
   totalCents: number;
-  /** deň od doručenia, keď príde ďalšie vrece (D − LEAD + SHIP_DAYS) */
+  /** deň od doručenia, keď príde ďalšie balenie (D − LEAD + SHIP_DAYS) */
   nextDay: number;
   leadDays: number;
   shipDays: number;

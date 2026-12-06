@@ -1,6 +1,6 @@
 /*
  * Transakčné emaily (SPEC P5). HTML = návrh v content/emails/*.html (premenné {{…}}, bloky {{#x}}…{{/x}}),
- * vygenerovaný do lib/email-templates.ts (npm run emails). Text verzia sa skladá tu. Obrázky (logo, vrecia)
+ * vygenerovaný do lib/email-templates.ts (npm run emails). Text verzia sa skladá tu. Obrázky (logo, balenia)
  * sú na https://www.granula.sk/img/email/ (public/granula/img/email/).
  * Ceny sú konečné (firma nie je platiteľ DPH, SPEC P1) → nikde „s DPH“.
  *
@@ -17,7 +17,7 @@ import type { Mail } from './email';
 export const SUPPORT_EMAIL = 'podpora@granula.sk';
 export const EMAIL_IMG_BASE = 'https://www.granula.sk/img/email';
 
-/** id receptúry z engine.js → názov fotky vreca `vrece-<slug>.jpg` */
+/** id receptúry z engine.js → názov fotky balenia `vrece-<slug>.jpg` */
 export const PRODUCT_SLUG: Record<string, string> = {
   'hovadzie-morka-jahna': 'hovadzie-morka-jahna',
   'morka-hus-kacica': 'morka-hus-kacica',
@@ -183,20 +183,20 @@ export function orderConfirmationEmail(i: ConfirmationInput): Mail {
     delivery_address: del.address,
   };
   const tpl: EmailTemplate = o.kind === 'renewal' ? '2-obnovenie-predplatneho' : o.kind === 'one_off' ? '3-potvrdenie-jednorazova' : '1-potvrdenie-predplatne';
-  const subject = o.kind === 'renewal' ? `Ďalšie vrece už chystáme · objednávka č. ${o.number}` : `Objednávka č. ${o.number} je potvrdená`;
+  const subject = o.kind === 'renewal' ? `Ďalšie balenie už chystáme · objednávka č. ${o.number}` : `Objednávka č. ${o.number} je potvrdená`;
 
   const plan = o.kind === 'one_off' ? 'jednorazová objednávka' : `predplatné, každých ${days} dní`;
   const intro =
     o.kind === 'renewal'
-      ? `Ahoj ${v.first_name}, ${v.dog_name_dat} sa pomaly míňajú granule, preto sme z predplatného zaplatili ďalšie vrece a už ho chystáme v sklade. Keď balík odíde, pošleme ti odkaz na sledovanie.`
+      ? `Ahoj ${v.first_name}, ${v.dog_name_dat} sa pomaly míňajú granule, preto sme z predplatného zaplatili ďalšie balenie a už ho chystáme v sklade. Keď balík odíde, pošleme ti odkaz na sledovanie.`
       : `Ďakujeme, ${v.first_name}! Platbu sme prijali a granule pre ${v.dog_name_acc} už chystáme v sklade. Hneď ako balík odovzdáme dopravcovi, pošleme ti e-mail s odkazom na sledovanie.`;
   const outro =
     o.kind === 'renewal'
       ? [`Ďalšia platba bude okolo ${v.next_charge}. Ak má ${v.dog_name} granúl ešte dosť alebo sa zmenila ${v.dog_poss} váha, dodávku si posuň alebo uprav v účte: ${v.url_account}`]
       : o.kind === 'one_off'
-        ? [`Nechceš strážiť, kedy dôjdu? S predplatným príde ďalšie vrece samo, presne keď ${v.dog_name_dat} dochádza to súčasné, a zaplatíš o 10 % menej. Zrušiť sa dá kedykoľvek: ${v.url_account}`]
+        ? [`Nechceš strážiť, kedy dôjdu? S predplatným príde ďalšie balenie samo, presne keď ${v.dog_name_dat} dochádza to súčasné, a zaplatíš o 10 % menej. Zrušiť sa dá kedykoľvek: ${v.url_account}`]
         : [
-            `Ako funguje tvoje predplatné: jedno vrece vystačí ${v.dog_name_dat} približne na ${days} dní. Ďalšie preto pošleme samo, skôr ako sa to súčasné minie. Najbližšia platba ${v.price_total} bude okolo ${v.next_charge} a pár dní vopred ti pripomenieme, že sa blíži.`,
+            `Ako funguje tvoje predplatné: jedno balenie vystačí ${v.dog_name_dat} približne na ${days} dní. Ďalšie preto pošleme samo, skôr ako sa to súčasné minie. Najbližšia platba ${v.price_total} bude okolo ${v.next_charge} a pár dní vopred ti pripomenieme, že sa blíži.`,
             '',
             `V účte môžeš dodávku kedykoľvek posunúť, preskočiť, zmeniť adresu alebo predplatné zrušiť. Bez poplatkov a bez viazanosti: ${v.url_account}`,
           ];
@@ -255,7 +255,7 @@ export function shippedEmail(i: { order: OrderLike; to: string; name?: string | 
       `Číslo zásielky: ${v.tracking_number}`,
       ...(i.trackingLinks[0] ? [`Sledovať zásielku: ${i.trackingLinks[0]}`] : []),
       ...(isFirst
-        ? ['', 'Prvé vrece? Prechádzaj postupne: nové granule miešaj so starými asi týždeň: prvé dva dni štvrtinu nových, potom polovicu, potom tri štvrtiny a od siedmeho dňa už len Granulu. Bruško si tak zvykne bez problémov.']
+        ? ['', 'Prvé balenie? Prechádzaj postupne: nové granule miešaj so starými asi týždeň: prvé dva dni štvrtinu nových, potom polovicu, potom tri štvrtiny a od siedmeho dňa už len Granulu. Bruško si tak zvykne bez problémov.']
         : []),
       footerText(v),
     ].join('\n'),
@@ -299,16 +299,16 @@ export function paymentFailedEmail(i: PaymentFailedInput): Mail {
     [
       `Predplatné · ${v.dog_name}`,
       '',
-      `Ahoj ${v.first_name}, platba ${v.price_total} za ďalšie vrece pre ${v.dog_name_acc} z tvojej karty zlyhala. Najčastejšie ide o kartu, ktorej skončila platnosť, vyčerpaný limit alebo banku, ktorá chce platbu potvrdiť.`,
+      `Ahoj ${v.first_name}, platba ${v.price_total} za ďalšie balenie pre ${v.dog_name_acc} z tvojej karty zlyhala. Najčastejšie ide o kartu, ktorej skončila platnosť, vyčerpaný limit alebo banku, ktorá chce platbu potvrdiť.`,
       '',
-      `${i.nextAttempt ? `Platbu skúsime znova ${v.retry_date}. ` : ''}Ak chceš, aby vrece odišlo čo najskôr, zaplať hneď. Pokojne aj inou kartou.`,
+      `${i.nextAttempt ? `Platbu skúsime znova ${v.retry_date}. ` : ''}Ak chceš, aby balenie odišlo čo najskôr, zaplať hneď. Pokojne aj inou kartou.`,
       `Zaplatiť ${v.price_total}: ${v.pay_url}`,
       '',
       `Prípadne zmeň kartu v účte, ďalšie platby potom pôjdu z nej: ${v.url_account}`,
       '',
       `${prod.name}, ${prod.bagKg} kg · predplatné, každých ${v.days} dní`,
       `Na úhradu: ${v.price_total} (granule ${v.price_food}, doprava ${v.price_shipping})`,
-      'Vrece odošleme hneď, ako platba prejde.',
+      'Balenie odošleme hneď, ako platba prejde.',
       footerText(v),
     ].join('\n'),
   );
@@ -363,18 +363,18 @@ export function renewalReminderEmail(i: RenewalReminderInput): Mail {
     carrier: del.carrier,
     delivery_address: del.address,
   };
-  const subject = `Ďalšie vrece pošleme o pár dní · ${v.next_charge}`;
+  const subject = `Ďalšie balenie pošleme o pár dní · ${v.next_charge}`;
   const text = tidy(
     [
       `Predplatné · ${v.dog_name}`,
       '',
-      `Ahoj ${v.first_name}, okolo ${v.next_charge} zaplatíme z tvojej karty ${v.price_total} za ďalšie vrece pre ${v.dog_name_acc} a hneď ho pošleme. Nemusíš nič robiť.`,
+      `Ahoj ${v.first_name}, okolo ${v.next_charge} zaplatíme z tvojej karty ${v.price_total} za ďalšie balenie pre ${v.dog_name_acc} a hneď ho pošleme. Nemusíš nič robiť.`,
       '',
       `Ak má ${v.dog_name} granúl ešte dosť alebo sa zmenila ${v.dog_poss} váha, dodávku si posuň, preskoč alebo uprav v účte: ${v.url_account}. Stačí aj odpísať na tento e-mail.`,
       '',
       `${prod.name}, ${prod.bagKg} kg · predplatné, každých ${v.days} dní`,
       `Na úhradu: ${v.price_total} (granule ${v.price_food}, doprava ${v.price_shipping})`,
-      `Vrece pošleme na: ${v.carrier}, ${v.delivery_address}. Ak sa adresa zmenila, daj nám vedieť.`,
+      `Balenie pošleme na: ${v.carrier}, ${v.delivery_address}. Ak sa adresa zmenila, daj nám vedieť.`,
       footerText(v),
     ].join('\n'),
   );

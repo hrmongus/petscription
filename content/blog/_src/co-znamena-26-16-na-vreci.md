@@ -1,7 +1,7 @@
 ---
 # NÁMET z backlogu (content/blog/TEMY.md). Build ho nekontroluje ani nepublikuje.
 # Keď sa začne písať: doplň polia podľa _template.md, zmeň status na draft a nechaj id, category a priority.
-title: "Čo znamená 26/16 na vreci? Bielkoviny, tuk, vláknina, popol"
+title: "Čo znamená 26/16 na balení? Bielkoviny, tuk, vláknina, popol"
 slug: co-znamena-26-16-na-vreci
 status: namet
 id: B2

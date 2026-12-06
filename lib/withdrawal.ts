@@ -306,7 +306,7 @@ export async function submitWithdrawal(input: WithdrawalInput, deps: WithdrawalD
       `Objednávka č. ${order.number}${sub ? `, predplatné ${sub.stripe_subscription_id ?? sub.id}` : ', jednorazová'}${deadline ? `, lehota do ${dateTimeSk(deadline)}` : ', tovar ešte nedoručený'}`,
       `Akcie: ${actions.length ? actions.map(actionText).join(' · ') : 'žiadne'}`,
       ...(review.length ? [`Na posúdenie: ${review.join(' ')}`] : []),
-      returnExpected ? 'Tovar už odišiel zo skladu: čaká sa na vrátenie, refund po prijatí a kontrole vreca.' : 'Tovar neodišiel zo skladu: refund v admine.',
+      returnExpected ? 'Tovar už odišiel zo skladu: čaká sa na vrátenie, refund po prijatí a kontrole balenia.' : 'Tovar neodišiel zo skladu: refund v admine.',
       `Refund najneskôr do ${dateTimeSk(refundDue(now))} (14 dní od prijatia odstúpenia), vždy ručne.`,
       `Záznam withdrawals ${w.id}`,
     ],

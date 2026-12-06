@@ -28,7 +28,7 @@ Kontrola po nahratí: `https://www.granula.sk/img/email/logo-granula.png` sa mus
 | # | Kedy | Predmet | Preheader |
 |---|---|---|---|
 | 1 | `checkout.session.completed`, predplatné | Objednávka č. {{order_number}} je potvrdená | Platbu sme prijali, granule už chystáme v sklade. |
-| 2 | `invoice.paid`, `subscription_cycle` | Ďalšie vrece už chystáme · objednávka č. {{order_number}} | Platba z predplatného prebehla, balík čoskoro odíde. |
+| 2 | `invoice.paid`, `subscription_cycle` | Ďalšie balenie už chystáme · objednávka č. {{order_number}} | Platba z predplatného prebehla, balík čoskoro odíde. |
 | 3 | `checkout.session.completed`, jednorazovo | Objednávka č. {{order_number}} je potvrdená | Platbu sme prijali, granule už chystáme v sklade. |
 | 4 | FHB `sent` | Balík s granulami je na ceste · objednávka č. {{order_number}} | Balík odišiel zo skladu. Tu je odkaz na sledovanie. |
 | 5 | `invoice.payment_failed` | Platba za granule zlyhala | Skúsime to znova, alebo zaplať hneď jedným klikom. |
@@ -43,7 +43,7 @@ Kontrola po nahratí: `https://www.granula.sk/img/email/logo-granula.png` sa mus
 - `carrier` („DPD, výdajné miesto“), `carrier_short` („DPD“), `delivery_address`.
 - `tracking_number`, `tracking_url`, `pay_url` (Stripe `hosted_invoice_url`).
 - `url_home`, `url_account`, `url_vop`, `url_claims`, `url_withdraw`.
-- E-mail 4: blok „Prvé vrece? Prechádzaj postupne“ zobraziť iba pri `kind = first`.
+- E-mail 4: blok „Prvé balenie? Prechádzaj postupne“ zobraziť iba pri `kind = first`.
 
 ## Poznámky
 

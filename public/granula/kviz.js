@@ -386,7 +386,7 @@
       $("r-why").textContent = algs.length ? "Každá naša receptúra obsahuje niečo, na čo je " + state.dogname + " alergický (" + algs.map(function (a) { return a.label.toLowerCase(); }).join(", ") + "). Napíš nám na podpora@granula.sk, poradíme osobne." : "Napíš nám, poradíme osobne.";
       return;
     }
-    // odporúčané vrece je predvolené; vlastný výber platí, kým sa nezmení receptúra alebo dávka
+    // odporúčané balenie je predvolené; vlastný výber platí, kým sa nezmení receptúra alebo dávka
     var bagKey = p.id + "|" + r.dose.grams;
     if (state.bagKey !== bagKey || !r.bags.some(function (x) { return x.bag.id === state.bag; })) { state.bag = r.recBag; state.bagKey = bagKey; save(); }
     var I = GranulaIcons.svg;
@@ -431,7 +431,7 @@
     $("f-trace").textContent = p.trace || "Doplníme.";
 
     $("r-pack").src = p.img;
-    $("r-pack").alt = "Vrece Granula: " + p.name;
+    $("r-pack").alt = "Balenie Granula: " + p.name;
     if (window.GranulaCompare) GranulaCompare.render($("r-compare"), p.id);
     paintBag(r);
   }
@@ -543,10 +543,10 @@
     order.querySelectorAll("[data-plan-kg]").forEach(function (e) { e.textContent = "za " + x.bag.label; });
     order.querySelectorAll("[data-ship-price]:not([data-method])").forEach(function (e) { e.textContent = eur(ship); });
     $("s-pack").src = p.img;
-    $("s-pack").alt = "Vrece Granula: " + p.name;
+    $("s-pack").alt = "Balenie Granula: " + p.name;
     $("s-name").textContent = p.name;
     $("s-meta").textContent = x.bag.label + " · denná dávka " + r.dose.grams + " g";
-    $("s-bag-l").textContent = "Vrece " + x.bag.label;
+    $("s-bag-l").textContent = "Balenie " + x.bag.label;
     $("s-bag").textContent = x.price == null ? "—" : eur(x.price);
     $("s-disc-row").hidden = !d || x.price == null;
     $("s-disc-l").textContent = "Zľava predplatného −" + Math.round(d * 100) + "\u00a0%";
@@ -555,11 +555,11 @@
     $("s-ship").textContent = shipFrom && !ship ? "zadarmo na výdajné miesto" : od + shipEur(ship);
     var total = x.price == null ? null : Math.round((x.price * (1 - d) + ship) * 100) / 100;
     $("s-total").textContent = total == null ? "—" : od + eur(total);
-    $("s-note").textContent = d ? "Potom " + od + eur(total) + " každých " + days(x.days) + ". Ďalšie vrece pošleme tak, aby prišlo asi " + days(r.params.reorderLeadDays - r.params.shipDays) + " predtým, ako sa minie." : "Platíš raz. Ďalšie vrece si objednáš, keď budeš chcieť.";
+    $("s-note").textContent = d ? "Potom " + od + eur(total) + " každých " + days(x.days) + ". Ďalšie balenie pošleme tak, aby prišlo asi " + days(r.params.reorderLeadDays - r.params.shipDays) + " predtým, ako sa minie." : "Platíš raz. Ďalšie balenie si objednáš, keď budeš chcieť.";
     $("s-fine").textContent = "Platbu bezpečne spracuje Stripe." + (d ? " Predplatné zrušíš jedným klikom v účte." : "");
     // vlastný súhlas s opakovanou platbou (text Stripe pri karte je vypnutý, terms: never) → na stránke #platba
     $("p-fine").textContent = d && total != null
-      ? "Platbu bezpečne spracuje Stripe. Zaplatením súhlasíš, že ti každých " + days(x.days) + " strhneme z karty " + eur(total) + " za ďalšie vrece, kým predplatné nezrušíš. Zrušíš ho jedným klikom v účte."
+      ? "Platbu bezpečne spracuje Stripe. Zaplatením súhlasíš, že ti každých " + days(x.days) + " strhneme z karty " + eur(total) + " za ďalšie balenie, kým predplatné nezrušíš. Zrušíš ho jedným klikom v účte."
       : "Platbu bezpečne spracuje Stripe.";
     var btn = $("s-submit");
     var newFlow = window.GranulaDelivery && GranulaDelivery.active();
@@ -863,7 +863,7 @@
   /* ---------------- hotovo ---------------- */
   function renderDone() {
     var r = result(), x = bagOf(r), sub = r.params.plans[state.plan] > 0;
-    $("d-text").textContent = state.dogname + " má večeru vybavenú: " + r.product.name + ". Prvé vrece sa chystá na cestu. Keď odíde, pošleme ti e-mail. " +
+    $("d-text").textContent = state.dogname + " má večeru vybavenú: " + r.product.name + ". Prvé balenie sa chystá na cestu. Keď odíde, pošleme ti e-mail. " +
       (sub ? "Ďalšie príde samo okolo " + x.nextDay + ". dňa, skôr než miska zostane prázdna." : "Ďalšie si objednáš, keď budeš chcieť.");
     $("d-dose").textContent = r.dose.grams + " g";
     $("d-bag").textContent = x.bag.label;

@@ -160,7 +160,7 @@ export async function moveDelivery(deps: ActionDeps, customer: Customer, subId: 
   await deps.stripe.move(sub.stripe_subscription_id, at);
   await deps.store.updateSubscription(sub.id, { next_charge_at: at.toISOString() });
   await audit(deps, customer, 'ucet.move', sub, { next_charge_at: at.toISOString() }, { next_charge_at: sub.next_charge_at });
-  return { ok: true, message: `Ďalšie vrece pošleme ${dateSkShort(at)}.` };
+  return { ok: true, message: `Ďalšie balenie pošleme ${dateSkShort(at)}.` };
 }
 
 export async function skipDelivery(deps: ActionDeps, customer: Customer, subId: string): Promise<ActionResult> {
@@ -172,7 +172,7 @@ export async function skipDelivery(deps: ActionDeps, customer: Customer, subId: 
   await deps.stripe.move(sub.stripe_subscription_id, charge);
   await deps.store.updateSubscription(sub.id, { next_charge_at: charge.toISOString() });
   await audit(deps, customer, 'ucet.skip', sub, { next_charge_at: charge.toISOString() }, { next_charge_at: sub.next_charge_at });
-  return { ok: true, message: `Dodávku sme preskočili. Ďalšie vrece pošleme ${dateSkShort(charge)}.` };
+  return { ok: true, message: `Dodávku sme preskočili. Ďalšie balenie pošleme ${dateSkShort(charge)}.` };
 }
 
 /* ---------------------------------------------------------------- pauza */
@@ -203,7 +203,7 @@ export async function resumeSubscription(deps: ActionDeps, customer: Customer, s
   await deps.store.updateSubscription(sub.id, { status: 'active', next_charge_at: at.toISOString() });
   await audit(deps, customer, 'ucet.resume', sub, { status: 'active', next_charge_at: at.toISOString() }, { status: sub.status });
   await pauseMail(deps, customer, sub, 'resumed', at);
-  return { ok: true, message: `Predplatné opäť beží. Ďalšie vrece pošleme ${dateSkShort(at)}.` };
+  return { ok: true, message: `Predplatné opäť beží. Ďalšie balenie pošleme ${dateSkShort(at)}.` };
 }
 
 /* ---------------------------------------------------------------- váha, receptúra, balenie */
@@ -273,7 +273,7 @@ export async function changeWeight(deps: ActionDeps, customer: Customer, subId: 
   const r = await previewOf(deps, ctx, { kg });
   if (body.preview !== false) return { ok: true, message: 'Náhľad', preview: r.preview };
   await applyPlan(deps, customer, ctx, r.shared, 'ucet.weight');
-  return { ok: true, message: `Uložené. Nová dávka ${r.shared.quote.gramsPerDay} g denne, ďalšie vrece pošleme ${dateSkShort(r.shared.nextCharge)}.` };
+  return { ok: true, message: `Uložené. Nová dávka ${r.shared.quote.gramsPerDay} g denne, ďalšie balenie pošleme ${dateSkShort(r.shared.nextCharge)}.` };
 }
 
 export async function changeRecipeOrBag(deps: ActionDeps, customer: Customer, subId: string, body: { productId?: unknown; bagId?: unknown; preview?: unknown }): Promise<ActionResult> {
@@ -283,7 +283,7 @@ export async function changeRecipeOrBag(deps: ActionDeps, customer: Customer, su
   const r = await previewOf(deps, ctx, { productId, bagId });
   if (body.preview !== false) return { ok: true, message: 'Náhľad', preview: r.preview };
   await applyPlan(deps, customer, ctx, r.shared, 'ucet.plan');
-  return { ok: true, message: `Uložené. Od ďalšieho vreca ${productName(r.shared.quote.productId)}, ${r.shared.quote.bagId} kg. Pošleme ho ${dateSkShort(r.shared.nextCharge)}.` };
+  return { ok: true, message: `Uložené. Od ďalšieho balenia ${productName(r.shared.quote.productId)}, ${r.shared.quote.bagId} kg. Pošleme ho ${dateSkShort(r.shared.nextCharge)}.` };
 }
 
 /* ---------------------------------------------------------------- doručenie */
@@ -328,7 +328,7 @@ export async function changeDelivery(deps: ActionDeps, customer: Customer, subId
       notes.push(
         e instanceof OrderActionError && /neodpovedá/.test(e.message)
           ? `Objednávku č. ${o.number} sa teraz v sklade nepodarilo zmeniť, príde ešte na pôvodné miesto. Ak ti to nevyhovuje, napíš nám na podpora@granula.sk.`
-          : `Objednávka č. ${o.number} sa už balí, príde ešte na pôvodné miesto. Nové doručenie platí od ďalšieho vreca.`,
+          : `Objednávka č. ${o.number} sa už balí, príde ešte na pôvodné miesto. Nové doručenie platí od ďalšieho balenia.`,
       );
     }
   }

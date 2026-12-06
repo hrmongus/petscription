@@ -8,7 +8,7 @@ priority: P1
 description: "Surové mäso je zo 67–75 % voda, múčka z menej ako 10 %. Zloženie sa radí podľa hmotnosti pri miešaní, preto je čerstvé mäso na obale často prvé."
 author: marcela-glezgova
 hero: img/blog/cerstve-maso-dehydrovane-maso-masova-mucka/hero.webp
-hero_alt: "Na kuchynskej linke stoja tri misky: v modrej kocky surového hovädzieho mäsa, v bielej kúsky sušeného mäsa, v sklenenej sivohnedá mäsová múčka. Za nimi stojí papierové vrece granúl s etiketou so zložením."
+hero_alt: "Na kuchynskej linke stoja tri misky: v modrej kocky surového hovädzieho mäsa, v bielej kúsky sušeného mäsa, v sklenenej sivohnedá mäsová múčka. Za nimi stojí papierové balenie granúl s etiketou so zložením."
 hero_caption: "Čerstvé mäso, sušené mäso a mäsová múčka sa líšia hlavne obsahom vody. Preto ich v zložení nájdeš na rôznych miestach. Ilustrácia vygenerovaná AI."
 published: 2026-11-30
 updated: 2026-11-30
@@ -64,7 +64,7 @@ cta_button: "Nájdi granule pre svojho psa"
 
 ==Slovo „mäso“ znamená v pravidlách označovania len svalovinu.== Širší zákonný názov „mäso a živočíšne vedľajšie produkty“ zahŕňa všetky mäsité časti zvierat aj produkty z ich spracovania.
 
-![Žena v kuchyni drží papierové vrece granúl a číta etiketu so zložením, na linke pred ňou stojí miska s granulami](img/blog/cerstve-maso-dehydrovane-maso-masova-mucka/zlozenie.webp "Forma mäsa je v zložení napísaná pri názve suroviny. Ilustrácia vygenerovaná AI.")
+![Žena v kuchyni drží papierové balenie granúl a číta etiketu so zložením, na linke pred ňou stojí miska s granulami](img/blog/cerstve-maso-dehydrovane-maso-masova-mucka/zlozenie.webp "Forma mäsa je v zložení napísaná pri názve suroviny. Ilustrácia vygenerovaná AI.")
 
 [^cerstve]: Kódex správneho označovania FEDIAF, 2019. Pri sušenej surovine kódex vyžaduje, aby to jasne povedal jej názov, napríklad slovom „sušené“. Mäso je v kódexe kostrový sval; kategória „mäso a živočíšne vedľajšie produkty“ zahŕňa mäsité časti a produkty zo spracovania tiel teplokrvných suchozemských zvierat.
 [^mucka]: Tufts Petfoodology, 2016. Múčka sa vyrába kafilerickým spracovaním (renderingom).

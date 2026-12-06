@@ -42,7 +42,7 @@ export const RETURN_CONDITION: Record<ReturnCondition, string> = { ok: 'v poriad
 export function canRefund(w: Pick<Withdrawal, 'return_status'>): { ok: boolean; reason: string } {
   const st = w.return_status ?? 'not_needed';
   if (st === 'not_needed' || st === 'received') return { ok: true, reason: '' };
-  if (st === 'awaiting') return { ok: false, reason: 'Najprv zapíš prijatie vráteného tovaru (stav vrecka), potom vráť peniaze.' };
+  if (st === 'awaiting') return { ok: false, reason: 'Najprv zapíš prijatie vráteného tovaru (stav balenia), potom vráť peniaze.' };
   return { ok: false, reason: 'Tovar je označený ako nevrátený. Ak ho napokon zákazník vrátil, zmeň stav vrátenia na „Tovar prijatý“.' };
 }
 

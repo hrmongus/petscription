@@ -10,7 +10,7 @@
      energy     výpočet energie krok za krokom,
      dose       gramy pre vybraný produkt,
      doses      gramy pre všetky produkty (na porovnanie),
-     bags       vrecia, výdrž a ceny,
+     bags       balenia, výdrž a ceny,
      notes      informačné poznámky k zameraniu (nemenia výber)
    } */
 (function () {
@@ -50,9 +50,9 @@
 
     vat: 0.23,                // sadzba DPH (iba admin-vypocet); firma zatiaľ nie je platiteľ DPH → ceny sú konečné (SPEC P1)
     shipping: 4.90,           // doprava za doručenie, konečná cena (€)
-    minBagDays: 28,           // (do 12/2026) odporúčané vrece malo vydržať aspoň toľko dní
+    minBagDays: 28,           // (do 12/2026) odporúčané balenie malo vydržať aspoň toľko dní
     targetBagDays: 30,        // odporúčané balenie = počet dní najbližšie k tomuto číslu
-    reorderLeadDays: 7,       // LEAD (SPEC §1): ďalšiu platbu a expedíciu robíme o toľko dní skôr, než sa vrece minie
+    reorderLeadDays: 7,       // LEAD (SPEC §1): ďalšiu platbu a expedíciu robíme o toľko dní skôr, než sa balenie minie
     shipDays: 3,              // SHIP_DAYS (SPEC §1): odhad dní od platby po doručenie, kým FHB nepošle skutočný dátum
     // predajné ceny balení, konečné ceny pre zákazníka (€), rovnaké pre všetky receptúry
     // 9 kg ≈ −5 % a 2 × 9 kg ≈ −11 % za kilogram oproti 4 kg
@@ -639,7 +639,7 @@
     if (dose) {
       bags = BAGS.map(function (b) {
         var days = Math.floor(b.kg * 1000 / dose.grams);
-        // nextDay: deň (od doručenia tohto vreca), keď príde ďalšie = D − LEAD + SHIP_DAYS (SPEC §1); platba ide v deň D − LEAD
+        // nextDay: deň (od doručenia tohto balenia), keď príde ďalšie = D − LEAD + SHIP_DAYS (SPEC §1); platba ide v deň D − LEAD
         return { bag: b, days: days, price: bagPrice(product, b, P), saving: bagSaving(b, P), nextDay: Math.max(1, days - P.reorderLeadDays + P.shipDays) };
       });
       // odporúčané balenie: počet dní najbližšie k P.targetBagDays (30, 12/2026); pri zhode dlhšie

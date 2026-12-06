@@ -176,7 +176,7 @@ describe('emaily z webhooku (krok 5)', () => {
     expect(x.sent.get(`admin-fhb-error:${o!.id}`)).toMatchObject({ kind: 'admin_fhb_error', to: 'admin@granula.sk' });
     const later = new Date('2027-01-03T06:00:00Z');
     const r = await handleInvoicePaid(invoice(), { ...deps, now: () => later });
-    expect(x.sent.get(`order-confirm:${r!.id}`)?.text).toContain('ďalšie vrece');
+    expect(x.sent.get(`order-confirm:${r!.id}`)?.text).toContain('ďalšie balenie');
   });
   test('neúspešná platba → email s odkazom na zaplatenie; zlyhanie emailu webhook neprerušuje (audit)', async () => {
     const m = memStore(), f = fakeStripe(), x = mailer();

@@ -73,7 +73,7 @@ export default async function SubscriptionDetail({ params }: { params: Promise<{
             <dd>{sub.days_per_bag} dní</dd>
             <dt>Cena</dt>
             <dd>
-              vrece {eur(sub.unit_amount_cents)}
+              balenie {eur(sub.unit_amount_cents)}
               {s ? ` + doprava ${shipItem ? eur(shipItem.price.unit_amount) : 'zadarmo'} = ${eur(total)}` : ''}
             </dd>
             <dt>Ďalšia platba</dt>

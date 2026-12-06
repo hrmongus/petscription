@@ -176,7 +176,7 @@ textarea.input{resize:vertical;min-height:84px}
       <div id="u-subs"></div>
       <div class="u-card u-upsell" id="u-upsell" hidden>
         <h2 class="u-h">Prejsť na predplatné</h2>
-        <p>S predplatným príde ďalšie vrece samo, presne keď to súčasné dochádza, a zaplatíš o 10 % menej. Zrušiť sa dá kedykoľvek.</p>
+        <p>S predplatným príde ďalšie balenie samo, presne keď to súčasné dochádza, a zaplatíš o 10 % menej. Zrušiť sa dá kedykoľvek.</p>
         <a class="btn btn-o" href="granule-na-mieru.html">Prejsť na predplatné →</a>
       </div>
       <section class="u-sec" aria-labelledby="u-orders-h">
@@ -235,7 +235,7 @@ textarea.input{resize:vertical;min-height:84px}
   <div class="wrap top">
     <div class="about">
       <span class="logo">Granula!</span>
-      <p>Granule na mieru pre jedného konkrétneho psa. Receptúry navrhnuté s veterinármi, dávka na gramy, vrecko až k dverám.</p>
+      <p>Granule na mieru pre jedného konkrétneho psa. Receptúry navrhnuté s veterinármi, dávka na gramy, balenie až k dverám.</p>
       <div class="foot-soc" aria-label="Granula na sociálnych sieťach"><a href="https://www.instagram.com/granula.sk" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a href="https://www.facebook.com/granula.sk" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@granula.sk" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.8 3.8v3.1c-1.4.1-2.6-.3-3.8-1v6.1c0 3.9-4.2 6.3-7.5 4.4-2.1-1.2-3-3.7-2.2-6 .9-2.4 3.3-3.6 5.8-3.1v3.2c-.4-.1-.8-.2-1.2-.1-1.2.1-2.1 1.2-1.9 2.4.2 1.4 1.7 2.2 3 1.6.9-.4 1.3-1.2 1.3-2.2V3z" fill="currentColor"/></svg></a></div>
     </div>
     <div class="cols">
@@ -342,11 +342,11 @@ textarea.input{resize:vertical;min-height:84px}
     var tag = s.cancelAt && s.status !== "cancelled" ? "is-warn" : s.status === "active" ? "is-ok" : s.status === "cancelled" ? "" : "is-warn";
     var next;
     if (s.status === "cancelled") next = "Predplatné je zrušené.";
-    else if (s.cancelAt) next = "Predplatné skončí " + dsk(s.cancelAt) + ". Ďalšie vrece už nepošleme.";
+    else if (s.cancelAt) next = "Predplatné skončí " + dsk(s.cancelAt) + ". Ďalšie balenie už nepošleme.";
     else if (s.status === "paused") next = "Predplatné je pozastavené. Nič nepošleme ani neúčtujeme, kým ho neobnovíš.";
     else if (s.status === "past_due") next = "Posledná platba neprešla. Zmeň kartu v časti Karta a faktúry.";
-    else next = s.nextChargeAt ? "Ďalšie vrece pošleme " + dsk(s.nextChargeAt) + " (vtedy aj zaplatíš " + eur(s.totalCents) + ")." : "Ďalšie vrece naplánujeme po doručení prvého.";
-    var open = s.openOrder ? '<p class="u-note">' + (s.openOrder.packing ? "Objednávka č. " + s.openOrder.number + " sa už balí. Zmeny platia od ďalšieho vreca." : "Objednávka č. " + s.openOrder.number + " čaká v sklade na odoslanie.") + "</p>" : "";
+    else next = s.nextChargeAt ? "Ďalšie balenie pošleme " + dsk(s.nextChargeAt) + " (vtedy aj zaplatíš " + eur(s.totalCents) + ")." : "Ďalšie balenie naplánujeme po doručení prvého.";
+    var open = s.openOrder ? '<p class="u-note">' + (s.openOrder.packing ? "Objednávka č. " + s.openOrder.number + " sa už balí. Zmeny platia od ďalšieho balenia." : "Objednávka č. " + s.openOrder.number + " čaká v sklade na odoslanie.") + "</p>" : "";
     var acts = [];
     if (s.canEdit && s.status === "active") acts.push(["posunut", "Posunúť dodávku"], ["preskocit", "Preskočiť dodávku"], ["pauza", "Pozastaviť"]);
     if (s.canEdit && s.status === "paused") acts.push(["obnovit", "Obnoviť predplatné"]);
@@ -423,24 +423,24 @@ textarea.input{resize:vertical;min-height:84px}
       row("Receptúra", esc(a.productName), esc(b.productName)) +
       row("Balenie", a.bagId + " kg", b.bagId + " kg") +
       row("Dávka denne", a.gramsPerDay + " g", b.gramsPerDay + " g") +
-      row("Vrece vydrží", a.daysPerBag + " dní", b.daysPerBag + " dní") +
-      row("Cena vreca", eur(a.unitAmountCents), eur(b.unitAmountCents)) +
+      row("Balenie vydrží", a.daysPerBag + " dní", b.daysPerBag + " dní") +
+      row("Cena balenia", eur(a.unitAmountCents), eur(b.unitAmountCents)) +
       row("Doprava", ship(a.shippingCents), ship(b.shippingCents)) +
       row("Spolu za dodávku", eur(a.unitAmountCents + a.shippingCents), eur(b.totalCents)) +
-      row("Ďalšie vrece pošleme", a.nextChargeAt ? dsk(a.nextChargeAt) : "–", dsk(b.nextChargeAt)) +
+      row("Ďalšie balenie pošleme", a.nextChargeAt ? dsk(a.nextChargeAt) : "–", dsk(b.nextChargeAt)) +
       "</tbody></table>" + (p.productSwitched ? '<p class="u-note">Súčasná receptúra sa pri novej váhe nehodí, preto navrhujeme ' + esc(b.productName) + ".</p>" : "");
   }
 
   var PANELS = {
     posunut: function (panel, s) {
       var min = ymd(new Date(Date.now() + 86400000)), max = ymd(new Date(Date.now() + 120 * 86400000));
-      panel.innerHTML = panelHtml("Posunúť dodávku", "<p>Vyber deň, keď máme ďalšie vrece poslať. V ten deň ti ho aj zaúčtujeme a príde o 1 až 3 pracovné dni.</p>" +
+      panel.innerHTML = panelHtml("Posunúť dodávku", "<p>Vyber deň, keď máme ďalšie balenie poslať. V ten deň ti ho aj zaúčtujeme a príde o 1 až 3 pracovné dni.</p>" +
         '<label class="pf"><span>Poslať dňa</span><input class="input" type="date" min="' + min + '" max="' + max + '" value="' + (dayIso(s.nextChargeAt) || min) + '"></label>', "Uložiť dátum");
       wire(panel, function (btn, e) { run(s, "posunut", { day: panel.querySelector("input").value }, btn, e).then(done); });
     },
     preskocit: function (panel, s) {
       var later = s.nextChargeAt ? dsk(new Date(new Date(s.nextChargeAt).getTime() + s.daysPerBag * 86400000).toISOString()) : "";
-      panel.innerHTML = panelHtml("Preskočiť dodávku", "<p>Najbližšie vrece (" + dsk(s.nextChargeAt) + ") vynecháme. Ďalšie pošleme až " + later + ", o " + s.daysPerBag + " dní neskôr.</p>", "Preskočiť");
+      panel.innerHTML = panelHtml("Preskočiť dodávku", "<p>Najbližšie balenie (" + dsk(s.nextChargeAt) + ") vynecháme. Ďalšie pošleme až " + later + ", o " + s.daysPerBag + " dní neskôr.</p>", "Preskočiť");
       wire(panel, function (btn, e) { run(s, "preskocit", {}, btn, e).then(done); });
     },
     pauza: function (panel, s) {
@@ -449,12 +449,12 @@ textarea.input{resize:vertical;min-height:84px}
     },
     obnovit: function (panel, s) {
       var min = ymd(new Date(Date.now() + 86400000)), max = ymd(new Date(Date.now() + 120 * 86400000));
-      panel.innerHTML = panelHtml("Obnoviť predplatné", "<p>Vyber, kedy máme poslať ďalšie vrece.</p>" +
+      panel.innerHTML = panelHtml("Obnoviť predplatné", "<p>Vyber, kedy máme poslať ďalšie balenie.</p>" +
         '<label class="pf"><span>Poslať dňa</span><input class="input" type="date" min="' + min + '" max="' + max + '" value="' + (dayIso(s.nextChargeAt) > min ? dayIso(s.nextChargeAt) : min) + '"></label>', "Obnoviť");
       wire(panel, function (btn, e) { run(s, "obnovit", { day: panel.querySelector("input").value }, btn, e).then(done); });
     },
     vaha: function (panel, s) {
-      panel.innerHTML = "<h4>Zmeniť váhu psa</h4><p>Dávku, veľkosť vreca na dni a cenu prepočítame podľa novej váhy. Pred uložením uvidíš porovnanie.</p>" +
+      panel.innerHTML = "<h4>Zmeniť váhu psa</h4><p>Dávku, veľkosť balenia na dni a cenu prepočítame podľa novej váhy. Pred uložením uvidíš porovnanie.</p>" +
         '<label class="pf"><span>Aktuálna váha psa (kg)</span><input class="input" inputmode="decimal" value="' + (s.dog && s.dog.kg ? String(s.dog.kg).replace(".", ",") : "") + '"></label>' +
         '<div class="u-prev"></div><p class="u-err" role="alert" hidden></p><div class="u-panel-btns"><button type="button" class="btn btn-line" data-calc>Prepočítať</button><button type="button" class="btn btn-o" data-ok hidden>Potvrdiť zmenu</button><button type="button" class="u-link" data-cancel>Zavrieť</button></div>';
       var e = panel.querySelector(".u-err"), inp = panel.querySelector("input"), ok = panel.querySelector("[data-ok]");
@@ -470,9 +470,9 @@ textarea.input{resize:vertical;min-height:84px}
       ok.addEventListener("click", function () { run(s, "vaha", { kg: inp.value, preview: false }, ok, e).then(done); });
     },
     plan: function (panel, s) {
-      panel.innerHTML = "<h4>Receptúra a balenie</h4><p>Ponúkame iba receptúry, ktoré sa pre tvojho psa hodia. Zmena platí od ďalšieho vreca.</p>" +
+      panel.innerHTML = "<h4>Receptúra a balenie</h4><p>Ponúkame iba receptúry, ktoré sa pre tvojho psa hodia. Zmena platí od ďalšieho balenia.</p>" +
         '<div class="u-opts" data-products><p class="u-note">Načítavam…</p></div>' +
-        '<p class="pf"><span>Veľkosť vreca</span></p><div class="u-bags">' + ["4", "9", "18"].map(function (b) {
+        '<p class="pf"><span>Veľkosť balenia</span></p><div class="u-bags">' + ["4", "9", "18"].map(function (b) {
           return '<label class="u-opt"><input type="radio" name="bag-' + s.id + '" value="' + b + '"' + (b === s.bagId ? " checked" : "") + ">" + b + " kg</label>";
         }).join("") + "</div>" +
         '<div class="u-prev"></div><p class="u-err" role="alert" hidden></p><div class="u-panel-btns"><button type="button" class="btn btn-o" data-ok hidden>Potvrdiť zmenu</button><button type="button" class="u-link" data-cancel>Zavrieť</button></div>';
@@ -505,7 +505,7 @@ textarea.input{resize:vertical;min-height:84px}
       ok.addEventListener("click", function () { var c = choice(); run(s, "plan", { productId: c.productId, bagId: c.bagId, preview: false }, ok, e).then(done); });
     },
     dorucenie: function (panel, s) {
-      panel.innerHTML = "<h4>Doručenie</h4><p>Rovnaký výber ako pri objednávke. Ak objednávka ešte čaká v sklade, zmeníme aj ju; ak sa už balí, nové doručenie platí od ďalšieho vreca.</p>" +
+      panel.innerHTML = "<h4>Doručenie</h4><p>Rovnaký výber ako pri objednávke. Ak objednávka ešte čaká v sklade, zmeníme aj ju; ak sa už balí, nové doručenie platí od ďalšieho balenia.</p>" +
         '<div data-slot></div><p class="u-err" role="alert" hidden></p><div class="u-panel-btns"><button type="button" class="btn btn-o" data-ok>Uložiť doručenie</button><button type="button" class="u-link" data-cancel>Zavrieť</button></div>';
       var f = $("order");
       panel.querySelector("[data-slot]").appendChild(f);
@@ -518,7 +518,7 @@ textarea.input{resize:vertical;min-height:84px}
       });
     },
     zrusit: function (panel, s) {
-      panel.innerHTML = panelHtml("Zrušiť predplatné", "<p>Ďalšie platby ani dodávky už nebudú. Vrecia, ktoré už prišli alebo sú na ceste, ostávajú tvoje. Toto nie je odstúpenie od zmluvy; to nájdeš pri objednávke v časti Objednávky.</p>" +
+      panel.innerHTML = panelHtml("Zrušiť predplatné", "<p>Ďalšie platby ani dodávky už nebudú. Balenia, ktoré už prišli alebo sú na ceste, ostávajú tvoje. Toto nie je odstúpenie od zmluvy; to nájdeš pri objednávke v časti Objednávky.</p>" +
         '<label class="pf"><span>Prečo rušíš? (pomôže nám to zlepšiť sa)</span><textarea class="input" maxlength="500" rows="3"></textarea></label>' +
         '<p class="u-note">Rozmýšľaš len o prestávke? Predplatné môžeš aj pozastaviť alebo posunúť dodávku.</p>', "Zrušiť predplatné");
       wire(panel, function (btn, e) {
@@ -528,7 +528,7 @@ textarea.input{resize:vertical;min-height:84px}
       });
     },
     "zrusit-spat": function (panel, s) {
-      panel.innerHTML = panelHtml("Odvolať zrušenie", "<p>Predplatné bude pokračovať ako doteraz, ďalšie vrece pošleme " + dsk(s.nextChargeAt) + ".</p>", "Pokračovať v predplatnom");
+      panel.innerHTML = panelHtml("Odvolať zrušenie", "<p>Predplatné bude pokračovať ako doteraz, ďalšie balenie pošleme " + dsk(s.nextChargeAt) + ".</p>", "Pokračovať v predplatnom");
       wire(panel, function (btn, e) { run(s, "zrusit-spat", {}, btn, e).then(done); });
     }
   };

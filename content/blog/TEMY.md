@@ -44,7 +44,7 @@ Backlog 70 tém na deep-dive blogy plus 16 SEO magnetov, zoradený podľa kateg�
 | # | Otázka (pracovný titulok) | Čo musí článok pokryť | Granula uhol | Priorita |
 | --- | --- | --- | --- | --- |
 | B1 | Ako čítať zloženie granúl (a nenechať sa oklamať) | Poradie podľa hmotnosti pred spracovaním; „splitting“ surovín (ryža, ryžové otruby, ryžová múčka); „s kuracinou“ vs. „kuracie“ (pravidlá pomenovania v EU) | Naša etiketa = zloženie na celej A4 | P1 |
-| B2 | Čo znamená 26/16 na vreci? Bielkoviny, tuk, vláknina, popol | Analytické zložky, prepočet na sušinu, porovnávanie krmív s rôznou vlhkosťou, výpočet sacharidov (NFE) | Interaktívna kalkulačka ako lead magnet | P1 |
+| B2 | Čo znamená 26/16 na balení? Bielkoviny, tuk, vláknina, popol | Analytické zložky, prepočet na sušinu, porovnávanie krmív s rôznou vlhkosťou, výpočet sacharidov (NFE) | Interaktívna kalkulačka ako lead magnet | P1 |
 | B3 | Popol v granulách: čo to je a koľko je ok? | Minerálny podiel, vysoký popol = veľa kostí/múčok, typické rozpätia |  | P2 |
 | B4 | Kompletné vs. doplnkové krmivo, FEDIAF štandardy | Legálne definície, čo musí spĺňať kompletné krmivo, nutričné smernice FEDIAF |  | P2 |
 | B5 | „Hypoalergénne“, „holistické“, „human grade“, „superprémiové“: čo je regulované a čo marketing | Ktoré pojmy nemajú právnu definíciu; ako rozoznať reálnu kvalitu | Priamy, skeptický tón = náš brand | P1 |
@@ -87,7 +87,7 @@ Backlog 70 tém na deep-dive blogy plus 16 SEO magnetov, zoradený podľa kateg�
 | E3 | Kŕmiť raz alebo dvakrát denne? | Šteňatá 3–4x; dospelí 1–2x; Dog Aging Project (2022) a kŕmenie raz denne (korelácia, nie kauzalita); veľké plemená a riziko torzie |  | P2 |
 | E4 | Maškrty: koľko je ok? | Pravidlo 10 % denného príjmu energie, odpočítať z dávky |  | P2 |
 | E5 | Namáčať granule? | Kedy áno (šteňatá, seniori, zuby, pitný režim), riziko pokazenia, teplota vody |  | P3 |
-| E6 | Ako skladovať granule a ako dlho vydržia po otvorení | Oxidácia tukov, roztoče, vlhkosť; nesypáť do plastovej nádoby bez vreca; spotrebovať do \~4–6 týždňov | Prečo posielame balenie na mesiac (čerstvosť) | P1 |
+| E6 | Ako skladovať granule a ako dlho vydržia po otvorení | Oxidácia tukov, roztoče, vlhkosť; nesypáť do plastovej nádoby bez balenia; spotrebovať do \~4–6 týždňov | Prečo posielame balenie na mesiac (čerstvosť) | P1 |
 | E7 | Koľko má pes piť pri granulách | Orientačne \~50–60 ml/kg/deň, známky dehydratácie, nadmerné pitie ako varovný signál |  | P3 |
 
 ## F. Problémy

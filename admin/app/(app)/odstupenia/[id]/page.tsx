@@ -133,7 +133,7 @@ export default async function WithdrawalDetail({ params }: { params: Promise<{ i
                   <input type="date" name="return_received_at" defaultValue={w.return_received_at ? ymdLocal(w.return_received_at) : todayLocal()} max={todayLocal()} />
                 </label>
                 <label>
-                  Stav vrecka
+                  Stav balenia
                   <select name="return_condition" defaultValue={w.return_condition ?? ''}>
                     <option value="">—</option>
                     {Object.entries(RETURN_CONDITION).map(([k, v]) => (
@@ -148,7 +148,7 @@ export default async function WithdrawalDetail({ params }: { params: Promise<{ i
                 Poznámka k vráteniu (interná)
                 <input name="return_note" defaultValue={w.return_note ?? ''} />
               </label>
-              <p className="small">Dátum a stav vrecka sa uložia iba pri „Tovar prijatý“. Pri otvorenom alebo poškodenom vrecku zváž čiastočný refund.</p>
+              <p className="small">Dátum a stav balenia sa uložia iba pri „Tovar prijatý“. Pri otvorenom alebo poškodenom balení zváž čiastočný refund.</p>
             </ActionForm>
           </details>
           {sub.data && sub.data.status !== 'cancelled' ? (

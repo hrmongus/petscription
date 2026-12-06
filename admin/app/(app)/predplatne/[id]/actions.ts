@@ -120,7 +120,7 @@ export const previewAction = adminAction(async (_admin, fd) => {
         ['Balenie', `${p.before.bagId} kg`, `${q.bagId} kg`],
         ['Dávka', `${p.before.grams} g/deň`, `${q.gramsPerDay} g/deň`],
         ['D (interval)', `${p.before.days} dní`, `${q.daysPerBag} dní`],
-        ['Cena vreca', eur(p.before.unitCents), eur(q.unitAmountCents)],
+        ['Cena balenia', eur(p.before.unitCents), eur(q.unitAmountCents)],
         ['Doprava', '', eur(p.shippingCents)],
         ['Ďalšia platba', day(c.sub.next_charge_at), `${day(p.nextCharge)}${p.daysChanged ? ` (doručenie ${day(p.lastDelivery)} + ${q.daysPerBag} − ${q.leadDays})` : ''}`],
       ],

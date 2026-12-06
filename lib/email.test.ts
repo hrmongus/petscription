@@ -53,7 +53,7 @@ describe('šablóny (návrh content/emails)', () => {
     const { readFileSync } = await import('node:fs');
     expect(readFileSync(new URL('./email-templates.ts', import.meta.url), 'utf8')).toBe(buildTemplatesModule());
   });
-  test('1 potvrdenie predplatného: údaje, fotka vreca, skloňovanie, odkazy, bez DPH', () => {
+  test('1 potvrdenie predplatného: údaje, fotka balenia, skloňovanie, odkazy, bez DPH', () => {
     const m = orderConfirmationEmail({ order: ORDER, to: 'jan@example.sk', name: 'Ján Novák', dog: BODKA, siteUrl: SITE, subscription: { days: 37, nextChargeAt: new Date('2026-12-26T06:00:00Z') }, prices: { foodCents: 6750, shippingCents: 490 } });
     noPlaceholders(m);
     expect(m.key).toBe('order-confirm:o1');
@@ -78,7 +78,7 @@ describe('šablóny (návrh content/emails)', () => {
   test('2 obnovenie a 3 jednorazovo: správna šablóna a predmet; doprava dopočítaná, keď chýba rozpis', () => {
     const r = orderConfirmationEmail({ order: { ...ORDER, kind: 'renewal', amount_cents: 6750 }, to: 'a@b.sk', name: 'Ján', dog: { name: 'Rex', sex: 'pes' }, siteUrl: SITE, subscription: { days: 37, nextChargeAt: null } });
     noPlaceholders(r);
-    expect(r.subject).toBe('Ďalšie vrece už chystáme · objednávka č. 42');
+    expect(r.subject).toBe('Ďalšie balenie už chystáme · objednávka č. 42');
     expect(r.html).toContain('Rexovi sa pomaly míňajú granule');
     expect(r.html).toContain('zmenila jeho váha');
     expect(r.html).toContain('67,50 €');
@@ -88,18 +88,18 @@ describe('šablóny (návrh content/emails)', () => {
     expect(o.html).toContain('jednorazová objednávka');
     expect(o.html).toContain('Prejsť na predplatné');
   });
-  test('4 zásielka odoslaná: tracking, doba doručenia podľa dopravcu, blok „Prvé vrece“ iba pri prvej', () => {
+  test('4 zásielka odoslaná: tracking, doba doručenia podľa dopravcu, blok „Prvé balenie“ iba pri prvej', () => {
     const m = shippedEmail({ order: ORDER, to: 'a@b.sk', name: 'Ján', dog: BODKA, siteUrl: SITE, trackingLinks: ['https://tracking.example/1'], trackingNumbers: ['1'] });
     noPlaceholders(m);
     expect(m.key).toBe('shipped:o1');
     expect(m.html).toContain('https://tracking.example/1');
     expect(m.html).toContain('DPD ich zvyčajne doručí do 2\u00a0–\u00a04 pracovných dní');
     expect(m.html).toContain('pripravené na vyzdvihnutie');
-    expect(m.html).toContain('Prvé vrece? Prechádzaj postupne');
+    expect(m.html).toContain('Prvé balenie? Prechádzaj postupne');
     expect(m.text).toContain('Číslo zásielky: 1');
     const r = shippedEmail({ order: { ...ORDER, kind: 'renewal', ship_to: { ...ORDER.ship_to, delivery_method: 'sps_courier', street: 'Hlavná 1', zip: '04001', city: 'Košice' } }, to: 'a@b.sk', dog: BODKA, siteUrl: SITE, trackingLinks: [], trackingNumbers: [] });
     noPlaceholders(r);
-    expect(r.html).not.toContain('Prvé vrece');
+    expect(r.html).not.toContain('Prvé balenie');
     expect(r.html).toContain('SPS ich zvyčajne doručí do 1\u00a0–\u00a03 pracovných dní');
     expect(r.html).toContain('kuriér dá vedieť');
     expect(r.html.replace(/\u200c/g, '')).toContain('Hlavná 1, 04001 Košice');
@@ -149,7 +149,7 @@ describe('pripomienka pred platbou', () => {
     const m = renewalReminderEmail({ subscriptionId: 's1', to: 'a@b.sk', name: 'Ján Novák', dog: BODKA, siteUrl: SITE, product: { productId: 'morka-hus-kacica', bagId: '9', days: 37 }, nextCharge: new Date('2026-12-26T06:00:00Z'), foodCents: 6750, shippingCents: 490, shipTo: ORDER.ship_to });
     noPlaceholders(m);
     expect(m.key).toBe('renewal-reminder:s1:2026-12-26');
-    expect(m.subject).toBe('Ďalšie vrece pošleme o pár dní · 26. 12. 2026');
+    expect(m.subject).toBe('Ďalšie balenie pošleme o pár dní · 26. 12. 2026');
     expect(m.html).toContain('okolo <strong>26. 12. 2026</strong>');
     expect(m.html).toContain('72,40 €');
     expect(m.html).toContain('pre Bodku');

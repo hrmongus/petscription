@@ -8,7 +8,7 @@ priority: P1
 description: "Kuracie mäso je pre väčšinu psov dobrá bielkovina. Vyhýbaj sa mu len pri potvrdenej alergii. Tá sa týka 15 % psov s alergiou na krmivo."
 author: marcela-glezgova
 hero: placeholder
-hero_alt: "Majiteľ drží v ruke vrece granúl a číta zloženie na zadnej strane, prstom ukazuje na riadok so slovom kuracie, pri nohách mu sedí pes strednej veľkosti"
+hero_alt: "Majiteľ drží v ruke balenie granúl a číta zloženie na zadnej strane, prstom ukazuje na riadok so slovom kuracie, pri nohách mu sedí pes strednej veľkosti"
 hero_caption: "Pri kuracom mäse rozhoduje, či ho tvoj pes znáša a ako je napísané na obale."
 published: 2026-11-18
 updated: 2026-11-24
@@ -45,7 +45,7 @@ cta_button: "Nájdi granule pre svojho psa"
 
 Kuracie prsia, kuracia múčka, kuracia pečeň aj kurací tuk sú z kuraťa. Líšia sa však obsahom bielkovín, vody a minerálov aj tým, ako dobre ich pes strávi. ==Kuracie sa navyše môže skrývať aj pod súhrnným názvom, napríklad „hydina“.==
 
-![Detail zadnej strany vreca granúl so zoznamom zloženia, na ktorom je zvýraznený riadok kuracia múčka a o kúsok nižšie kurací tuk](placeholder "Kuracie môže byť v zložení viackrát a v rôznych formách.")
+![Detail zadnej strany balenia granúl so zoznamom zloženia, na ktorom je zvýraznený riadok kuracia múčka a o kúsok nižšie kurací tuk](placeholder "Kuracie môže byť v zložení viackrát a v rôznych formách.")
 
 ## Je kuracie mäso pre psa dobré?
 
@@ -147,7 +147,7 @@ Koľko kuraťa musí byť v krmive podľa nápisu na obale:[^nazvy]
 - „bohaté na kuracie“ alebo „extra kuracie“: aspoň 14 %,
 - „kuracie“ priamo v názve alebo „kuracie menu“: aspoň 26 %.
 
-==Krmivo „s jahňacím“ teda môže mať 4 % jahňacieho a zvyšok mäsa môže byť kuracie.== Pri alergii preto vždy čítaj celé zloženie, nie názov na prednej strane vreca.
+==Krmivo „s jahňacím“ teda môže mať 4 % jahňacieho a zvyšok mäsa môže byť kuracie.== Pri alergii preto vždy čítaj celé zloženie, nie názov na prednej strane balenia.
 
 [^kategoria3]: Nariadenie (ES) č. 1069/2009, článok 35: krmivo pre zvieratá chované pre spoločnosť len z materiálu kategórie 3. Príklady z článku 10: písm. a) časti vhodné na ľudskú spotrebu, ktoré sa z obchodných dôvodov ľuďom nepredávajú, písm. e) vedľajšie produkty z výroby potravín, napríklad odtučnené kosti a škvarky, písm. b) hlavy hydiny zo zvierat, ktoré prešli veterinárnou prehliadkou pred zabitím.
 [^nazvy]: Kódex FEDIAF, 2019. „S príchuťou“ znamená viac ako 0 %, ale menej ako 4 % suroviny z kuraťa.
@@ -179,7 +179,7 @@ V zložení týchto receptúr nie je žiadna kuracia surovina:
 
 Všetky naše receptúry sú bez kuracieho tuku. Podľa receptúry v nich je hovädzí, jahňací, kačací alebo jelení tuk a bravčový tuk, k tomu lososový alebo ľanový olej. Hovädzie, morka & jahňa s ryžou a Hovädzie s ryžou majú v zložení kolagén, pri ktorom nie je uvedené, z akého zvieraťa je. ==Ak má tvoj pes potvrdenú alergiu na kuracie, ukáž veterinárovi celé zloženie.== Pri nejasnostiach sa spýtaj nás.
 
-![Vrece granúl Morka, hus & kačica s tekvicou](img/produkty/morka-hus-kacica-s-tekvicou.webp "Morka, hus & kačica s tekvicou obsahuje 3 % kuracej pečene. Pri alergii na kuracie tieto granule vynechaj.")
+![Balenie granúl Morka, hus & kačica s tekvicou](img/produkty/morka-hus-kacica-s-tekvicou.webp "Morka, hus & kačica s tekvicou obsahuje 3 % kuracej pečene. Pri alergii na kuracie tieto granule vynechaj.")
 
 Kuracie sme nedali do hlavnej úlohy nie preto, že by bolo zlé. Chceli sme ponúknuť mäso, ktoré psy jedia menej často: jelenie, králičie, jahňacie, husacie a kačacie. Pre psa alergického na hovädzie sú však hovädzie granule rovnako nevhodné ako kuracie pre psa alergického na kuracie. Rozhoduje, ktoré mäso tvoj pes znáša.
 

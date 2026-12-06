@@ -102,12 +102,12 @@ Psovi chutí krmivo aj podľa toho, čo jedol predtým.[^aldrich] Pes, ktorý ro
 
 Čo môžeš urobiť:
 
-- **Skladuj granule uzavreté** v pôvodnom vreci, v chlade a suchu. Otvorené vrece, ktoré stojí týždne na slnku, stráca vôňu.
+- **Skladuj granule uzavreté** v pôvodnom balení, v chlade a suchu. Otvorené balenie, ktoré stojí týždne na slnku, stráca vôňu.
 - **Skontroluj dátum spotreby a vôňu.** Ak granule páchnu staro alebo štipľavo, nepoužívaj ich.
 - **Umy misku.** Ak pes krmivo odmieta, ponúkni ho v čistej alebo novej miske, aby necítil zvyšky starého jedla.[^miska]
-- **Nemeň krmivo každý týždeň.** Pes, ktorý zistí, že po odmietnutí príde iné vrece, sa nenaučí jesť žiadne.
+- **Nemeň krmivo každý týždeň.** Pes, ktorý zistí, že po odmietnutí príde iné balenie, sa nenaučí jesť žiadne.
 
-![Otvorené vrece granúl zrolované a zopnuté štipcom, uložené v suchej špajzi mimo slnka; vedľa čistá prázdna miska](placeholder "Uzavreté vrece v chlade a suchu udrží vôňu, podľa ktorej sa pes rozhoduje.")
+![Otvorené balenie granúl zrolované a zopnuté štipcom, uložené v suchej špajzi mimo slnka; vedľa čistá prázdna miska](placeholder "Uzavreté balenie v chlade a suchu udrží vôňu, podľa ktorej sa pes rozhoduje.")
 
 ==Vôňa vysvetľuje prvú reakciu psa, nie dlhé odmietanie.== Ak pes neje ani čerstvé granule po týždni, príčina je inde.
 

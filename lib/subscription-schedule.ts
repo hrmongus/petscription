@@ -5,8 +5,8 @@ import { stripe } from './stripe';
  * Cyklus predplatného (SPEC §1) a úpravy Stripe predplatného. Projekty 2 (admin) a 3 (zákaznícky portál) volajú
  * tieto funkcie; nikde inde sa trial_end / interval nenastavuje.
  *
- *   D        = dni, ktoré vrece vydrží (engine) = interval predplatného (interval: day, interval_count: D)
- *   LEAD     = 7  (PARAMS.reorderLeadDays): platba a expedícia o toľko dní skôr, než sa vrece minie
+ *   D        = dni, ktoré balenie vydrží (engine) = interval predplatného (interval: day, interval_count: D)
+ *   LEAD     = 7  (PARAMS.reorderLeadDays): platba a expedícia o toľko dní skôr, než sa balenie minie
  *   SHIP_DAYS= 3  (PARAMS.shipDays): odhad dní od platby po doručenie, kým FHB nepošle delivered_at
  *
  *   prvé obnovenie       = deň_doručenia + D − LEAD   (deň_doručenia = zaplatené + SHIP_DAYS, neskôr skutočné delivered_at)
@@ -87,7 +87,7 @@ export function skipDelivery(subId: string, plannedCharge: Date, days: number, s
 export type PlanChange = {
   /** Stripe Product tovaru (recept × balenie) */
   productId: string;
-  /** cena vreca v centoch (po zľave predplatného) */
+  /** cena balenia v centoch (po zľave predplatného) */
   unitAmountCents: number;
   /** D = nový interval v dňoch */
   days: number;

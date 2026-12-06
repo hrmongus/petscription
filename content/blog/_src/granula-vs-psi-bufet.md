@@ -94,7 +94,7 @@ Pre väčšinu psov je kuracie mäso v poriadku. Problém je len pri alergii. ==
 
 Ak má tvoj pes potvrdenú alergiu na kuracie, vybrať si vieš pri oboch značkách. PsiBufet má 6 menu bez kuracieho, my 4 receptúry bez kuracieho mäsa aj pečene. Vždy si však prečítaj celé zloženie, nielen názov.
 
-![Detail ruky, ktorá prstom ukazuje na riadok v zložení vytlačenom na zadnej strane vrecka s krmivom pre psov, text je rozmazaný okrem slov „kuracia pečeň“, bez loga a názvu značky](placeholder "Kuracie sa môže skrývať aj v receptúre, ktorej názov ho nespomína.")
+![Detail ruky, ktorá prstom ukazuje na riadok v zložení vytlačenom na zadnej strane balenia s krmivom pre psov, text je rozmazaný okrem slov „kuracia pečeň“, bez loga a názvu značky](placeholder "Kuracie sa môže skrývať aj v receptúre, ktorej názov ho nespomína.")
 
 [^alergeny]: Mueller, Olivry a Prélaud, BMC Veterinary Research, 2016. Údaje o 297 psoch s potvrdenou alergiou na krmivo: hovädzie 102 psov, mliečne výrobky 51, kuracie 45. Autori upozorňujú, že poradie môže len odrážať, čo psy najčastejšie jedli. Či sú v krmive stopy iného mäsa z výroby, neuvádza ani jedna značka.
 
@@ -142,7 +142,7 @@ zdroj: PsiBufet – Ako to funguje a Kalorická hodnota jedál (21. 11. 2026); G
 
 V týchto príkladoch je teda deň s granulami asi 2,5–3,5-krát lacnejší. ==Za čerstvé jedlo platíš hlavne za varenie, mrazenie, vodu v jedle a chladený rozvoz.== Pri malom psovi je rozdiel v eurách menší, pri veľkom väčší.
 
-[^metodika]: Plány PsiBufetu z webu psibufet.com/sk-sk/jak-to-dziala: kapsička 300 g za 3,35 €/deň, 500 g (dva psy spolu) za 3,85 €/deň a 600 g za 4,65 €/deň. Web neuvádza, či ide o ceny so zľavou. Energiu sme počítali s horným odhadom 135 kcal/100 g. Za Granulu sme vzali receptúru s najnižšou energiou (Hovädzie s ryžou, 371 kcal/100 g), dávku zaokrúhlenú na 5 g, jednorazový nákup bez predplatného a vrece, ktoré vydrží aspoň 4 týždne (pri 110 g vrece 4 kg za 35 €, inak 9 kg za 75 €). S predplatným (−10 %) vychádza Granula na 0,87–1,65 €/deň. Bez dopravy: PsiBufet účtuje od 2. objednávky 4 € za doručenie, my 4,90 €. PsiBufet si pri menu Hovädzie, Morčacie, Jahňacie a Kačacie s kuracím účtuje príplatok, ktorý vo výpočte nie je.
+[^metodika]: Plány PsiBufetu z webu psibufet.com/sk-sk/jak-to-dziala: kapsička 300 g za 3,35 €/deň, 500 g (dva psy spolu) za 3,85 €/deň a 600 g za 4,65 €/deň. Web neuvádza, či ide o ceny so zľavou. Energiu sme počítali s horným odhadom 135 kcal/100 g. Za Granulu sme vzali receptúru s najnižšou energiou (Hovädzie s ryžou, 371 kcal/100 g), dávku zaokrúhlenú na 5 g, jednorazový nákup bez predplatného a balenie, ktoré vydrží aspoň 4 týždne (pri 110 g balenie 4 kg za 35 €, inak 9 kg za 75 €). S predplatným (−10 %) vychádza Granula na 0,87–1,65 €/deň. Bez dopravy: PsiBufet účtuje od 2. objednávky 4 € za doručenie, my 4,90 €. PsiBufet si pri menu Hovädzie, Morčacie, Jahňacie a Kačacie s kuracím účtuje príplatok, ktorý vo výpočte nie je.
 
 ::: ponuka
 nadpis: Koľko by stáli granule tvojho psa?
@@ -151,25 +151,25 @@ tlacidlo: Spočítaj dávku a cenu
 odkaz: granule-na-mieru.html
 :::
 
-## Čo je praktickejšie: kapsičky z mrazničky alebo vrece granúl?
+## Čo je praktickejšie: kapsičky z mrazničky alebo balenie granúl?
 
 **Granule sú jednoduchšie na skladovanie a cestovanie, kapsičky PsiBufetu sú hotové porcie, ktoré stačí rozmraziť a nastrihnúť.** Takto sa líšia v bežnom dni:[^sklad]
 
 | | Granula | PsiBufet |
 | --- | --- | --- |
-| Kde skladovať | v suchu pri izbovej teplote, v pôvodnom vrecku | v mrazničke, porcie na 7 dní v chladničke |
-| Koľko miesta | vrece 4 kg alebo 9 kg | zásielka asi ako 2–3 bochníky chleba v mrazničke |
+| Kde skladovať | v suchu pri izbovej teplote, v pôvodnom balení | v mrazničke, porcie na 7 dní v chladničke |
+| Koľko miesta | balenie 4 kg alebo 9 kg | zásielka asi ako 2–3 bochníky chleba v mrazničke |
 | Príprava | odvážiť dávku | rozmraziť v chladničke 24 h (kapsičky do 300 g) alebo 36 h (400–600 g) |
-| Trvanlivosť | dátum na obale, vrecko po otvorení dobre zatvor | v mrazničke asi 12 mesiacov, rozmrazené 7 dní, otvorené 2 dni |
-| Na cesty | stačí vzať vrecko | treba chladenie, PsiBufet doručuje len na Slovensko |
+| Trvanlivosť | dátum na obale, balenie po otvorení dobre zatvor | v mrazničke asi 12 mesiacov, rozmrazené 7 dní, otvorené 2 dni |
+| Na cesty | stačí vzať balenie | treba chladenie, PsiBufet doručuje len na Slovensko |
 | Nákup | jednorazovo alebo v predplatnom | len v predplatnom |
 | Doručenie | Packeta alebo kuriér, 4,90 € | kuriér DPD v utorok a štvrtok, 4 € (prvá zásielka zdarma) |
 
 ==Ak zabudneš kapsičku včas vybrať z mrazničky, PsiBufet radí rozmraziť ju v mikrovlnke alebo vo vlažnej vode.== Rozmrazené jedlo sa podľa neho môže znova zmraziť len vtedy, keď je ešte veľmi studené a má v sebe kryštáliky ľadu.
 
-![Otvorená mraznička s naskladanými plochými kapsičkami vareného jedla bez nápisov a vedľa nej v špajzi zrolované vrece granúl so štipcom](placeholder "Kapsičky potrebujú miesto v mrazničke, vrece granúl stačí v suchu.")
+![Otvorená mraznička s naskladanými plochými kapsičkami vareného jedla bez nápisov a vedľa nej v špajzi zrolované balenie granúl so štipcom](placeholder "Kapsičky potrebujú miesto v mrazničke, balenie granúl stačí v suchu.")
 
-[^sklad]: PsiBufet, Centrum pomoci: Ako skladovať PsiBufet, Ako podávať PsiBufet, Opätovné zmrazovanie, Cestovanie s PsiBufetom, Dni doručenia a poplatky, Objednávka jednorazového balíka (21. 11. 2026). Jednorazový balík si môže objednať len zákazník s pozastaveným predplatným. Suché krmivo odporúča americký úrad FDA skladovať v pôvodnom vrecku, v suchu a pod 27 °C.
+[^sklad]: PsiBufet, Centrum pomoci: Ako skladovať PsiBufet, Ako podávať PsiBufet, Opätovné zmrazovanie, Cestovanie s PsiBufetom, Dni doručenia a poplatky, Objednávka jednorazového balíka (21. 11. 2026). Jednorazový balík si môže objednať len zákazník s pozastaveným predplatným. Suché krmivo odporúča americký úrad FDA skladovať v pôvodnom balení, v suchu a pod 27 °C.
 
 ## Je čerstvé varené jedlo lepšie ako granule?
 

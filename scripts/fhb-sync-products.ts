@@ -8,7 +8,7 @@
  *
  * Pravidlá:
  *   - produkty sa nedajú zmazať, iba archivovať → ID (GRAN-<receptúra>-<kg>) sa po založení nemení,
- *   - EAN sa NIKDY neposiela: FHB ho upraví podľa skutočného vrecka a nesmieme ho prepísať,
+ *   - EAN sa NIKDY neposiela: FHB ho upraví podľa skutočného balenia a nesmieme ho prepísať,
  *   - notify_url = /api/fhb/stock-notify?t=FHB_NOTIFY_TOKEN (skladové notifikácie),
  *   - najprv bežné produkty, potom sady (zložka sady musí existovať).
  */
@@ -53,7 +53,7 @@ async function main() {
   for (const item of allSkus()) {
     const want = wanted(item, notify);
     const have = await fhb.getProduct(item.sku);
-    const label = `${item.sku.padEnd(30)} ${item.type === 'multi' ? 'sada ' : 'vrece'}`;
+    const label = `${item.sku.padEnd(30)} ${item.type === 'multi' ? 'sada ' : 'balenie'}`;
     if (!have) {
       console.log(`+ vytvoriť   ${label}  „${want.name}“${item.items ? `  = ${item.items.map((i) => `${i.quantity} × ${i.id}`).join(', ')}` : ''}`);
       if (apply) await fhb.createProduct(want);

@@ -35,13 +35,13 @@ export const statusAction = adminAction(async (admin, fd) => {
   return 'Uložené.';
 });
 
-/** Vrátenie tovaru: prijatie a stav vráteného vrecka (refund sa povolí až potom). */
+/** Vrátenie tovaru: prijatie a stav vráteného balenia (refund sa povolí až potom). */
 export const returnAction = adminAction(async (admin, fd) => {
   const id = str(fd, 'id');
   const st = str(fd, 'return_status');
   if (!(st in RETURN_STATUS)) throw new UserError('Neplatný stav vrátenia.');
   const cond = str(fd, 'return_condition');
-  if (st === 'received' && !(cond in RETURN_CONDITION)) throw new UserError('Pri prijatom tovare vyber stav vrecka.');
+  if (st === 'received' && !(cond in RETURN_CONDITION)) throw new UserError('Pri prijatom tovare vyber stav balenia.');
   const date = str(fd, 'return_received_at');
   if (st === 'received' && date && !/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new UserError('Neplatný dátum prijatia.');
   const w = (await load(id)) as Withdrawal;

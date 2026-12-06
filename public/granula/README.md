@@ -19,11 +19,11 @@ buildu; stačí otvoriť `index.html` alebo spustiť `python3 -m http.server`.
 | `icons.js` | ikony surovín z návrhu; `<span data-icon="jelen" data-ink="#F4EBE2">` | |
 | `blog/`, `admin-blog/` | blog a redakcia, pozri časť Blog (GEO) | |
 | `cookies.js` | cookie lišta; Klaviyo (marketing) sa načíta až po „Prijať všetky“, voľba v `localStorage` (`granula-cookies`), lištu znova otvorí odkaz „Nastavenia cookies“ v pätičke | |
-| `compare.js` | porovnanie „Rozrež vrecko“: jediný zdroj pre úvodnú stránku aj výsledok konfigurátora; prierez a zloženie podľa receptúry (`RECIPES`, chýbajúce zatiaľ = Jeleň & králik) | |
+| `compare.js` | porovnanie „Rozrež balenie“: jediný zdroj pre úvodnú stránku aj výsledok konfigurátora; prierez a zloženie podľa receptúry (`RECIPES`, chýbajúce zatiaľ = Jeleň & králik) | |
 | `ingrediencie.js` | detail suroviny (pop-up po kliknutí v sekcii surovín na úvodnej stránke aj na suroviny): texty, nálepka, „V recepte“ zo zloženia receptúr, listovanie v rámci kategórie | |
 | `breed-search.js` | vyhľadávanie plemena (lupa, skupiny, filtrovanie bez diakritiky, „písané“ príklady) — dotazník aj produktová sekcia | |
 | `subnav.js` | sticky navigácia sekcií na úvodnej stránke (Zloženie … Otázky): výška hlavičky, zvýraznenie aktuálnej sekcie | |
-| `produkt.js` | produktová sekcia pod hero: galéria, plemeno/vek/váha → odporúčaná receptúra (obrázok); cena „už od X / deň“ = denná dávka × najnižšia cena za kg (najväčšie vrece, predplatné), tlačidlo predvyplní konfigurátor (`?plemeno=&vek=&kg=`) | |
+| `produkt.js` | produktová sekcia pod hero: galéria, plemeno/vek/váha → odporúčaná receptúra (obrázok); cena „už od X / deň“ = denná dávka × najnižšia cena za kg (najväčšie balenie, predplatné), tlačidlo predvyplní konfigurátor (`?plemeno=&vek=&kg=`) | |
 | `reviews.js` | recenzie: jediný zdroj pre úvodnú stránku aj výsledok konfigurátora (dva rady, každá recenzia raz, ~1 písaná : 4 fotky) | |
 | `site.js` | objavovanie pri scrolle, karusel recenzií, sekcia surovín (filtre a šípky) | |
 | `img/` | fotky z návrhu, pomenované podľa obsahu; `img/suroviny/` 38 fotiek surovín (WebP 640 px) | |
@@ -147,7 +147,7 @@ neposielajú** a čísla karty sa po odoslaní mažú.
    textové pole; patrí sem widget Packeta.
 6. **Recenzie a odborníci.** Mená, citácie a hodnotenia sú z návrhu, nie od
    reálnych ľudí. Pred spustením nahradiť skutočnými. Sekcia odborníkov je odstránená; ak bude treba, vznikne nanovo so skutočnými ľuďmi.
-7. **Tvrdenia na webe.** „62 % mäsa“ nesedí so zložením (mäso 50–60 % podľa receptúry); v hero je „50 %+ mäsa v každom vrecku“. Páska
+7. **Tvrdenia na webe.** „62 % mäsa“ nesedí so zložením (mäso 50–60 % podľa receptúry); v hero je „50 %+ mäsa v každom balení“. Páska
    „Diviak“ je odstránená. „Receptúry navrhnuté s veterinármi“ a výrobca od 1992 treba overiť.
 8. **Texty zloženia** sú s opravenými preklepmi z podkladov (zoznam na kontrolnej
    stránke, bod 11). Pred tlačou overiť s výrobcom.
