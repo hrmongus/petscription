@@ -528,7 +528,13 @@ section[id]{scroll-margin-top:96px}
   .ct thead th{font-size:8px;letter-spacing:0;padding:6px 1px;overflow-wrap:anywhere}
   .ct-col .lg{display:none}.ct-col .sh{display:inline}.ct-col{min-height:0}
   .ct thead img{width:34px;height:34px;margin-bottom:5px}
-  .ct thead .logo{font-size:10px;padding:2px 3px 1px}
+  .ct thead .logo{font-size:7px;padding:2px 2px 1px;transform:none;display:inline-block;max-width:100%}
+  /* názvy stĺpcov celé (bez lámania uprostred slova), (?) ako odznak na rohu ikony */
+  .ct thead th{overflow-wrap:normal;word-break:normal;text-transform:none;font-size:9px;font-weight:800}
+  .ct thead th:not(:first-child),.ct td{width:14.4%}
+  .ct-c{flex-wrap:nowrap;align-items:center}
+  .ct-q{position:absolute;left:20px;top:50%;margin-top:2px;width:17px;height:17px;font-size:9px}
+  .ct tbody th:has(.ct-tip:not([hidden])) .ct-q{top:8px;margin-top:20px}
 }
 /* Bezodná Granula (O3) */
 .bz-box{display:flex;justify-content:center}
