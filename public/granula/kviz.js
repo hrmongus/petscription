@@ -16,9 +16,9 @@
   /* ---------------- stav ---------------- */
   var KEY = "granula-quiz";
   var BLANK = { dogname: "", sex: "", breed: "krizenec-stredny", kg: 17, years: "", months: "", weeks: "",
-    activity: "", neutered: "", pregnant: "", body: "", focus: [], allergies: [], breedSet: false, bag: "", plan: "mesiac", ordered: false, recipe: "", recipeFor: "", bagKey: "" };
+    activity: "", neutered: "", pregnant: "", body: "", focus: [], allergies: [], allergyOther: "", exclude: [], breedSet: false, bag: "", plan: "mesiac", ordered: false, recipe: "", recipeFor: "", bagKey: "" };
   var state = JSON.parse(JSON.stringify(BLANK));
-  var SWAP_OFF = true; // „… neznáša tento proteín?“ zatiaľ skryté (30. 11. 2026), viac pri renderSwap
+  // výmena receptúry („… neznáša tento proteín?“) je od 12/2026 odstránená: staré uložené voľby sa zrušia v result()
   try { Object.assign(state, JSON.parse(sessionStorage.getItem(KEY)) || {}); } catch (e) {}
   if (!(state.plan in E.PARAMS.plans)) state.plan = "mesiac";
   if (state.breed !== BLANK.breed) state.breedSet = true; // starší uložený stav bez príznaku // napr. zrušená možnosť „na 3 mesiace“
@@ -39,7 +39,7 @@
       } catch (e) {}
     });
   }
-  var ANSWERS = ["dogname", "sex", "breed", "breedSet", "kg", "years", "months", "weeks", "activity", "neutered", "pregnant", "body", "focus", "allergies", "bag", "bagKey", "plan", "recipe", "recipeFor"];
+  var ANSWERS = ["dogname", "sex", "breed", "breedSet", "kg", "years", "months", "weeks", "activity", "neutered", "pregnant", "body", "focus", "allergies", "allergyOther", "exclude", "bag", "bagKey", "plan", "recipe", "recipeFor"];
   function savedDogs() {
     try { var l = JSON.parse(dogStore().getItem(SAVED_KEY)); return Array.isArray(l) ? l : []; } catch (e) { return []; }
   }
@@ -109,7 +109,7 @@
   }
   // odpovede kroku bez mena psa (SPEC P7: krok, odpoveď bez osobných údajov)
   var STEP_FIELDS = { "krok-1": ["sex"], "krok-2": ["breed"], "krok-3": ["kg", "years", "months", "weeks"], "krok-4": ["activity"],
-    "krok-5": ["neutered", "pregnant", "body"], "krok-6": ["focus"], "krok-7": ["allergies"] };
+    "krok-5": ["neutered", "pregnant", "body"], "krok-6": ["allergies"], "krok-7": ["focus"] };
   function stepProps(step) {
     var p = { step: STEPS.indexOf(step) + 1, step_name: step };
     (STEP_FIELDS[step] || []).forEach(function (k) { p[k] = Array.isArray(state[k]) ? state[k].slice() : state[k]; });
@@ -143,7 +143,7 @@
   var num = function (n, d) { return (d ? n.toFixed(d) : String(Math.round(n))).replace(".", ","); };
   function plural(n, one, few, many) { return n === 1 ? one : (n >= 2 && n <= 4 ? few : many); }
   function result() {
-    if (SWAP_OFF && state.recipe) { state.recipe = ""; state.recipeFor = ""; } // výmena receptúry je zatiaľ skrytá
+    if (state.recipe) { state.recipe = ""; state.recipeFor = ""; } // výmena receptúry je odstránená (12/2026)
     return E.compute(state, params);
   }
 
@@ -177,7 +177,31 @@
     $("preg-field").hidden = !needPreg();
   }
 
-  /* ---------------- krok 6: exkluzívne „Nič konkrétne“ ---------------- */
+  /* ---------------- alergie „Iné“: AI porovná text so zložením receptúr (/api/allergy-match) ---------------- */
+  function productName(id) { var p = E.PRODUCTS.filter(function (x) { return x.id === id; })[0]; return p ? p.name : id; }
+  function checkOther() {
+    var t = $("al-other-t").value.trim(), res = $("al-res");
+    if (t.length < 2) { res.className = "al-res warn"; res.textContent = "Napíš surovinu, na ktorú je alergický."; return; }
+    res.className = "al-res"; res.textContent = "Overujem v zložení receptúr…"; $("al-check").disabled = true;
+    fetch("/api/allergy-match", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text: t }) })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (r.error) { res.className = "al-res warn"; res.textContent = r.error; return; }
+        var all = r.contains.length >= E.PRODUCTS.length;
+        state.allergyOther = r.ingredient || t; state.exclude = all ? [] : r.contains; state.allergyChecked = true; save();
+        if (!r.recognized) { res.className = "al-res warn"; res.textContent = "„" + t + "“ sme v zložení nenašli. Ak je to surovina, žiadna naša receptúra ju neobsahuje."; }
+        else if (!r.contains.length) { res.className = "al-res ok"; res.textContent = "✓ „" + state.allergyOther + "“ neobsahuje žiadna naša receptúra."; }
+        else if (all) { res.className = "al-res warn"; res.textContent = "„" + state.allergyOther + "“ obsahujú všetky receptúry. Napíš nám na podpora@granula.sk, poradíme."; }
+        else { res.className = "al-res ok"; res.textContent = "✓ Vylúčime receptúry so surovinou „" + state.allergyOther + "“: " + r.contains.map(productName).join(", ") + "."; }
+      })
+      .catch(function () { res.className = "al-res warn"; res.textContent = "Overenie sa nepodarilo. Skús to znova."; })
+      .then(function () { $("al-check").disabled = false; });
+  }
+  $("al-check").addEventListener("click", checkOther);
+  $("al-other-t").addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); checkOther(); } });
+  $("al-other-t").addEventListener("input", function () { state.allergyChecked = false; });
+
+  /* ---------------- krok 7: exkluzívne „Nič konkrétne“ ---------------- */
   quiz.addEventListener("change", function (e) {
     var t = e.target;
 
@@ -186,11 +210,11 @@
       if (t.value === "nic" && t.checked) boxes.forEach(function (b) { if (b !== t) b.checked = false; });
       if (t.value !== "nic" && t.checked) quiz.querySelector('input[value="nic"]').checked = false;
     }
-    // krok 7: „Nič / Neviem“ sa vylučuje s ostatnými
+    // krok 6 (alergie): „Nemá alergie“ a „Neviem“ sa vylučujú s ostatnými (aj navzájom); „Iné“ otvorí textové pole
     if (t.name === "allergies") {
-      var al = quiz.querySelectorAll('input[name="allergies"]');
-      if (t.value === "ziadne" && t.checked) al.forEach(function (b) { if (b !== t) b.checked = false; });
-      if (t.value !== "ziadne" && t.checked) quiz.querySelector('input[name="allergies"][value="ziadne"]').checked = false;
+      var al = quiz.querySelectorAll('input[name="allergies"]'), none = t.value === "ziadne" || t.value === "neviem";
+      if (none && t.checked) al.forEach(function (b) { if (b !== t) b.checked = false; });
+      if (!none && t.checked) al.forEach(function (b) { if (b.value === "ziadne" || b.value === "neviem") b.checked = false; });
     }
     read();
   });
@@ -212,6 +236,9 @@
     state.body = fd.get("body") || "";
     state.focus = fd.getAll("focus");
     state.allergies = fd.getAll("allergies");
+    var other = state.allergies.indexOf("ine") !== -1;
+    $("al-other").hidden = !other;
+    if (!other) { state.allergyOther = ""; state.exclude = []; state.allergyChecked = false; $("al-res").textContent = ""; }
     paintName();
     paintConditional();
     save();
@@ -257,6 +284,9 @@
     quiz.querySelectorAll('input[name="focus"]').forEach(function (c) { c.checked = state.focus.indexOf(c.value) !== -1; });
     if (!Array.isArray(state.allergies)) state.allergies = [];
     quiz.querySelectorAll('input[name="allergies"]').forEach(function (c) { c.checked = state.allergies.indexOf(c.value) !== -1; });
+    $("al-other").hidden = state.allergies.indexOf("ine") === -1;
+    $("al-other-t").value = state.allergyOther || "";
+    if (state.allergyOther) state.allergyChecked = true;
     order.querySelectorAll('input[name="plan"]').forEach(function (r) { r.checked = r.value === state.plan; });
     paintName();
     paintConditional();
@@ -282,8 +312,8 @@
         return age && state.kg > 0;
       case "krok-4": return !!state.activity;
       case "krok-5": return !!state.neutered && !!state.body && (!needPreg() || !!state.pregnant);
-      case "krok-6": return state.focus.length > 0;
-      case "krok-7": return (state.allergies || []).length > 0;
+      case "krok-6": return (state.allergies || []).length > 0 && (state.allergies.indexOf("ine") === -1 || !!state.allergyChecked); // od 12/2026 najprv alergie
+      case "krok-7": return state.focus.length > 0;
       default: return true;
     }
   }
@@ -351,7 +381,7 @@
     $("r-why").hidden = !!p;
     var algs = (d.allergies || []).map(function (id) { return E.ALLERGENS.filter(function (x) { return x.id === id; })[0]; }).filter(Boolean);
     if (!p) {
-      $("r-swap").hidden = true; $("r-name").textContent = "Pre tohto psa nemáme vhodné granule";
+      $("r-name").textContent = "Pre tohto psa nemáme vhodné granule";
       if (once("quiz_completed")) track("quiz_completed", { recipe: null, no_match: true, allergies: algs.length });
       $("r-why").textContent = algs.length ? "Každá naša receptúra obsahuje niečo, na čo je " + state.dogname + " alergický (" + algs.map(function (a) { return a.label.toLowerCase(); }).join(", ") + "). Napíš nám na podpora@granula.sk, poradíme osobne." : "Napíš nám, poradíme osobne.";
       return;
@@ -373,18 +403,20 @@
     $("r-chips").innerHTML = p.highlights.map(function (h) {
       return '<li><span class="rh-ico" aria-hidden="true">' + I(h[0], 20, "#0047BB") + "</span><span>" + h[1] + " <b>" + h[2] + "\u00a0%</b></span></li>";
     }).join("") + '<li><span class="rh-ico g" aria-hidden="true">g</span><span>Denná dávka <b>' + r.dose.grams + "\u00a0g</b></span></li>";
-    $("r-allergy").hidden = !algs.length;
-    $("r-allergy").textContent = algs.length ? "Bez alergénov: " + algs.map(function (a) { return a.label.toLowerCase(); }).join(", ") : "";
-    renderSwap(r);
-    $("f-keep").textContent = r.dose.grams + "\u00a0g";
-    $("f-up").textContent = Math.round(r.dose.grams * 1.1) + "\u00a0g";
-    $("f-down").textContent = Math.round(r.dose.grams * 0.9) + "\u00a0g";
+    var algNames = algs.map(function (a) { return a.label.toLowerCase(); });
+    if ((r.derived.exclude || []).length && state.allergyOther) algNames.push(state.allergyOther.toLowerCase());
+    $("r-allergy").hidden = !algNames.length;
+    $("r-allergy").textContent = algNames.length ? "Bez alergénov: " + algNames.join(", ") : "";
 
+    // ako prejsť na nové granule (podľa blogu): koľko gramov Granuly v ktorom kroku pri dennej dávke tohto psa
+    [].forEach.call(document.querySelectorAll("#r-transition [data-pct]"), function (el) {
+      el.textContent = Math.round(r.dose.grams * (+el.getAttribute("data-pct")) / 100) + "\u00a0g";
+    });
     $("r-bags").innerHTML = r.bags.map(function (x) {
       return '<label class="ro"><input type="radio" name="bag" value="' + x.bag.id + '"' + (x.bag.id === state.bag ? " checked" : "") + ">" +
         '<span class="ro-box" aria-hidden="true"></span>' +
         '<span class="ro-txt"><span class="ro-kg">' + x.bag.label + "</span>" +
-        '<span class="ro-days">vydrží ' + x.days + " " + plural(x.days, "deň", "dni", "dní") + "</span>" +
+        '<span class="ro-days">vydrží <b>' + x.days + "\u00a0" + plural(x.days, "deň", "dni", "dní") + "</b></span>" +
         (x.saving > 0 ? '<span class="ro-save">−' + x.saving + "\u00a0% za kg</span>" : "") + "</span>" +
         // cena s predplatným (zľava PARAMS.plans.mesiac), ako „na deň s predplatným“ pod kartami a v kroku platby
         '<span class="ro-price">' + (x.price == null ? "cena —" : eur(x.price * (1 - r.params.plans.mesiac))) + "</span>" +
@@ -403,93 +435,6 @@
     if (window.GranulaCompare) GranulaCompare.render($("r-compare"), p.id);
     paintBag(r);
   }
-  /* „Netoleruje tento proteín?“ — receptúry bez mäsa súčasnej, porovnanie a zmena */
-  var swapPick = null;
-  function meatName(p) {
-    var m = p.proteins.map(function (x, i) { return i ? x.toLowerCase() : x; });
-    return m.length > 1 ? m.slice(0, -1).join(", ") + " & " + m[m.length - 1] : m[0];
-  }
-  function shared(x, p) { return x.proteins.filter(function (m) { return p.proteins.indexOf(m) !== -1; }); }
-  function lower(s) { return s.charAt(0).toLowerCase() + s.slice(1); }
-  function swapWhy(e) {
-    var blocked = e.unfitFor.filter(function (x) { return x.ok; });
-    var alg = blocked.filter(function (x) { return /^alergia: /.test(x.label); });
-    if (alg.length) return "Obsahuje, na čo je " + state.dogname + " alergický: " + alg.map(function (x) { return x.label.replace(/^alergia: /, ""); }).join(", ") + ".";
-    if (blocked.length) return "Výrobca ju neodporúča pri: " + blocked.map(function (x) { return lower(x.label); }).join(", ") + ".";
-    return "Výrobca ju určuje pre: " + e.fitFor.map(function (x) { return lower(x.label); }).join("; ") + ".";
-  }
-  // „… neznáša tento proteín?“ (výmena receptúry) je od 30. 11. 2026 zatiaľ skrytá (mätúce); kód ostáva, zapne sa SWAP_OFF = false
-  function renderSwap(r) {
-    var p = r.product, rec = r.recommended;
-    var note = $("swap-note");
-    note.hidden = !r.swapped;
-    if (r.swapped) note.innerHTML = "Zmenené z odporúčanej receptúry „" + rec.name + "“. <button type=\"button\" id=\"swap-back\">Vrátiť</button>";
-    $("swap-q").textContent = state.dogname + " neznáša tento proteín?";
-    // všetky ostatné receptúry; spoločné mäso so súčasnou je pri nich vyznačené
-    var alts = E.PRODUCTS.filter(function (x) { return x !== p; });
-    $("r-swap").hidden = SWAP_OFF || !alts.length;
-    if (alts.every(function (x) { return x.id !== swapPick; })) swapPick = null;
-    $("swap-list").innerHTML = alts.map(function (x) {
-      var ok = r.products.filter(function (e) { return e.product === x; })[0].eligible;
-      return '<button type="button" data-recipe="' + x.id + '" aria-pressed="' + (x.id === swapPick) + '">' + meatName(x) + (x.monoprotein ? " <small>mono</small>" : "") + (shared(x, p).length ? " <small>rovnaké: " + shared(x, p).map(lower).join(", ") + "</small>" : "") + (ok ? "" : " <small>menej vhodné</small>") + "</button>";
-    }).join("");
-    renderCmp(r);
-  }
-  function renderCmp(r) {
-    var box = $("swap-cmp");
-    box.hidden = !swapPick;
-    if (!swapPick) return;
-    var cur = r.product;
-    var alt = E.compute(Object.assign({}, state, { recipe: swapPick, recipeFor: r.recommended.id }), params);
-    var q = alt.product, el = alt.products.filter(function (e) { return e.product === q; })[0];
-    var bag = function (x) { return x.bags.filter(function (b) { return b.bag.id === state.bag; })[0] || x.bags.filter(function (b) { return b.bag.id === x.recBag; })[0]; };
-    var perDay = function (x) { var b = bag(x); return b.price == null ? "cena doplniť" : eur(b.price * (1 - x.params.plans.mesiac) / b.days); };
-    var mg = function (v) { return v ? v + " mg/kg" : "—"; };
-    var rows = [
-      ["Mäso", meatName(cur), meatName(q)],
-      ["Druhov mäsa", cur.monoprotein ? "1 (mono)" : cur.proteins.length, q.monoprotein ? "1 (mono)" : q.proteins.length],
-      ["Bielkoviny / tuk", cur.protein + " / " + cur.fat + "\u00a0%", q.protein + " / " + q.fat + "\u00a0%"],
-      ["Denná dávka", r.dose.grams + " g", alt.dose.grams + " g"],
-      ["Vrece " + bag(alt).bag.label, eur(bag(r).price), eur(bag(alt).price)],
-      ["Na deň s predplatným", perDay(r), perDay(alt)],
-      ["Glukozamín", mg(cur.glucosamine), mg(q.glucosamine)],
-      ["Chondroitín", mg(cur.chondroitin), mg(q.chondroitin)]
-    ];
-    box.innerHTML = '<table><thead><tr><th scope="col"><span class="sr-only">Údaj</span></th>' +
-      '<th scope="col"><img src="' + cur.img + '" alt=""><small>' + (r.swapped ? "Teraz" : "Odporúčaná") + "</small>" + cur.name + "</th>" +
-      '<th scope="col"><img src="' + q.img + '" alt=""><small>Porovnanie</small>' + q.name + "</th></tr></thead><tbody>" +
-      rows.map(function (x) {
-        return '<tr><th scope="row">' + x[0] + "</th><td>" + x[1] + '</td><td' + (String(x[1]) !== String(x[2]) ? ' class="chg"' : "") + ">" + x[2] + "</td></tr>";
-      }).join("") + "</tbody></table>" +
-      (shared(q, cur).length ? '<p class="swap-warn">Rovnaké mäso ako v súčasnej receptúre: ' + shared(q, cur).map(lower).join(", ") + ". Ak ho pes netoleruje, vyber inú.</p>" : "") +
-      (el.eligible ? "" : '<p class="swap-warn">Pre tohto psa ju neodporúčame. ' + swapWhy(el) + "</p>") +
-      '<div class="swap-act">' + (el.eligible ? '<button type="button" class="btn btn-k" data-swap-to="' + q.id + '">Zmeniť na ' + q.name + "</button>" : "") +
-      '<button type="button" class="later" data-swap-close>Zavrieť porovnanie</button></div>';
-  }
-  $("swap-q").addEventListener("click", function () {
-    var open = this.getAttribute("aria-expanded") !== "true";
-    this.setAttribute("aria-expanded", open);
-    $("swap-panel").hidden = !open;
-    if (!open) { swapPick = null; renderCmp(result()); }
-  });
-  $("r-swap").addEventListener("click", function (e) {
-    var t = e.target.closest("button");
-    if (!t) return;
-    if (t.dataset.recipe) {
-      swapPick = swapPick === t.dataset.recipe ? null : t.dataset.recipe;
-      renderSwap(result());
-      if (swapPick) $("swap-cmp").scrollIntoView({ block: "nearest", behavior: "smooth" });
-    } else if (t.hasAttribute("data-swap-close")) {
-      swapPick = null; renderSwap(result());
-    } else if (t.dataset.swapTo || t.id === "swap-back") {
-      var r = result();
-      state.recipe = t.dataset.swapTo || ""; state.recipeFor = state.recipe ? r.recommended.id : "";
-      swapPick = null; save();
-      $("swap-q").setAttribute("aria-expanded", "false"); $("swap-panel").hidden = true;
-      renderResult();
-      $("r-name").scrollIntoView({ block: "center", behavior: "smooth" });
-    }
-  });
   function paintBag(r) {
     var x = bagOf(r);
     var kg = x.bag.id === "18" ? "2×9" : String(x.bag.kg);
@@ -546,9 +491,10 @@
           // povinné polia: hviezdička pri popise + poznámka (iba pri otvorenom predaji, predregistrácia bez zmeny)
           order.classList.add("co-req");
           order.querySelector(".req-note").hidden = false;
-          // P7: súhlas s pripomenutím nedokončenej objednávky (predvolene nezaškrtnutý)
-          $("remind-f").hidden = false;
-          $("remind").checked = !!state.remind;
+          // súhlasy pred platbou (12/2026): VOP povinný, novinky nepovinný (predvolene nezaškrtnutý; zahŕňa aj
+          // pripomenutie nedokončenej objednávky, samostatné políčko pripomenutia zadanie 12/2026 zrušilo)
+          $("consent-f").hidden = false;
+          $("news").checked = !!state.news;
           ["email", "phone", "fname", "lname", "street", "zip", "city"].forEach(function (id) { var f = $(id); if (f) f.setAttribute("aria-required", "true"); });
         }
         if (current === "objednavka") renderOrder();
@@ -595,8 +541,6 @@
       order.querySelector('[data-plan-price="' + k + '"]').textContent = x.price == null ? "cena —" : eur(x.price * (1 - plans[k]));
     });
     order.querySelectorAll("[data-plan-kg]").forEach(function (e) { e.textContent = "za " + x.bag.label; });
-    $("plan-note").textContent = "každých " + days(x.days) + " · zrušíš kedykoľvek";
-    $("pp-help-days").textContent = "pri tejto dávke každých " + days(x.days);
     order.querySelectorAll("[data-ship-price]:not([data-method])").forEach(function (e) { e.textContent = eur(ship); });
     $("s-pack").src = p.img;
     $("s-pack").alt = "Vrece Granula: " + p.name;
@@ -645,13 +589,21 @@
   order.addEventListener("change", function (e) {
     if (e.target.name === "plan") { state.plan = e.target.value; save(); resetPayment(); renderOrder(); syncQuiz(current); track("plan_selected", orderProps()); }
     if (e.target.name === "ship" || e.target.name === "pm") shipUI();
-    if (e.target.name === "remind") { state.remind = e.target.checked; save(); }
+    if (e.target.name === "news") { state.news = e.target.checked; save(); }
+    if (e.target.name === "terms" && e.target.checked) e.target.removeAttribute("aria-invalid");
   });
   function checkout(wallet) {
     if (!CHECKOUT_OPEN) return; // pred štartom sa neobjednáva
     if (window.GranulaDelivery && GranulaDelivery.active()) {
       // nový tok: doručenie → (krok 4) platba cez Stripe. Údaje o platbe sa tu nezbierajú.
       var res = GranulaDelivery.validate(), err = order.querySelector('[data-err="objednavka"]');
+      // súhlas s VOP je povinný (server ho overí znova, CheckoutInputSchema.terms)
+      $("terms").removeAttribute("aria-invalid");
+      if (!$("terms").checked) {
+        $("terms").setAttribute("aria-invalid", "true");
+        res = res.ok ? { ok: false, message: "Na pokračovanie potrebujeme tvoj súhlas s obchodnými podmienkami.", focus: $("terms") }
+          : { ok: false, message: res.message + " Potvrď súhlas s obchodnými podmienkami.", focus: res.focus };
+      }
       err.textContent = res.ok ? "" : res.message;
       err.hidden = res.ok;
       if (!res.ok) { if (res.focus) res.focus.focus(); return; }
@@ -703,12 +655,12 @@
       ".Tab--selected": { border: "2px solid #0047BB", boxShadow: "none" }
     }
   };
-  // „i“ pri predplatnom: rozbalí vysvetlenie; tlačidlo je v karte (label), plán sa kliknutím nemení
-  $("pp-i").addEventListener("click", function (e) {
-    e.preventDefault(); e.stopPropagation();
+  // „i“ pri e-maile: čo sa dá robiť v Granula Portáli
+  $("portal-i").addEventListener("click", function (e) {
+    e.preventDefault();
     var open = this.getAttribute("aria-expanded") !== "true";
     this.setAttribute("aria-expanded", String(open));
-    $("pp-help").hidden = !open;
+    $("portal-help").hidden = !open;
   });
   // „i“ pri kastrácii: jedna veta, prečo sa pýtame (faktor energie 1,6 vs. 1,8 v engine.js ≈ o desatinu menej)
   $("neut-i").addEventListener("click", function (e) {
@@ -764,7 +716,7 @@
     return t && t !== "—" ? "Zaplatiť " + t : "Zaplatiť";
   }
   function payKey(delivery) {
-    return JSON.stringify([state.plan, bagOf(result()).bag.id, delivery, !!$("remind").checked]);
+    return JSON.stringify([state.plan, bagOf(result()).bag.id, delivery, !!$("terms").checked, !!$("news").checked]);
   }
   // „Pokračovať k platbe“: server pripraví Checkout Session (cena, metadata), potom stránka #platba
   function startPayment(delivery) {
@@ -780,7 +732,7 @@
     var headers = { "Content-Type": "application/json" };
     if (testToken) headers["X-Checkout-Test"] = testToken;
     Promise.all([
-      fetch("/api/checkout", { method: "POST", headers: headers, body: JSON.stringify({ answers: answers, plan: state.plan, bag: bagOf(result()).bag.id, delivery: delivery, quizSession: qid(), consent: consentNow(), reminder: !!$("remind").checked }) })
+      fetch("/api/checkout", { method: "POST", headers: headers, body: JSON.stringify({ answers: answers, plan: state.plan, bag: bagOf(result()).bag.id, delivery: delivery, quizSession: qid(), consent: consentNow(), reminder: !!$("news").checked, terms: !!$("terms").checked, news: !!$("news").checked }) })
         .then(function (r) { return r.json().then(function (j) { if (!r.ok) { var e = new Error(j.error || "Platbu sa nepodarilo pripraviť."); e.field = j.field; throw e; } return j; }); }),
       loadStripeJs()
     ])
@@ -791,7 +743,7 @@
         // „Started Checkout“ iba so súhlasom s pripomenutím (políčko) — súhlas s cookies na emaily nestačí
         // keď ju poslal server (KLAVIYO_PRIVATE_KEY, nezávisle od cookies), prehliadač ju neposiela; „Placed Order“ potom pošle webhook
         state.reminderServer = !!res[0].reminderServer; save();
-        if (window.GranulaMarketing && $("remind").checked && !res[0].reminderServer) GranulaMarketing.startedCheckout(klaviyoCheckout(delivery));
+        if (window.GranulaMarketing && $("news").checked && !res[0].reminderServer) GranulaMarketing.startedCheckout(klaviyoCheckout(delivery));
         paying = false;
         go("platba");
       })

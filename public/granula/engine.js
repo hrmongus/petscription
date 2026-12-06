@@ -50,7 +50,8 @@
 
     vat: 0.23,                // sadzba DPH (iba admin-vypocet); firma zatiaľ nie je platiteľ DPH → ceny sú konečné (SPEC P1)
     shipping: 4.90,           // doprava za doručenie, konečná cena (€)
-    minBagDays: 28,           // odporúčané vrece má vydržať aspoň toľko dní
+    minBagDays: 28,           // (do 12/2026) odporúčané vrece malo vydržať aspoň toľko dní
+    targetBagDays: 30,        // odporúčané balenie = počet dní najbližšie k tomuto číslu
     reorderLeadDays: 7,       // LEAD (SPEC §1): ďalšiu platbu a expedíciu robíme o toľko dní skôr, než sa vrece minie
     shipDays: 3,              // SHIP_DAYS (SPEC §1): odhad dní od platby po doručenie, kým FHB nepošle skutočný dátum
     // predajné ceny balení, konečné ceny pre zákazníka (€), rovnaké pre všetky receptúry
@@ -81,7 +82,9 @@
     { id: "ryza", label: "Ryža", in: "ryža" },
     { id: "zemiaky", label: "Zemiaky", in: "zemiakové vločky" }
   ];
-  function allergiesOf(a) { return (a.allergies || []).filter(function (x) { return x !== "ziadne"; }); }
+  // „neviem“ má rovnakú hodnotu ako „ziadne“; „ine“ = voľný text (a.allergyOther), receptúry so surovinou sú v a.exclude
+  function allergiesOf(a) { return (a.allergies || []).filter(function (x) { return x !== "ziadne" && x !== "neviem" && x !== "ine"; }); }
+  function excludeOf(a) { return (a.allergies || []).indexOf("ine") !== -1 ? (a.exclude || []) : []; }
 
   var BREEDS = [
     { id: "krizenec-maly", name: "Kríženec – malý", size: "male", mix: true, range: "do 10", avg: 7 },
@@ -335,7 +338,8 @@
       obese: a.body === "navyse",
       pancreas: has(a, "pankreas"),
       allergies: allergiesOf(a),
-      intolerance: has(a, "alergia") || has(a, "travenie") || allergiesOf(a).length > 0,
+      exclude: excludeOf(a), allergyOther: a.allergyOther || "",
+      intolerance: has(a, "alergia") || has(a, "travenie") || allergiesOf(a).length > 0 || excludeOf(a).length > 0,
       active: a.activity === "sport" || a.activity === "praca" || has(a, "svaly") || has(a, "energia"),
       pregnant: pregnant
     };
@@ -415,6 +419,8 @@
         var al = ALLERGENS.filter(function (x) { return x.id === id; })[0];
         if (al) e.unfitFor = e.unfitFor.concat([{ label: "alergia: " + al.label.toLowerCase() + " (" + al.in + ")", ok: (p.allergens || []).indexOf(id) !== -1 }]);
       });
+      // alergia „Iné“ (voľný text): receptúry, ktoré podľa porovnania so zložením surovinu obsahujú
+      if ((d.exclude || []).length) e.unfitFor = e.unfitFor.concat([{ label: "alergia: " + (d.allergyOther || "iná surovina").toLowerCase(), ok: d.exclude.indexOf(p.id) !== -1 }]);
       var fits = e.fitFor.some(function (x) { return x.ok; });
       var blocked = e.unfitFor.filter(function (x) { return x.ok; });
       return { product: p, fitFor: e.fitFor, unfitFor: e.unfitFor, eligible: fits && !blocked.length,
@@ -558,8 +564,8 @@
     if (step === 3) return (a.years !== "" && a.years != null) || (a.months !== "" && a.months != null);
     if (step === 4) return !!a.activity;
     if (step === 5) return !!(a.neutered || a.body || a.pregnant);
-    if (step === 6) return (a.focus || []).length > 0;
-    if (step === 7) return (a.allergies || []).length > 0;
+    if (step === 6) return (a.allergies || []).length > 0; // od 12/2026 najprv alergie, potom zameranie
+    if (step === 7) return (a.focus || []).length > 0;
     return true;
   }
   function profilPsa(a, krok, params) {
@@ -571,8 +577,8 @@
     if (!counts(3)) { x.years = "3"; x.months = "0"; x.weeks = ""; }
     if (!counts(4)) x.activity = "mesto";
     if (!counts(5)) { x.neutered = ""; x.pregnant = ""; x.body = "akurat"; }
-    if (!counts(6)) x.focus = [];
-    if (!counts(7)) x.allergies = [];
+    if (!counts(6)) { x.allergies = []; x.exclude = []; }
+    if (!counts(7)) x.focus = [];
     var d = derive(x, P), fb = factorFor(x, d, P.factor);
     var n = fb.key === "adult" && !x.neutered ? 1.7 : fb.factor;
     if (x.body === "chudsi" && !d.pregnant) n *= 1 + P.underweightBonus;
@@ -636,13 +642,18 @@
         // nextDay: deň (od doručenia tohto vreca), keď príde ďalšie = D − LEAD + SHIP_DAYS (SPEC §1); platba ide v deň D − LEAD
         return { bag: b, days: days, price: bagPrice(product, b, P), saving: bagSaving(b, P), nextDay: Math.max(1, days - P.reorderLeadDays + P.shipDays) };
       });
-      recBag = (bags.filter(function (x) { return x.days >= P.minBagDays; })[0] || bags[bags.length - 1]).bag.id;
+      // odporúčané balenie: počet dní najbližšie k P.targetBagDays (30, 12/2026); pri zhode dlhšie
+      recBag = bags.reduce(function (best, x) {
+        var d = Math.abs(x.days - P.targetBagDays), bd = Math.abs(best.days - P.targetBagDays);
+        return d < bd || (d === bd && x.days > best.days) ? x : best;
+      }, bags[0]).bag.id;
     }
 
     var notes = [];
     if (has(a, "kby")) notes.push("Kĺby: zvýšený chondroitín (800 mg/kg) a glukozamín (600 mg/kg) majú „Hovädzie, morka & jahňa s ryžou“ a „Morka, hus & kačica s tekvicou“; „Hovädzie s ryžou“ a „Jahňa s batátmi & čučoriedkami“ majú glukozamín 350 mg.");
     if (has(a, "srst")) notes.push("Srsť a koža: lososový olej obsahujú „Hovädzie, morka & jahňa“ a „Morka, hus & kačica“; ostatné majú ľanový olej alebo konopnú múku.");
     if (has(a, "imunita")) notes.push("Imunita: hlivu ustricovú obsahujú „Hovädzie, morka & jahňa“, „Morka, hus & kačica“ a „Hovädzie s ryžou“.");
+    if (has(a, "zapach")) notes.push("Zápach: yuccu (Yucca schidigera), ktorá pomáha znížiť zápach výkalov, obsahujú „Morka, hus & kačica“ a „Jahňa s batátmi“.");
     if (has(a, "vyberavy")) notes.push("Vyberavý jedák: výber granúl nemení, dáta o chutnosti nemáme.");
     if (has(a, "vaha") && !d.obese) notes.push("Zameranie „váha“ samo nemení výber ani dávku; mení ich až postava „kilo navyše“.");
     if ((d.allergies || []).indexOf("hovadzie") !== -1 && product && /bovinn/.test(product.composition)) notes.push("Alergia na hovädzie: tieto granule obsahujú hydrolyzovaný hovädzí kolagén. Pri silnej alergii sa poraď s veterinárom.");

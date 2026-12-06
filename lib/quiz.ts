@@ -13,8 +13,9 @@ import { AnswersSchema, BagIdSchema, computeServer, PlanSchema, quote, type Quot
  * Email a customer_id sa doplnia až pri checkoute (linkCheckout), objednávka z webhooku (linkOrder).
  */
 
-/** text políčka v checkoute (doklad súhlasu v quiz_sessions.reminder_consent_text); musí sedieť s granule-na-mieru.html */
-export const REMINDER_TEXT = 'Ak objednávku nedokončíš, pripomenieme ti ju e-mailom.';
+/** text políčka v checkoute (doklad súhlasu v quiz_sessions.reminder_consent_text); musí sedieť s granule-na-mieru.html.
+ *  Od 12/2026 samostatné políčko pripomenutia nie je: pripomenutie posielame iba so súhlasom s novinkami (#news). */
+export const REMINDER_TEXT = 'Chcem dostávať info o novinkách, zľavách atď.';
 
 export const QUIZ_STEPS = ['krok-1', 'krok-2', 'krok-3', 'krok-4', 'krok-5', 'krok-6', 'krok-7', 'miesame', 'vysledok', 'objednavka', 'platba', 'hotovo'] as const;
 export type QuizStep = (typeof QUIZ_STEPS)[number];

@@ -36,13 +36,14 @@
 
   /* ---------------- možnosti podľa balenia ---------------- */
   // adresa zákazníka: pri KAŽDOM spôsobe doručenia (FHB 24. 11. 2026: dopravcovia ju chcú aj pri výdajnom mieste),
-  // stojí priamo pod vybranou kartou (pri výdajnom mieste pod vybraným miestom), formulár ide zhora nadol
+  // od 12/2026 navrchu kroku Doprava (vždy viditeľná), pod ňou karty dopravcov
   var addrF = null;
   function renderOptions() {
     var box = $("ship-opts-new"), list = C().methodsFor(bag), cur = method();
     if (list.indexOf(cur) === -1) cur = ""; // nič nie je predvolené (zadanie 23. 11.): zákazník vyberie sám
     addrF = addrF || $("addr-f");
-    if (addrF.parentNode === box) box.removeChild(addrF); // innerHTML by uzol zahodil (aj s vyplnenými hodnotami)
+    // adresa doručenia navrchu, vždy viditeľná (zadanie 12/2026); pod ňou výber dopravcu
+    if (addrF.nextSibling !== box) box.parentNode.insertBefore(addrF, box);
     box.innerHTML = list.map(function (m) {
       var M = C().METHODS[m], svc = SERVICE_OF[m];
       // karta: voľba + (pri výdajnom mieste, kým nie je vybrané) oranžové tlačidlo výberu priamo v karte
@@ -57,14 +58,19 @@
         (svc ? '<div class="dl-pick" data-for="' + m + '" hidden><div class="dl-chosen" hidden></div>' +
           '<button type="button" class="link-under" data-pick="' + svc + '" aria-haspopup="dialog">Zmeniť výdajné miesto</button></div>' : "");
     }).join("");
-    box.appendChild(addrF); // paintMethod ho presunie pod vybraný spôsob
     if (!addrF.querySelector(".addr-hint")) {
       var t = document.createElement("p");
       t.className = "addr-t";
+      t.textContent = "Adresa doručenia";
       addrF.insertBefore(t, addrF.firstChild);
       var h = document.createElement("small");
       h.className = "pf-hint addr-hint";
+      h.textContent = "Doručujeme na Slovensko. Číslo bytu alebo poschodie napíš k ulici. Dopravca adresu potrebuje aj pri doručení na výdajné miesto.";
       addrF.appendChild(h);
+      var st = document.createElement("p");
+      st.className = "addr-t ship-t";
+      st.textContent = "Spôsob doručenia";
+      box.parentNode.insertBefore(st, box);
       // PSČ: kontrola hneď po vyplnení (zoznam Slovenskej pošty, psc.js)
       var zipIn = $("zip"), cityIn = $("city");
       var checkZip = function () {
@@ -87,18 +93,8 @@
   }
   function paintMethod() {
     var m = method();
-    var af = addrF || $("addr-f"), box = $("ship-opts-new");
-    af.hidden = !m; // adresa pri každom spôsobe, kým nie je vybraný, nezavadzia
-    if (m && box && af.parentNode === box) {
-      var anchor = box.querySelector('.dl-pick[data-for="' + m + '"]') || box.querySelector('.so-wrap[data-m="' + m + '"]');
-      if (anchor && anchor.nextSibling !== af) box.insertBefore(af, anchor.nextSibling);
-      var pick = C().METHODS[m] && C().METHODS[m].pickup;
-      var t = af.querySelector(".addr-t"), h = af.querySelector(".addr-hint");
-      if (t) t.textContent = pick ? "Tvoja adresa" : "Adresa doručenia";
-      if (h) h.textContent = pick
-        ? "Dopravca ju potrebuje aj pri doručení na výdajné miesto. Balík príde na vybrané miesto."
-        : "Doručujeme na Slovensko. Číslo bytu alebo poschodie napíš k ulici.";
-    }
+    var af = addrF || $("addr-f");
+    af.hidden = false; // adresa je navrchu vždy (pri každom spôsobe doručenia ju dopravca potrebuje)
     paintChosen("packeta_point");
     paintChosen("dpd_pickup");
     // „Vyhľadať v zozname“ pri Packete iba popri oficiálnom widgete (bez kľúča je zoznam hlavné tlačidlo)
@@ -281,20 +277,20 @@
     if (!fn) mark($("fname"), "Doplň meno a priezvisko.");
     if (!ln) mark($("lname"), "Doplň meno a priezvisko.");
     var point = null, address = null, M = C().METHODS[m];
-    if (!m || !C().allowed(m, bag)) mark(form.querySelector('#ship-new input[name="dmethod"]'), "Vyber spôsob doručenia.");
-    else if (M.pickup) {
-      point = chosen[m];
-      if (!point) mark(form.querySelector('.so-act[data-for="' + m + '"] [data-pick]'), "Vyber výdajné miesto.");
-      else if (point.kind === "box" && !C().boxes(m, bag)) mark(form.querySelector('.dl-pick[data-for="' + m + '"] [data-pick]'), "Pri balení " + bag + " kg vyber odberné miesto, nie box.");
-    }
-    if (m && C().allowed(m, bag)) { // adresa zákazníka pri každom spôsobe doručenia
+    { // adresa zákazníka vždy (navrchu kroku Doprava), pri každom spôsobe doručenia
       var st = $("street").value.trim(), zip = $("zip").value.replace(/\s/g, ""), city = $("city").value.trim();
-      var what = M.pickup ? "Doplň svoju adresu." : "Doplň adresu doručenia.";
+      var what = "Doplň adresu doručenia.";
       if (!st) mark($("street"), what);
       if (!/^\d{5}$/.test(zip)) mark($("zip"), "PSČ má 5 číslic.");
       else if (window.GranulaPSC && !GranulaPSC.valid(zip, city)) mark($("zip"), zipMsg(zip));
       if (!city) mark($("city"), what);
       address = { street: st, zip: zip, city: city, country: "SK" };
+    }
+    if (!m || !C().allowed(m, bag)) mark(form.querySelector('#ship-new input[name="dmethod"]'), "Vyber spôsob doručenia.");
+    else if (M.pickup) {
+      point = chosen[m];
+      if (!point) mark(form.querySelector('.so-act[data-for="' + m + '"] [data-pick]'), "Vyber výdajné miesto.");
+      else if (point.kind === "box" && !C().boxes(m, bag)) mark(form.querySelector('.dl-pick[data-for="' + m + '"] [data-pick]'), "Pri balení " + bag + " kg vyber odberné miesto, nie box.");
     }
     if (bad.length) return { ok: false, message: msg.join(" "), focus: bad[0] };
     $("phone").value = fmtPhone(phone);

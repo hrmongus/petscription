@@ -45,9 +45,15 @@ export const CheckoutInputSchema = z.object({
   // P7: id dotazníka (quiz_sessions) a súhlas s cookies v čase nákupu; neplatné hodnoty sa ignorujú, nákup nezastavia
   quizSession: z.string().uuid().optional().catch(undefined),
   consent: z.object({ analytics: z.boolean(), marketing: z.boolean() }).partial().optional().catch(undefined),
-  // políčko „Ak objednávku nedokončíš, pripomenieme ti ju e-mailom“ (predvolene nezaškrtnuté)
+  // súhlas s pripomenutím nedokončenej objednávky; od 12/2026 ho prehliadač posiela podľa políčka „novinky“ (news)
   reminder: z.boolean().optional().catch(undefined),
+  // súhlasy pred platbou (zadanie 12/2026): VOP povinný, novinky nepovinný; uložia sa iba do metadát Stripe (SPEC §10.39)
+  terms: z.boolean().optional().catch(undefined),
+  news: z.boolean().optional().catch(undefined),
 });
+
+/** verzia znenia súhlasov v checkoute (metadata terms_v); zmeniť pri každej zmene textu políčok alebo VOP */
+export const CONSENT_VERSION = '2026-12';
 
 export type PreparedCheckout = {
   quote: Quote;
@@ -66,6 +72,9 @@ export type PreparedCheckout = {
   consent: { analytics: boolean; marketing: boolean };
   /** P7: súhlas s pripomenutím nedokončenej objednávky emailom (iba true = súhlas) */
   reminderConsent: boolean;
+  /** súhlas s VOP (čas na serveri, ISO) a s novinkami; doklad v metadátach Stripe */
+  termsAt: string;
+  news: boolean;
 };
 
 const POINT_SERVICE: Partial<Record<DeliveryMethod, PointService>> = { packeta_point: 'packeta', dpd_pickup: 'dpd' };
@@ -74,6 +83,7 @@ export async function prepareCheckout(input: unknown, deps: { findPoint?: typeof
   const parsed = CheckoutInputSchema.safeParse(input);
   if (!parsed.success) throw new CheckoutError('Skontroluj údaje o doručení.', parsed.error.issues[0]?.path.join('.'));
   const { delivery: d } = parsed.data;
+  if (parsed.data.terms !== true) throw new CheckoutError('Na pokračovanie potrebujeme tvoj súhlas s obchodnými podmienkami.', 'terms');
 
   let q: Quote;
   try {
@@ -101,6 +111,8 @@ export async function prepareCheckout(input: unknown, deps: { findPoint?: typeof
     quizSessionId: parsed.data.quizSession ?? null,
     consent: { analytics: parsed.data.consent?.analytics === true, marketing: parsed.data.consent?.marketing === true },
     reminderConsent: parsed.data.reminder === true,
+    termsAt: new Date().toISOString(),
+    news: parsed.data.news === true,
   };
 }
 
@@ -218,6 +230,10 @@ export function checkoutMetadata(p: PreparedCheckout, ids: DraftIds): Stripe.Met
     ...(p.quizSessionId ? { quiz_session: p.quizSessionId } : {}),
     ph: p.consent.analytics ? '1' : '0',
     kl: p.consent.marketing ? '1' : '0',
+    // súhlasy pred platbou (12/2026): VOP (čas + verzia znenia) a novinky; bez databázy, iba tu (SPEC §10.39)
+    terms: p.termsAt,
+    terms_v: CONSENT_VERSION,
+    news: p.news ? '1' : '0',
   };
 }
 

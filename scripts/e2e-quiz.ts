@@ -40,6 +40,8 @@ export async function fillContact(page: Page, c: { email: string; phone?: string
   await page.fill('#phone', c.phone ?? '0905 123 456');
   await page.fill('#fname', c.firstName);
   await page.fill('#lname', c.lastName);
+  // súhlas s VOP je povinný (12/2026), novinky nie
+  if (await page.locator('#terms').isVisible().catch(() => false)) await page.locator('#terms').check();
 }
 
 /** Spôsob doručenia; pri výdajnom mieste výber zo zoznamu (prvé miesto pre hľadaný výraz). Vráti popis miesta. */

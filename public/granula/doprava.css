@@ -87,7 +87,7 @@
 .done-order a{color:inherit}
 
 /* povinné polia pri otvorenom predaji (kviz.js pridá na formulár .co-req) */
-.co-req .pf.req > span::after{content:"\00a0*";color:var(--err);font-weight:800}
+.co-req .pf.req > label::after,.co-req .pf.req > span::after{content:"\00a0*";color:var(--err);font-weight:800}
 .req-note{font-size:13px;margin:0}
 .req-note[hidden]{display:none}
 .req-star{color:var(--err);font-weight:800}
@@ -104,8 +104,8 @@
 .so-act[hidden]{display:none}
 .so-cta{min-height:48px;padding:12px 20px;font-size:15px}
 .so-cta[aria-invalid="true"]{outline:3px solid var(--err);outline-offset:2px}
-#ship-opts-new > #addr-f{display:flex;flex-direction:column;gap:12px;padding:2px 0 6px}
-#ship-opts-new > #addr-f[hidden]{display:none}
+#ship-new > #addr-f{display:flex;flex-direction:column;gap:12px;padding:0 0 22px}
+#ship-new > #addr-f[hidden]{display:none}
 @media (max-width:860px){.so-act{padding:0 14px 14px}.so-cta{width:100%}}
 /* logo dopravcu v karte */
 .so-logo{flex:none;width:76px;height:30px;display:flex;align-items:center;justify-content:center}
@@ -119,5 +119,6 @@
   .so-wrap > .so > .so-txt{grid-area:txt}
   .so-wrap > .so > .so-pr{grid-area:pr}
 }
-/* adresa zákazníka pod vybraným spôsobom doručenia (aj pri výdajnom mieste, FHB 24. 11.) */
-#ship-opts-new > #addr-f .addr-t{margin:0 0 8px;font-weight:800;font-size:15px}
+/* adresa doručenia navrchu kroku Doprava (12/2026), pod ňou výber dopravcu */
+#ship-new .addr-t{margin:0 0 4px;font-weight:800;font-size:15px}
+#ship-new .ship-t{margin:0 0 12px}

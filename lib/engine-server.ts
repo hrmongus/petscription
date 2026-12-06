@@ -16,7 +16,7 @@ const AGE = (max: number) =>
     .refine((v) => v === '' || (/^\d{1,2}$/.test(v) && +v <= max), `celé číslo 0–${max}`);
 
 // hodnoty ako vo formulári granule-na-mieru.html (kviz.js → state)
-export const FOCUS = ['alergia', 'energia', 'imunita', 'kby', 'nic', 'pankreas', 'srst', 'svaly', 'travenie', 'vaha', 'vyberavy'] as const;
+export const FOCUS = ['alergia', 'energia', 'imunita', 'kby', 'nic', 'pankreas', 'srst', 'svaly', 'travenie', 'vaha', 'vyberavy', 'zapach'] as const;
 
 export const AnswersSchema = z.object({
   dogname: z.string().trim().min(1).max(30),
@@ -32,7 +32,10 @@ export const AnswersSchema = z.object({
   pregnant: z.enum(['early', 'late', 'nie', '']).optional().default(''),
   body: z.enum(['akurat', 'chudsi', 'navyse', '']).optional().default(''),
   focus: z.array(z.enum(FOCUS)).max(FOCUS.length).optional().default([]),
-  allergies: z.array(z.enum([...ids(engine.ALLERGENS), 'ziadne'])).max(engine.ALLERGENS.length + 1).optional().default([]),
+  // „neviem“ = rovnaká hodnota ako „ziadne“; „ine“ = voľný text allergyOther, receptúry so surovinou v exclude (AI, 12/2026)
+  allergies: z.array(z.enum([...ids(engine.ALLERGENS), 'ziadne', 'neviem', 'ine'])).max(engine.ALLERGENS.length + 3).optional().default([]),
+  allergyOther: z.string().trim().max(60).optional().default(''),
+  exclude: z.array(z.enum(ids(engine.PRODUCTS))).max(engine.PRODUCTS.length).optional().default([]),
   // vlastná voľba receptúry (UI ponúka všetky receptúry, menej vhodné len označí); platí len k odporúčanej recipeFor
   recipe: z.enum([...ids(engine.PRODUCTS), '']).optional().default(''),
   recipeFor: z.enum([...ids(engine.PRODUCTS), '']).optional().default(''),

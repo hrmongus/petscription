@@ -86,7 +86,7 @@ describe('checkout a objednávka', () => {
     const link = { email: 'jan@example.sk', customerId: 'c1', dogId: 'd1', answers: FULL, plan: 'mesiac', bag: '9', method: 'dpd_pickup', result: null };
     await linkCheckout(id, { ...link, reminder: { consent: true, text: REMINDER_TEXT } }, m.store, new Date('2026-11-23T11:00:00Z'));
     await linkCheckout(id, { ...link, reminder: { consent: true, text: REMINDER_TEXT } }, m.store, new Date('2026-11-23T11:05:00Z'));
-    expect(m.rows.get(id)).toMatchObject({ reminder_consent: true, reminder_consent_at: '2026-11-23T11:00:00.000Z', reminder_consent_text: 'Ak objednávku nedokončíš, pripomenieme ti ju e-mailom.' });
+    expect(m.rows.get(id)).toMatchObject({ reminder_consent: true, reminder_consent_at: '2026-11-23T11:00:00.000Z', reminder_consent_text: REMINDER_TEXT });
     await linkCheckout(id, { ...link, reminder: { consent: false, text: REMINDER_TEXT } }, m.store, new Date('2026-11-23T11:10:00Z'));
     expect(m.rows.get(id)).toMatchObject({ reminder_consent: false, reminder_consent_at: '2026-11-23T11:10:00.000Z' });
   });
@@ -106,11 +106,12 @@ describe('checkout a objednávka', () => {
 });
 
 describe('doklad súhlasu', () => {
-  test('text políčka v granule-na-mieru.html = REMINDER_TEXT (ukladá sa ako doklad)', async () => {
+  test('text políčka „novinky“ v granule-na-mieru.html = REMINDER_TEXT (ukladá sa ako doklad; od 12/2026 nesie aj pripomenutie)', async () => {
     const fs = await import('node:fs');
     const html = fs.readFileSync(new URL('../public/granula/granule-na-mieru.html', import.meta.url), 'utf8');
-    expect(html).toMatch(/<input type="checkbox" id="remind" name="remind">/);
-    expect(html).not.toMatch(/id="remind"[^>]*checked/);
+    expect(html).toMatch(/<input type="checkbox" id="news" name="news">/);
+    expect(html).not.toMatch(/id="news"[^>]*checked/);
+    expect(html).not.toMatch(/id="terms"[^>]*checked/);
     expect(html).toContain(`<span>${REMINDER_TEXT}</span>`);
   });
 });

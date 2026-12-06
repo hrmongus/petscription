@@ -90,8 +90,14 @@
 .chip:has(input:checked)::before{content:"✓"}
 .chip:has(input:focus-visible){outline:3px solid var(--n);outline-offset:2px}
 /* alergie: „Nič / Neviem“ ako prvá, výrazná voľba na celú šírku */
-.chips .chip-none{flex-basis:100%;padding:14px 18px;font-size:16px;font-weight:800;background:var(--ml)}
+.chips .chip-none{flex:1 1 calc(50% - 6px);padding:14px 18px;font-size:16px;font-weight:800;background:var(--ml)}
 .chips .chip-none:has(input:checked){background:var(--k)}
+.al-other{flex-basis:100%;display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.al-other[hidden]{display:none}
+.al-row{display:flex;gap:10px}.al-row .input{flex:1;min-width:0}
+.al-check{min-height:48px;padding:10px 16px}
+.al-res{font-size:14px;line-height:1.45;min-height:1em}
+.al-res.ok{color:var(--n)}.al-res.warn{color:var(--err)}
 .chips-sep{flex-basis:100%;margin:6px 0 0;font-size:14px;font-weight:600}
 .card-label{font-weight:700;font-size:15px}
 .card-label span{font-weight:400}
@@ -517,6 +523,26 @@
 .ro-kg{font-size:22px;font-weight:900;text-transform:uppercase;margin-top:-34px;padding-left:34px}
 .ro-price{font-size:32px;font-weight:900;line-height:1}
 .ro-days{font-size:14px}
+/* výsledok: ako prejsť na nové granule (RS3, 12/2026) */
+.rm-tr{max-width:1100px;margin:0 auto;padding:44px var(--gutter);display:flex;flex-direction:column;gap:18px}
+.rm-tr .rm-h span{color:var(--k)}
+.tr-lead{font-size:16px;line-height:1.55;max-width:720px}
+.tr-steps{list-style:none;margin:0;padding:0;border:2px solid var(--n);background:var(--ml)}
+.tr-steps li{display:grid;grid-template-columns:110px 1fr 54px 120px;align-items:center;gap:12px;padding:10px 14px;font-size:14px}
+.tr-steps li + li{border-top:2px solid var(--m)}
+.tr-d{font-weight:800}
+.tr-bar{height:12px;border:2px solid var(--n);background:var(--m)}
+.tr-bar i{display:block;height:100%;background:var(--o)}
+.tr-p{font-weight:900;text-align:right}
+.tr-g{text-align:right}.tr-g b{color:var(--k);font-weight:900}
+.tr-tips{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5}
+.tr-pdf{display:flex;flex-direction:column;gap:8px;align-items:flex-start;background:var(--l);border:2px solid var(--n);padding:18px 20px;font-size:16px;line-height:1.5;box-shadow:6px 6px 0 var(--n)}
+.tr-pdf-b{background:var(--n);color:var(--l);font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px 4px}
+.tr-more{font-size:15px}.tr-more a{color:var(--k);font-weight:800}
+@media (max-width:640px){.tr-steps li{grid-template-columns:78px 1fr 40px;gap:8px;font-size:13px}.tr-g{grid-column:1 / -1;text-align:left}.rm-tr{padding:32px 16px}}
+.ro:has(input:checked) .ro-days b{color:var(--l)}
+.ro-days b{font-size:20px;font-weight:900;color:var(--k)} /* RS4: väčší údaj, koľko dní balenie vydrží */
+
 .ro-save{align-self:flex-start;background:var(--n);color:var(--m);font-size:12px;font-weight:800;padding:4px 8px}
 .ro:has(input:checked) .ro-save{background:var(--m);color:var(--n)}
 .ro-rec{position:absolute;right:-10px;top:-16px;background:var(--o);color:var(--n);font-weight:900;text-transform:uppercase;line-height:1;transform:rotate(3deg);font-size:14px;padding:8px 12px 7px}
@@ -566,6 +592,24 @@
 /* P7: políčko súhlasu s pripomenutím pod e-mailom */
 .co-remind{display:flex;gap:10px;align-items:flex-start;margin:4px 0 14px;font-size:14px;line-height:1.4;cursor:pointer}
 .co-remind input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:var(--k)}
+.co-consent{display:flex;flex-direction:column;gap:2px}
+.co-consent .co-remind{margin:0;padding:6px 0}
+.co-consent a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.co-consent input[aria-invalid="true"]{outline:3px solid var(--err,#B3261E);outline-offset:2px}
+/* Bezodná Granula: vysvetlenie trvalo pod voľbou */
+.bz-help{gap:10px}
+.bz-help p{margin:0}
+.bz-help .bz-h b{font-size:15px}
+.bz-help .bz-one{font-weight:800}
+.bz-badges{list-style:none;margin:0;padding:0 !important;display:flex !important;flex-flow:row wrap !important;gap:8px !important}
+.bz-badges li{border:2px solid var(--n);background:var(--m);padding:5px 10px 4px;font-weight:900;font-size:12px;text-transform:uppercase;letter-spacing:.03em;line-height:1.2}
+.bz-badges li:first-child{background:var(--o)}
+/* e-mail: info o Granula Portáli */
+.pf-email{display:flex;flex-direction:column;gap:6px}
+.pf-email > label{font-size:13px;font-weight:700}
+.portal-hint{display:flex;align-items:center;flex-wrap:wrap}
+.portal-i{width:20px;height:20px;font-size:12px;color:var(--n)}
+.portal-help{border-left:4px solid var(--n);background:var(--ml);padding:8px 12px}
 </style>
 </head>
 <body>
@@ -714,10 +758,10 @@
       <h1 class="display q-title" tabindex="-1" id="t-activity">Ako vyzerá <span>bežný deň?</span></h1>
       <p class="q-lead">Na gauči potrebuje inú dávku než pri behu v lese.</p>
       <div class="opts c2" role="radiogroup" aria-labelledby="t-activity">
-        <label class="opt ic"><input type="radio" name="activity" value="doma"><span class="oi" data-icon="a-doma" data-size="30" data-ink="currentColor"></span><span class="ot"><b>Prevažne doma</b><small>krátke vychádzky</small></span></label>
-        <label class="opt ic"><input type="radio" name="activity" value="mesto"><span class="oi" data-icon="a-mesto" data-size="30" data-ink="currentColor"></span><span class="ot"><b>1–2 prechádzky denne</b><small>bežný mestský pes</small></span></label>
-        <label class="opt ic"><input type="radio" name="activity" value="sport"><span class="oi" data-icon="a-sport" data-size="30" data-ink="currentColor"></span><span class="ot"><b>Beh, túry, šport</b><small>pravidelne a intenzívne</small></span></label>
-        <label class="opt ic"><input type="radio" name="activity" value="praca"><span class="oi" data-icon="a-praca" data-size="30" data-ink="currentColor"></span><span class="ot"><b>Pracovný pes</b><small>služobný, pastiersky</small></span></label>
+        <label class="opt ic"><input type="radio" name="activity" value="doma"><span class="oi" data-icon="a-doma" data-size="30" data-ink="currentColor"></span><span class="ot"><b>Neaktívny</b><small>menej ako 30 min pohybu denne</small></span></label>
+        <label class="opt ic"><input type="radio" name="activity" value="mesto"><span class="oi" data-icon="a-mesto" data-size="30" data-ink="currentColor"></span><span class="ot"><b>Mierne aktívny</b><small>30 min – 1 hod pohybu denne</small></span></label>
+        <label class="opt ic"><input type="radio" name="activity" value="sport"><span class="oi" data-icon="a-sport" data-size="30" data-ink="currentColor"></span><span class="ot"><b>Aktívny</b><small>1–2 hod pohybu denne</small></span></label>
+        <label class="opt ic"><input type="radio" name="activity" value="praca"><span class="oi" data-icon="a-praca" data-size="30" data-ink="currentColor"></span><span class="ot"><b>Super aktívny</b><small>2+ hod pohybu denne</small></span></label>
       </div>
       <p class="err" role="alert" hidden data-err="krok-4">Vyber, ako vyzerá bežný deň tvojho psa.</p>
     </div>
@@ -802,51 +846,11 @@
     </div>
     <div class="q-body">
       <div class="kicker">Granule na mieru</div>
-      <h1 class="display q-title" tabindex="-1" id="t-focus">Na čo sa <span>máme zamerať?</span></h1>
-      <p class="q-lead">Vyber všetko, čo platí. Podľa toho vyberieme granule.</p>
-      <div class="card chips" role="group" aria-labelledby="t-focus" style="flex-direction:row;gap:12px">
-        <label class="chip"><input type="checkbox" name="focus" value="travenie"><span class="ci" data-icon="f-travenie" data-size="18" data-ink="currentColor"></span>Citlivé trávenie</label>
-        <label class="chip"><input type="checkbox" name="focus" value="kby"><span class="ci" data-icon="f-kby" data-size="18" data-ink="currentColor"></span>Kĺby a pohyb</label>
-        <label class="chip"><input type="checkbox" name="focus" value="srst"><span class="ci" data-icon="f-srst" data-size="18" data-ink="currentColor"></span>Srsť a koža</label>
-        <label class="chip"><input type="checkbox" name="focus" value="vaha"><span class="ci" data-icon="f-vaha" data-size="18" data-ink="currentColor"></span>Váha</label>
-        <label class="chip"><input type="checkbox" name="focus" value="vyberavy"><span class="ci" data-icon="f-vyberavy" data-size="18" data-ink="currentColor"></span>Vyberavý jedák</label>
-        <label class="chip"><input type="checkbox" name="focus" value="energia"><span class="ci" data-icon="f-energia" data-size="18" data-ink="currentColor"></span>Energia</label>
-        <label class="chip"><input type="checkbox" name="focus" value="svaly"><span class="ci" data-icon="f-svaly" data-size="18" data-ink="currentColor"></span>Svaly</label>
-        <label class="chip"><input type="checkbox" name="focus" value="imunita"><span class="ci" data-icon="f-imunita" data-size="18" data-ink="currentColor"></span>Imunita</label>
-        <label class="chip"><input type="checkbox" name="focus" value="alergia"><span class="ci" data-icon="f-alergia" data-size="18" data-ink="currentColor"></span>Nesedí mu každé mäso</label>
-        <label class="chip"><input type="checkbox" name="focus" value="pankreas"><span class="ci" data-icon="f-pankreas" data-size="18" data-ink="currentColor"></span>Problémy s pankreasom</label>
-        <label class="chip"><input type="checkbox" name="focus" value="nic"><span class="ci" data-icon="f-nic" data-size="18" data-ink="currentColor"></span>Nič konkrétne</label>
-      </div>
-      <p class="err" role="alert" hidden data-err="krok-6">Vyber aspoň jednu možnosť. Ak nič nerieši, daj „Nič konkrétne“.</p>
-    </div>
-    <div class="q-nav">
-      <button type="button" class="back" data-prev>← Späť</button>
-      <button type="button" class="btn btn-o next" data-next>Ďalej →</button>
-    </div>
-  </div>
-  <aside class="side-prof on-brand">
-    <div class="prof-d" data-prof-d></div>
-    <div class="side-facts">
-      <div class="tip"><div class="h"><span class="g" aria-hidden="true">G!</span><span class="t">Na mieru</span></div>
-      <p>Vyber pokojne viac možností. Všetky odpovede zvážime naraz a granule vyberieme až na konci.</p></div>
-    </div>
-  </aside>
-</section>
-
-<!-- ============ KROK 7 ============ -->
-<section class="screen split" data-screen="krok-7" data-title="Granule na mieru — krok 7">
-  <div class="pane">
-    <div class="topline">
-      <a class="logo-link" href="index.html" aria-label="Granula — domov"><span class="logo">Granula!</span></a>
-      <div class="progress" aria-label="Krok 7 z 7"><span aria-hidden="true">KROK 7 / 7</span><div class="bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
-      <div class="prof-m" data-prof-m></div>
-    </div>
-    <div class="q-body">
-      <div class="kicker">Granule na mieru</div>
       <h1 class="display q-title" tabindex="-1" id="t-allergy">Je na niečo <span>alergický?</span></h1>
-      <p class="q-lead">Označ všetko, čo mu nesedí. Takú surovinu v jeho granuliach nebude.</p>
+      <p class="q-lead">Označ všetko, čo mu nesedí. Receptúru s takou surovinou mu nevyberieme.</p>
       <div class="card chips" role="group" aria-labelledby="t-allergy" style="flex-direction:row;gap:12px">
-        <label class="chip chip-none"><input type="checkbox" name="allergies" value="ziadne"><span class="ci" data-icon="f-nic" data-size="20" data-ink="currentColor"></span>Nič / Neviem</label>
+        <label class="chip chip-none"><input type="checkbox" name="allergies" value="ziadne"><span class="ci" data-icon="f-nic" data-size="20" data-ink="currentColor"></span>Nemá alergie</label>
+        <label class="chip chip-none"><input type="checkbox" name="allergies" value="neviem"><span class="ci" data-icon="f-nic" data-size="20" data-ink="currentColor"></span>Neviem</label>
         <p class="chips-sep">alebo označ, na čo je alergický:</p>
         <label class="chip"><input type="checkbox" name="allergies" value="kuracie"><span class="ci" data-icon="kuramaso" data-size="18" data-ink="currentColor"></span>Kuracie</label>
         <label class="chip"><input type="checkbox" name="allergies" value="hovadzie"><span class="ci" data-icon="krava" data-size="18" data-ink="currentColor"></span>Hovädzie</label>
@@ -861,8 +865,55 @@
         <label class="chip"><input type="checkbox" name="allergies" value="vajcia"><span class="ci" data-icon="vajce" data-size="18" data-ink="currentColor"></span>Vajcia</label>
         <label class="chip"><input type="checkbox" name="allergies" value="ryza"><span class="ci" data-icon="ryza" data-size="18" data-ink="currentColor"></span>Ryža</label>
         <label class="chip"><input type="checkbox" name="allergies" value="zemiaky"><span class="ci" data-icon="zemiaky" data-size="18" data-ink="currentColor"></span>Zemiaky</label>
+        <label class="chip"><input type="checkbox" name="allergies" value="ine"><span class="ci" aria-hidden="true">+</span>Iné</label>
+        <div class="al-other" id="al-other" hidden>
+          <label class="pf"><span>Na čo ešte je alergický?</span><span class="al-row"><input class="input" id="al-other-t" maxlength="60" placeholder="napr. losos, mrkva, mliečne výrobky" autocomplete="off"><button type="button" class="btn btn-k al-check" id="al-check">Overiť</button></span></label>
+          <p class="al-res" id="al-res" role="status" aria-live="polite"></p>
+        </div>
       </div>
-      <p class="err" role="alert" hidden data-err="krok-7">Vyber aspoň jednu možnosť. Ak nemá alergiu alebo nevieš, daj „Nič / Neviem“.</p>
+      <p class="err" role="alert" hidden data-err="krok-6">Vyber aspoň jednu možnosť: „Nemá alergie“, „Neviem“ alebo suroviny. Pri „Iné“ napíš surovinu a daj Overiť.</p>
+    </div>
+    <div class="q-nav">
+      <button type="button" class="back" data-prev>← Späť</button>
+      <button type="button" class="btn btn-o next" data-next>Ďalej →</button>
+    </div>
+  </div>
+  <aside class="side-prof on-brand">
+    <div class="prof-d" data-prof-d></div>
+    <div class="side-facts">
+      <div class="tip"><div class="h"><span class="g" aria-hidden="true">G!</span><span class="t">Bez alergénov</span></div>
+      <p>Receptúru, ktorá obsahuje čo i len jednu označenú surovinu, vylúčime. Nevieš, na čo reaguje? Poraď sa s veterinárom a dotazník kedykoľvek uprav.</p></div>
+    </div>
+  </aside>
+</section>
+
+<!-- ============ KROK 7 ============ -->
+<section class="screen split" data-screen="krok-7" data-title="Granule na mieru — krok 7">
+  <div class="pane">
+    <div class="topline">
+      <a class="logo-link" href="index.html" aria-label="Granula — domov"><span class="logo">Granula!</span></a>
+      <div class="progress" aria-label="Krok 7 z 7"><span aria-hidden="true">KROK 7 / 7</span><div class="bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+      <div class="prof-m" data-prof-m></div>
+    </div>
+    <div class="q-body">
+      <div class="kicker">Granule na mieru</div>
+      <h1 class="display q-title" tabindex="-1" id="t-focus">Na čo sa <span>máme zamerať?</span></h1>
+      <p class="q-lead">Vyber všetko, čo platí. Podľa toho vyberieme granule.</p>
+      <div class="card chips" role="group" aria-labelledby="t-focus" style="flex-direction:row;gap:12px">
+        <label class="chip"><input type="checkbox" name="focus" value="travenie"><span class="ci" data-icon="f-travenie" data-size="18" data-ink="currentColor"></span>Citlivé trávenie</label>
+        <label class="chip"><input type="checkbox" name="focus" value="kby"><span class="ci" data-icon="f-kby" data-size="18" data-ink="currentColor"></span>Kĺby a pohyb</label>
+        <label class="chip"><input type="checkbox" name="focus" value="srst"><span class="ci" data-icon="f-srst" data-size="18" data-ink="currentColor"></span>Srsť a koža</label>
+        <label class="chip"><input type="checkbox" name="focus" value="vaha"><span class="ci" data-icon="f-vaha" data-size="18" data-ink="currentColor"></span>Váha</label>
+        <label class="chip"><input type="checkbox" name="focus" value="vyberavy"><span class="ci" data-icon="f-vyberavy" data-size="18" data-ink="currentColor"></span>Vyberavý jedák</label>
+        <label class="chip"><input type="checkbox" name="focus" value="energia"><span class="ci" data-icon="f-energia" data-size="18" data-ink="currentColor"></span>Energia</label>
+        <label class="chip"><input type="checkbox" name="focus" value="svaly"><span class="ci" data-icon="f-svaly" data-size="18" data-ink="currentColor"></span>Svaly</label>
+        <label class="chip"><input type="checkbox" name="focus" value="zapach"><span class="ci" data-icon="yucca" data-size="18" data-ink="currentColor"></span>Zápach</label>
+        <label class="chip"><input type="checkbox" name="focus" value="imunita"><span class="ci" data-icon="f-imunita" data-size="18" data-ink="currentColor"></span>Imunita</label>
+        <label class="chip"><input type="checkbox" name="focus" value="alergia"><span class="ci" data-icon="f-alergia" data-size="18" data-ink="currentColor"></span>Nesedí mu každé mäso</label>
+        <label class="chip"><input type="checkbox" name="focus" value="pankreas"><span class="ci" data-icon="f-pankreas" data-size="18" data-ink="currentColor"></span>Problémy s pankreasom</label>
+        <label class="chip"><input type="checkbox" name="focus" value="nic"><span class="ci" data-icon="f-nic" data-size="18" data-ink="currentColor"></span>Nič konkrétne</label>
+      </div>
+      <p class="err" role="alert" hidden data-err="krok-7">Vyber aspoň jednu možnosť. Ak nič nerieši, daj „Nič konkrétne“.</p>
     </div>
     <div class="q-nav">
       <button type="button" class="back" data-prev>← Späť</button>
@@ -872,8 +923,8 @@
   <aside class="side-prof on-brand">
     <div class="prof-d" data-prof-d></div>
     <div class="side-facts">
-      <div class="tip"><div class="h"><span class="g" aria-hidden="true">G!</span><span class="t">Bez alergénov</span></div>
-      <p>Receptúru, ktorá obsahuje čo i len jednu označenú surovinu, vylúčime. Nevieš, na čo reaguje? Poraď sa s veterinárom a dotazník kedykoľvek uprav.</p></div>
+      <div class="tip"><div class="h"><span class="g" aria-hidden="true">G!</span><span class="t">Na mieru</span></div>
+      <p>Vyber pokojne viac možností. Všetky odpovede zvážime naraz a granule vyberieme až na konci.</p></div>
     </div>
   </aside>
 </section>
@@ -926,14 +977,6 @@
         <p class="rh-why" id="r-why" hidden></p>
         <p class="rh-allergy" id="r-allergy" hidden></p>
         <ul class="rh-chips" id="r-chips" aria-label="Hlavné suroviny a denná dávka"></ul>
-        <div class="swap" id="r-swap">
-          <p class="swap-note" id="swap-note" hidden></p>
-          <button type="button" class="swap-q" id="swap-q" aria-expanded="false" aria-controls="swap-panel"></button>
-          <div class="swap-panel" id="swap-panel" hidden>
-            <div class="swap-list" id="swap-list" role="group" aria-label="Ostatné receptúry"></div>
-            <div class="swap-cmp" id="swap-cmp" hidden></div>
-          </div>
-        </div>
       </div>
     </div>
   </header>
@@ -951,22 +994,30 @@
       <details><summary>Analytické zložky<i aria-hidden="true">+</i></summary><p id="f-anal"></p></details>
       <details><summary>Nutričné doplnkové látky v 1 kg<i aria-hidden="true">+</i></summary><p id="f-add"></p></details>
       <details><summary>Stopové prvky v 1 kg<i aria-hidden="true">+</i></summary><p id="f-trace"></p></details>
-      <details><summary>Ako kŕmiť prvé 2 týždne<i aria-hidden="true">+</i></summary>
-        <p>Štartovacia dávka je vypočítaná na mieru. Každý pes je ale originál: prvé 2 týždne ho pravidelne váž a dávku podľa potreby dolaď o ±10&nbsp;%.</p>
-        <ul class="feed-rows">
-          <li><b>Drží váhu</b><span class="fv">nechaj <em id="f-keep"></em>&nbsp;/&nbsp;deň</span></li>
-          <li><b>Ak nechcene chudne</b><span class="fv">pridaj až na <em id="f-up"></em>&nbsp;/&nbsp;deň</span></li>
-          <li><b>Ak nechcene priberá</b><span class="fv">uber až na <em id="f-down"></em>&nbsp;/&nbsp;deň</span></li>
-        </ul>
-      </details>
     </div>
   </main>
+  <section class="rm-tr" id="r-transition" aria-labelledby="t-tr">
+    <h2 class="rm-h" id="t-tr">Ako prejsť na <span>nové granule</span></h2>
+    <p class="tr-lead">Postupne, počas 2–3 týždňov. Granulu primiešavaj k doterajšiemu krmivu a jej podiel zvyšuj po krokoch, každý krok asi 3 dni. Gramy sú podiel z dennej dávky Granuly pre tvojho psa.</p>
+    <ol class="tr-steps"><li><span class="tr-d">1.–3. deň</span><span class="tr-bar"><i style="width:10%"></i></span><span class="tr-p">10&nbsp;%</span><span class="tr-g"><b data-pct="10"></b> Granuly</span></li><li><span class="tr-d">4.–6. deň</span><span class="tr-bar"><i style="width:25%"></i></span><span class="tr-p">25&nbsp;%</span><span class="tr-g"><b data-pct="25"></b> Granuly</span></li><li><span class="tr-d">7.–9. deň</span><span class="tr-bar"><i style="width:50%"></i></span><span class="tr-p">50&nbsp;%</span><span class="tr-g"><b data-pct="50"></b> Granuly</span></li><li><span class="tr-d">10.–12. deň</span><span class="tr-bar"><i style="width:75%"></i></span><span class="tr-p">75&nbsp;%</span><span class="tr-g"><b data-pct="75"></b> Granuly</span></li><li><span class="tr-d">13.–15. deň</span><span class="tr-bar"><i style="width:90%"></i></span><span class="tr-p">90&nbsp;%</span><span class="tr-g"><b data-pct="90"></b> Granuly</span></li><li><span class="tr-d">od 16. dňa</span><span class="tr-bar"><i style="width:100%"></i></span><span class="tr-p">100&nbsp;%</span><span class="tr-g"><b data-pct="100"></b> Granuly</span></li></ol>
+    <ul class="tr-tips">
+      <li><b>Počítaj z gramov, nie z odmerky.</b> Podiel starého krmiva ber z jeho dennej dávky, podiel Granuly z dávky vyššie.</li>
+      <li><b>Tempo určuje pes, nie kalendár.</b> Ďalší krok urob, až keď má pevnú stolicu. Keď stolica zmäkne, vráť sa o krok späť.</li>
+      <li><b>Citlivé trávenie?</b> Nechaj na každý krok 5–7 dní, prechod potom trvá 4–6 týždňov.</li>
+      <li><b>Kedy k veterinárovi:</b> pri krvi v stolici, zvracaní alebo hnačke dlhšej ako 1 deň.</li>
+    </ul>
+    <div class="tr-pdf">
+      <span class="tr-pdf-b">PDF návod zadarmo</span>
+      <p><b>Ku každej objednávke dostaneš PDF návod „Ako úspešne prejsť na nové granule“</b>, ktorý sme pripravili v spolupráci s veterinármi.</p>
+    </div>
+    <p class="tr-more">Podrobne aj s príkladmi: <a href="blog/ako-spravne-prejst-na-nove-granule/">Ako prejsť na nové granule bez hnačky</a></p>
+  </section>
   <section class="rm-cp" aria-labelledby="t-cp">
-    <h2 class="rm-h" id="t-cp">Rozrež vrecko. <span>Uvidíš rozdiel.</span></h2>
+    <h2 class="rm-h" id="t-cp">Na obsahu <span>záleží.</span></h2>
     <div id="r-compare"></div>
     <div class="cp-foot">
       <a class="btn btn-o" href="#objednavka">K platbe →</a>
-      <p class="cp-note">Bežné granule = ilustrácia typického zloženia bežných granúl, nie konkrétna značka.</p>
+      <p class="cp-note">Bežné granule = ilustrácia typického zloženia priemerných granúl, nie konkrétna značka.</p>
     </div>
   </section>
   <section class="rm-rw rw" aria-labelledby="t-rw">
@@ -989,42 +1040,39 @@
   </div>
   <h1 class="display pay-h q-title" tabindex="-1" id="order-h">Posledný krok. <span>Platba.</span></h1>
   <div class="pay-plans">
-    <h2 class="pay-h2" id="t-plan">Ako chceš nakupovať?</h2>
+    <div class="ps-h"><span class="ps-n" aria-hidden="true">1</span><h2 id="t-plan">Typ nákupu</h2></div>
     <div class="pp-opts" role="radiogroup" aria-labelledby="t-plan">
       <label class="pp"><input type="radio" name="plan" value="mesiac"><span class="pp-rec">Odporúčame</span><span class="pp-box" aria-hidden="true"></span>
-        <span class="pp-txt"><b>Predplatné <button type="button" class="pp-i" id="pp-i" aria-expanded="false" aria-controls="pp-help" aria-label="Ako funguje predplatné?">i</button></b><span id="plan-note">zrušíš kedykoľvek</span></span>
+        <span class="pp-txt"><b>Bezodná Granula</b><span id="plan-note">Ďalšie balenie pošleme skôr, než to súčasné dôjde.</span></span>
         <span class="pp-pr"><b data-plan-price="mesiac"></b><span data-plan-kg></span></span></label>
       <label class="pp"><input type="radio" name="plan" value="raz"><span class="pp-box" aria-hidden="true"></span>
-        <span class="pp-txt"><b>Jednorazovo</b><span>len toto vrece</span></span>
+        <span class="pp-txt"><b>Jednorazovo</b><span>len toto balenie</span></span>
         <span class="pp-pr"><b data-plan-price="raz"></b><span data-plan-kg></span></span></label>
     </div>
-    <div class="pp-help" id="pp-help" hidden>
-      <b>Ako funguje predplatné</b>
-      <ul>
-        <li>Ďalšie vrece príde samo, skôr ako sa to súčasné minie: <span id="pp-help-days">podľa dennej dávky tvojho psa</span>.</li>
-        <li>Platíš o 10&nbsp;% menej a doprava na výdajné miesto je zadarmo.</li>
-        <li>Pár dní pred každou platbou ti pošleme pripomienku.</li>
-        <li>V účte dodávku posunieš, preskočíš, zmeníš váhu psa či veľkosť vreca, alebo predplatné pozastavíš.</li>
-        <li>Žiadna viazanosť: zrušíš ho kedykoľvek, bez poplatku.</li>
-      </ul>
+    <!-- Bezodná Granula: vysvetlenie trvalo otvorené pod voľbou (zadanie 12/2026), bez textu spod tlačidla -->
+    <div class="pp-help bz-help" id="pp-help">
+      <p class="bz-h"><b><span aria-hidden="true">∞</span> Bezodná Granula</b> – starostí máš dosť, túto nechaj na nás.</p>
+      <p class="bz-one">1 povinnosť menej každý mesiac</p>
+      <ul class="bz-badges"><li>10&nbsp;% zľava</li><li>Doprava ZDARMA na výdajné miesto</li><li>Bez viazanosti</li></ul>
     </div>
   </div>
   <div class="pay-grid">
     <div class="pay-main">
       <section class="pay-sec" aria-labelledby="t-contact">
-        <div class="ps-h"><span class="ps-n" aria-hidden="true">1</span><h2 id="t-contact">Kontakt</h2></div>
+        <div class="ps-h"><span class="ps-n" aria-hidden="true">2</span><h2 id="t-contact">Kontakt</h2></div>
         <p class="req-note" hidden>Polia označené <span class="req-star" aria-hidden="true">*</span> sú povinné.</p>
-        <label class="pf req"><span>E-mail</span><input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="meno@email.sk" required></label>
-        <!-- P7: súhlas s pripomenutím (predvolene nezaškrtnuté, iba pri otvorenom predaji); text = REMINDER_TEXT v lib/quiz.ts -->
-        <label class="co-remind" id="remind-f" hidden><input type="checkbox" id="remind" name="remind"><span>Ak objednávku nedokončíš, pripomenieme ti ju e-mailom.</span></label>
-        <label class="pf req" id="phone-f" hidden><span>Telefón</span><input class="input" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+421 9XX XXX XXX"><small class="pf-hint">Dopravca ti dá vedieť, kedy balík príde.</small></label>
-      </section>
-      <section class="pay-sec" aria-labelledby="t-ship">
-        <div class="ps-h"><span class="ps-n" aria-hidden="true">2</span><h2 id="t-ship">Doručenie</h2></div>
         <div class="pf2">
           <label class="pf req"><span>Meno</span><input class="input" id="fname" name="fname" autocomplete="given-name" required></label>
           <label class="pf req"><span>Priezvisko</span><input class="input" id="lname" name="lname" autocomplete="family-name" required></label>
         </div>
+        <div class="pf req pf-email"><label for="email">E-mail</label><input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="meno@email.sk" required>
+          <small class="pf-hint portal-hint">S týmto emailom budeš mať prístup ku Granula Portálu <button type="button" class="pp-i portal-i" id="portal-i" aria-expanded="false" aria-controls="portal-help" aria-label="Čo je Granula Portál?">i</button></small>
+          <small class="pf-hint portal-help" id="portal-help" hidden>Upravíš frekvenciu doručenia, pozastavíš, doobjednáš, zmeníš receptúru a dávku.</small>
+        </div>
+        <label class="pf req" id="phone-f" hidden><span>Telefónne číslo</span><input class="input" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+421 9XX XXX XXX"><small class="pf-hint">Dopravca ti dá vedieť, kedy balík príde.</small></label>
+      </section>
+      <section class="pay-sec" aria-labelledby="t-ship">
+        <div class="ps-h"><span class="ps-n" aria-hidden="true">3</span><h2 id="t-ship">Doprava</h2></div>
         <div class="dc" id="addr-f">
         <label class="pf req"><span>Ulica a číslo</span><input class="input" id="street" name="street" autocomplete="street-address" required></label>
         <div class="pf2 zip">
@@ -1051,7 +1099,7 @@
         </div>
       </section>
       <section class="pay-sec" aria-labelledby="t-payment" id="pay-sec">
-        <div class="ps-h"><span class="ps-n" aria-hidden="true">3</span><h2 id="t-payment">Platba</h2></div>
+        <div class="ps-h"><span class="ps-n" aria-hidden="true">4</span><h2 id="t-payment">Platba</h2></div>
         <!-- pri otvorenom predaji sa celá sekcia skryje: platba je samostatná stránka #platba (kviz.js) -->
         <div class="dc" id="pay-legacy">
         <div class="wallets">
@@ -1075,6 +1123,11 @@
         </div>
         </div>
       </section>
+      <!-- súhlasy pred platbou (zadanie 12/2026): VOP povinný, novinky nepovinný; ukladajú sa iba do metadát Stripe (SPEC §10.39) -->
+      <div class="co-consent" id="consent-f" hidden>
+        <label class="co-remind"><input type="checkbox" id="terms" name="terms"><span>Súhlasím so <a href="obchodne-podmienky.html" target="_blank">všeobecnými obchodnými podmienkami</a> <span class="req-star" aria-hidden="true">*</span></span></label>
+        <label class="co-remind"><input type="checkbox" id="news" name="news"><span>Chcem dostávať info o novinkách, zľavách atď.</span></label>
+      </div>
       <p class="err" role="alert" hidden data-err="objednavka">Doplň zvýraznené polia.</p>
       <button type="submit" class="btn btn-o pay-cta pay-next" id="s-next" hidden>Pokračovať k platbe →</button>
     </div>
@@ -1096,7 +1149,7 @@
       <div class="pay-act">
         <button type="submit" class="btn btn-o pay-cta" id="s-submit"></button>
         <p class="pay-fine" id="s-fine">Platbu bezpečne spracuje Stripe. Predplatné zrušíš jedným klikom v účte.</p>
-        <p class="pay-fine">Objednávkou súhlasíš s <a href="obchodne-podmienky.html" target="_blank">obchodnými podmienkami</a> a <a href="reklamacny-poriadok.html" target="_blank">reklamačným poriadkom</a> a berieš na vedomie <a href="ochrana-sukromia.html" target="_blank">zásady ochrany súkromia</a>.</p>
+        <p class="pay-fine">Platí <a href="reklamacny-poriadok.html" target="_blank">reklamačný poriadok</a>, berieš na vedomie <a href="ochrana-sukromia.html" target="_blank">zásady ochrany súkromia</a>.</p>
         <p class="pay-fine">Potrebuješ pomôcť? <a href="podpora.html">podpora@granula.sk</a></p>
         <div class="co-ann" id="s-ann" hidden><b>Objednávky čoskoro</b> <span class="star" aria-hidden="true"></span> Otázky? Napíš nám na <a href="mailto:podpora@granula.sk">podpora@granula.sk</a></div>
       </div>

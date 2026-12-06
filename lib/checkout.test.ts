@@ -7,7 +7,7 @@ const DPD_SHOP: DeliveryPoint = { id: 'SK21286', name: 'Pavel Lóška Cyklo-Špo
 const DPD_BOX: DeliveryPoint = { ...DPD_SHOP, id: 'SK23096', name: 'AlzaBox', kind: 'box' };
 const find = async (_s: string, id: string) => [DPD_SHOP, DPD_BOX].find((p) => p.id === id) ?? null;
 const DEL = { method: 'dpd_pickup', firstName: 'Ján', lastName: 'Novák', email: 'Jan.Novak@Example.sk', phone: '0905 123 456', point: { id: 'SK21286', name: 'podvrh', street: 'podvrh' }, address: { street: 'Hlavná 5', zip: '040 01', city: 'Košice' } };
-const IN = { answers: ANSWERS, plan: 'mesiac', bag: '9', delivery: DEL };
+const IN = { answers: ANSWERS, plan: 'mesiac', bag: '9', delivery: DEL, terms: true };
 
 describe('prepareCheckout', () => {
   test('cena, D a doprava zo servera; údaje miesta z FHB, nie z prehliadača', async () => {
@@ -27,6 +27,17 @@ describe('prepareCheckout', () => {
     await expect(prepareCheckout({ ...IN, bag: '18', delivery: { ...DEL, method: 'packeta_point' } }, { findPoint: find })).rejects.toThrow(/neponúka/);
     await expect(prepareCheckout({ ...IN, bag: '18', delivery: { ...DEL, point: { id: 'SK23096' } } }, { findPoint: find })).rejects.toThrow(/nie box/);
     expect((await prepareCheckout({ ...IN, bag: '9', delivery: { ...DEL, point: { id: 'SK23096' } } }, { findPoint: find })).point?.kind).toBe('box');
+  });
+  test('súhlas s VOP povinný (12/2026); súhlasy idú do metadát Stripe', async () => {
+    const { terms: _t, ...noTerms } = IN;
+    await expect(prepareCheckout(noTerms, { findPoint: find })).rejects.toThrow(/obchodnými podmienkami/);
+    await expect(prepareCheckout({ ...IN, terms: 'ano' }, { findPoint: find })).rejects.toThrow(CheckoutError);
+    const p = await prepareCheckout({ ...IN, news: true }, { findPoint: find });
+    const md = sessionParams(p, { customerId: 'c', dogId: 'd', addressId: 'a' }, { origin: 'https://granula.sk', stripeCustomerId: 'cus_1', productName: 'X' }).metadata!;
+    expect(md).toMatchObject({ terms_v: '2026-12', news: '1' });
+    expect(Date.parse(String(md.terms))).not.toBeNaN();
+    const p0 = await prepareCheckout(IN, { findPoint: find });
+    expect(p0.news).toBe(false);
   });
   test('miesto, ktoré FHB nepozná → chyba s výzvou vybrať iné', async () => {
     await expect(prepareCheckout({ ...IN, delivery: { ...DEL, point: { id: 'SK00000' } } }, { findPoint: find })).rejects.toThrow(/nie je dostupné/);

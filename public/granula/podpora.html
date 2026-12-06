@@ -30,11 +30,11 @@
 .sp-mail p{font-size:14px;line-height:1.5}
 .sp-topics .wrap{display:flex;flex-direction:column;gap:24px}
 .sp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.sp-topic{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px 20px 48px;border:2px solid var(--n);background:var(--ml);color:var(--n);text-decoration:none}
+.sp-topic{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px 20px 22px;border:2px solid var(--n);background:var(--ml);color:var(--n);text-decoration:none}
 .sp-topic b{font-size:17px;font-weight:900;text-transform:uppercase;line-height:1.15}
 .sp-topic span{font-size:14px;line-height:1.45}
 .sp-topic i{position:absolute;left:20px;bottom:16px;font-style:normal;font-weight:900;font-size:20px}
-.sp-topic:hover{background:var(--k);color:var(--m)}
+
 .sp-tips{font-size:14px;line-height:1.5}
 .sp-tips b{font-weight:800}
 .qa{border-bottom:2px solid var(--n)}
@@ -87,9 +87,8 @@
     <div class="sp-mail">
       <span class="sticker st-o" style="--t:5deg">Píš nám!</span>
       <span class="t">E-mail podpory</span>
-      <a class="addr" href="mailto:podpora@granula.sk">podpora@granula.sk</a>
+      <span class="addr">podpora@granula.sk</span>
       <div class="btns">
-        <a class="btn btn-o" href="mailto:podpora@granula.sk">Napísať e-mail →</a>
         <button type="button" class="copy-btn" data-copy="podpora@granula.sk">Kopírovať adresu</button>
       </div>
     </div>
@@ -102,7 +101,7 @@
       <div class="eyebrow">S čím potrebuješ pomôcť?</div>
       <h2 class="h2">Vyber tému, <span class="ac">predmet doplníme.</span></h2>
     </div>
-    <div class="sp-grid"><a class="sp-topic" href="mailto:podpora@granula.sk?subject=Objedn%C3%A1vka%20a%20doru%C4%8Denie"><b>Objednávka a doručenie</b><span>Kde je moje vrecko, zmena adresy alebo výdajného miesta.</span><i aria-hidden="true">→</i></a><a class="sp-topic" href="mailto:podpora@granula.sk?subject=Predplatn%C3%A9"><b>Predplatné</b><span>Posunúť doručenie, zmeniť veľkosť vreca alebo receptúru, pozastaviť či zrušiť.</span><i aria-hidden="true">→</i></a><a class="sp-topic" href="mailto:podpora@granula.sk?subject=K%C5%95menie%20a%20prechod"><b>Kŕmenie a prechod</b><span>Dávka, prechod na nové granule, citlivé bruško alebo vyberavý jedák.</span><i aria-hidden="true">→</i></a><a class="sp-topic" href="mailto:podpora@granula.sk?subject=Reklam%C3%A1cia"><b>Reklamácia</b><span>Poškodené alebo nesprávne vrecko. Pripoj fotku, vyriešime to.</span><i aria-hidden="true">→</i></a></div>
+    <div class="sp-grid"><div class="sp-topic"><b>Objednávka a doručenie</b><span>Kde je moje vrecko, zmena adresy alebo výdajného miesta.</span></div><div class="sp-topic"><b>Predplatné</b><span>Posunúť doručenie, zmeniť veľkosť vreca alebo receptúru, pozastaviť či zrušiť.</span></div><div class="sp-topic"><b>Kŕmenie a prechod</b><span>Dávka, prechod na nové granule, citlivé bruško alebo vyberavý jedák.</span></div><div class="sp-topic"><b>Reklamácia</b><span>Poškodené alebo nesprávne vrecko. Pripoj fotku, vyriešime to.</span></div></div>
   </div>
 </section>
 
@@ -113,14 +112,17 @@
       <h2 class="h2">Možno nájdeš <span class="ac">odpoveď tu.</span></h2>
     </div>
     <div class="qa">
-      <details><summary>Ako viete, čo je pre môjho psa najlepšie?<i aria-hidden="true">+</i></summary><p>Z plemena, veku, váhy, postavy a pohybu tvojho psa. Granule vyberieme podľa odporúčaní, ktoré vznikli s veterinármi, a dávku spočítame na gramy.</p></details>
-      <details><summary>Čím sú granule na mieru iné?<i aria-hidden="true">+</i></summary><p>Granule aj dávka sedia konkrétnemu psovi, nie „priemernému psovi“ z tabuľky na vrecku.</p></details>
-      <details><summary>Ako často mi príde nové vrecko?<i aria-hidden="true">+</i></summary><p>Podľa toho, koľko denne zje. Ďalšie pošleme tak, aby prišlo skôr, než sa to staré minie.</p></details>
-      <details><summary>Ako prejsť na nové granule?<i aria-hidden="true">+</i></summary><p>Postupne. Približne 7 až 10 dní pridávaj do starého krmiva čoraz viac Granuly, kým nezostane len ona.</p></details>
-      <details><summary>Kto granule vyrába?<i aria-hidden="true">+</i></summary><p>Slovenský výrobca krmív, ktorý sa im venuje od roku 1992. Receptúry navrhli veterinári so zameraním na výživu psov.</p></details>
-          <details><summary>Ako zmením alebo zruším predplatné?<i aria-hidden="true">+</i></summary><p>Napíš nám na <a href="mailto:podpora@granula.sk">podpora@granula.sk</a> z e-mailu, ktorý si zadal pri objednávke. Doručenie posunieme, zmeníme veľkosť vreca či receptúru, alebo predplatné zrušíme.</p></details>
+      <details><summary>Ako viete, čo je pre môjho psa najlepšie?<i aria-hidden="true">+</i></summary><p>Konfigurátor sme postavili na veterinárnych odporúčaniach a štúdiách o výžive psov. V 7 krokoch sa spýta na meno a pohlavie, plemeno a váhu, vek, pohyb počas dňa, kastráciu a postavu, alergie a na to, čo chceš u psa riešiť (trávenie, srsť, kĺby, váhu, zápach…).</p><p>Z odpovedí určí veľkostnú kategóriu a životnú fázu psa (šteňa, dospelý, senior) a vylúči receptúry so surovinami, ktoré mu nesedia. Potom vyberie granule podľa odporúčaní, ktoré vznikli s veterinármi: napríklad pri citlivom trávení receptúru s jedným druhom mäsa, pri nadváhe tú s najmenej tukom.</p><p>Dennú dávku počíta na gramy. Pokojovú potrebu energie násobí podľa veku, kastrácie a aktivity podľa veterinárnych odporúčaní WSAVA a AAHA. Výdatnosť granúl počítame rovnicou NRC 2006, ktorú odporúča európska federácia výrobcov krmív FEDIAF.</p></details>
+      <details><summary>Čím sú granule na mieru iné?<i aria-hidden="true">+</i></summary><p>Granule aj dávka sedia konkrétnemu psovi, nie „priemernému psovi“ z tabuľky na balení. Dávku nepočítame z rozpätia „10–20 kg“, ale z presnej váhy, veku, aktivity a postavy tvojho psa a výsledok vidíš v gramoch na deň.</p><p>Keď sa pes zmení (zostarne, priberie alebo je aktívnejší), v Granula Portáli zmeníš váhu či receptúru a dávku prepočítame.</p></details>
+      <details><summary>Aké sú veľkosti balení?<i aria-hidden="true">+</i></summary><p>Granule sú v troch veľkostiach balenia: 4&nbsp;kg, 9&nbsp;kg a 2&nbsp;×&nbsp;9&nbsp;kg (18&nbsp;kg). Väčšie balenie vychádza lacnejšie na kilogram: pri 9&nbsp;kg ušetríš 5&nbsp;%, pri 2&nbsp;×&nbsp;9&nbsp;kg 11&nbsp;% oproti 4&nbsp;kg.</p><p>Vo výsledku konfigurátora pri každej veľkosti uvidíš, koľko dní vydrží pri dennej dávke tvojho psa, a odporučíme tú, ktorá vydrží najbližšie k 30 dňom.</p></details>
+      <details><summary>Ako často mi príde nové balenie?<i aria-hidden="true">+</i></summary><p>S Bezodnou Granulou podľa toho, koľko tvoj pes denne zje. Interval vypočítame z dennej dávky a veľkosti balenia (napríklad každých 37 dní) a ďalšie balenie pošleme tak, aby prišlo asi 4 dni predtým, ako sa súčasné minie.</p><p>Bezodná Granula má 10&nbsp;% zľavu a dopravu na výdajné miesto zadarmo. Je bez viazanosti: v Granula Portáli dodávku posunieš, preskočíš, pozastavíš alebo predplatné zrušíš.</p></details>
+      <details><summary>Ako prejsť na nové granule?<i aria-hidden="true">+</i></summary><p>Postupne, počas 2–3 týždňov. Nové granule primiešavaj k starým a ich podiel zvyšuj po krokoch: 10&nbsp;%, 25&nbsp;%, 50&nbsp;%, 75&nbsp;%, 90&nbsp;% a nakoniec 100&nbsp;%, každý krok asi 3 dni. Psovi s citlivým trávením nechaj na každý krok 5–7 dní.</p><p>Percentá počítaj z gramov, nie z odmerky: podiel starých granúl z ich dennej dávky, podiel nových z dávky, ktorú ti vypočítame. Ďalší krok urob, až keď má pes pevnú stolicu. Keď stolica zmäkne, vráť sa o krok späť. Pri krvi v stolici, zvracaní alebo hnačke dlhšej ako 1 deň choď k veterinárovi.</p><p>Ku každému baleniu dávame PDF návod „Ako úspešne prejsť na nové granule“, ktorý sme pripravili v spolupráci s veterinármi. Podrobne aj s príkladmi to opisuje náš článok <a href="blog/ako-spravne-prejst-na-nove-granule/">Ako prejsť na nové granule bez hnačky</a>.</p></details>
+      <details><summary>Kto granule vyrába?<i aria-hidden="true">+</i></summary><p>Granule sa vyrábajú v Prešove na východnom Slovensku.</p></details>
+      <details><summary>Kto navrhol receptúry?<i aria-hidden="true">+</i></summary><p>Receptúry navrhli veterinári so zameraním na výživu psov. Konfigurátor vyberá granule a počíta dávku podľa veterinárnych odporúčaní (WSAVA, AAHA, NRC 2006) a návod na prechod na nové granule sme pripravili v spolupráci s veterinármi.</p></details>
+      <details><summary>Čo ak Granula môjmu psovi nebude chutiť?<i aria-hidden="true">+</i></summary><p>Máš garanciu spokojného psa. Ak mu prvé balenie nebude chutiť, do 15 dní od doručenia vyplň formulár na webe a balenie pošli späť. Vyberieš si: pošleme inú receptúru zadarmo, alebo ti vrátime peniaze. Podrobnosti sú v <a href="garancia.html">podmienkach garancie</a>.</p></details>
+          <details><summary>Ako zmením alebo zruším predplatné?<i aria-hidden="true">+</i></summary><p>V <a href="ucet.html">Granula Portáli</a> sa prihlásiš e-mailom, ktorý si zadal pri objednávke (pošleme ti kód, heslo netreba). Dodávku tam posunieš, preskočíš alebo pozastavíš, zmeníš receptúru, veľkosť balenia, váhu psa či adresu a predplatné zrušíš jedným klikom. Ak si nevieš rady, napíš nám na <b>podpora@granula.sk</b> z e-mailu, ktorý si zadal pri objednávke.</p></details>
       <details id="doprava"><summary>Ako dlho trvá doručenie a koľko stojí?<i aria-hidden="true">+</i></summary><p>Na výdajné miesto (Packeta alebo DPD) 2 až 3 pracovné dni, kuriérom SPS na adresu 1 až 2 pracovné dni. S predplatným je doručenie na výdajné miesto zadarmo a kuriér stojí 1,90&nbsp;€ (pri 18&nbsp;kg 3,90&nbsp;€). Pri jednorazovej objednávke stojí výdajné miesto 3,90&nbsp;€ (pri 18&nbsp;kg 4,90&nbsp;€) a kuriér od 4,90&nbsp;€.</p></details>
-      <details id="reklamacia"><summary>Prišlo poškodené alebo nesprávne vrecko. Čo teraz?<i aria-hidden="true">+</i></summary><p>Odfoť ho aj s etiketou a pošli nám fotku na <a href="mailto:podpora@granula.sk">podpora@granula.sk</a> spolu s číslom objednávky. Ozveme sa s riešením. Podrobnosti sú v <a href="reklamacny-poriadok.html">reklamačnom poriadku</a>.</p></details>
+      <details id="reklamacia"><summary>Prišlo poškodené alebo nesprávne vrecko. Čo teraz?<i aria-hidden="true">+</i></summary><p>Odfoť ho aj s etiketou a pošli nám fotku na <b>podpora@granula.sk</b> spolu s číslom objednávky. Ozveme sa s riešením. Podrobnosti sú v <a href="reklamacny-poriadok.html">reklamačnom poriadku</a>.</p></details>
     </div>
   </div>
 </section>
@@ -134,7 +136,7 @@
         <div class="fq-copy"><h2 class="display" id="fq-h">Máš otázky?</h2><p>Naša zákaznícka podpora ti rada pomôže s výberom granúl, dávkou aj objednávkou.</p><p class="fq-who"><b>Viktoria Vincentová</b><span>Manažérka spokojnosti zákazníkov</span></p></div>
       </div>
       <ul class="fq-list">
-        <li><span class="fq-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>E-mail</small><a href="mailto:podpora@granula.sk">podpora@granula.sk</a></span></li>
+        <li><span class="fq-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>E-mail</small><b>podpora@granula.sk</b></span></li>
         <li><span class="fq-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Kedy sme tu</small><b>Po–Pi 9:00–18:00</b></span></li>
         <li><span class="fq-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/></svg></span><span><small>Centrum podpory</small><a href="podpora.html">Časté otázky a témy →</a></span></li>
       </ul>
@@ -144,10 +146,11 @@
     <div class="about">
       <span class="logo">Granula!</span>
       <p>Granule na mieru pre jedného konkrétneho psa. Receptúry navrhnuté s veterinármi, dávka na gramy, vrecko až k dverám.</p>
+      <div class="foot-soc" aria-label="Granula na sociálnych sieťach"><a href="https://www.instagram.com/granula.sk" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a><a href="https://www.facebook.com/granula.sk" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@granula.sk" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.8 3.8v3.1c-1.4.1-2.6-.3-3.8-1v6.1c0 3.9-4.2 6.3-7.5 4.4-2.1-1.2-3-3.7-2.2-6 .9-2.4 3.3-3.6 5.8-3.1v3.2c-.4-.1-.8-.2-1.2-.1-1.2.1-2.1 1.2-1.9 2.4.2 1.4 1.7 2.2 3 1.6.9-.4 1.3-1.2 1.3-2.2V3z" fill="currentColor"/></svg></a></div>
     </div>
     <div class="cols">
       <nav aria-label="Granula"><span class="t"><span class="star" aria-hidden="true"></span>GRANULA</span><a href="index.html#suroviny">Suroviny</a><a href="granule-na-mieru.html">Granule na mieru</a><a href="blog/">Blog</a><a href="nas-pribeh.html">Náš príbeh</a></nav>
-      <nav aria-label="Pomoc"><span class="t"><span class="star" aria-hidden="true"></span>POMOC</span><a href="index.html#otazky">Otázky</a><a href="podpora.html#doprava">Doprava</a><a href="podpora.html">Podpora</a></nav>
+      <nav aria-label="Pomoc"><span class="t"><span class="star" aria-hidden="true"></span>POMOC</span><a href="index.html#otazky">Otázky</a><a href="podpora.html">Podpora</a></nav>
       <nav aria-label="Právne"><span class="t"><span class="star" aria-hidden="true"></span>PRÁVNE</span><a href="obchodne-podmienky.html">Všeobecné obchodné podmienky</a><a href="reklamacny-poriadok.html">Reklamačný poriadok</a><a href="ochrana-sukromia.html">Zásady ochrany súkromia</a><a href="garancia.html">Garancia spokojného psíka</a><a href="#" data-cookie-settings>Nastavenia cookies</a><a class="foot-wd" href="odstupenie.html">Odstúpiť od zmluvy tu</a></nav>
     </div>
   </div>

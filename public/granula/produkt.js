@@ -10,14 +10,39 @@
   var breed = $("pd-breed"), age = $("pd-age"), kg = $("pd-kg");
 
   // galéria: klik na náhľad prepne hlavnú fotku; s jednou fotkou sa riadok náhľadov skryje
-  var thumbs = root.querySelectorAll(".pd-thumbs button");
+  // šípky ‹ › a indikátor ●○○ v hlavnom obrázku; snímka s data-kind="table" je porovnávacia tabuľka v kóde (P2)
+  var thumbs = [].slice.call(root.querySelectorAll(".pd-thumbs button")), cur = 0;
+  var main = root.querySelector(".pd-main"), dots = root.querySelector(".pd-dots"), table = $("pd-table");
   root.querySelector(".pd-thumbs").hidden = thumbs.length < 2;
-  thumbs.forEach(function (b) {
-    b.addEventListener("click", function () {
-      $("pd-main").src = b.dataset.src; $("pd-main").alt = b.dataset.alt || "";
-      thumbs.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+  dots.innerHTML = thumbs.map(function () { return "<i></i>"; }).join("");
+  function show(i) {
+    cur = (i + thumbs.length) % thumbs.length;
+    var b = thumbs[cur], isTable = b.dataset.kind === "table";
+    main.classList.toggle("is-table", isTable);
+    table.hidden = !isTable;
+    if (!isTable) { $("pd-main").src = b.dataset.src; $("pd-main").alt = b.dataset.alt || ""; }
+    thumbs.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+    [].forEach.call(dots.children, function (d, j) { d.classList.toggle("on", j === cur); });
+  }
+  thumbs.forEach(function (b, i) { b.addEventListener("click", function () { show(i); }); });
+  root.querySelector(".pd-prev").addEventListener("click", function () { show(cur - 1); });
+  root.querySelector(".pd-next").addEventListener("click", function () { show(cur + 1); });
+  // potiahnutie prstom na mobile
+  var x0 = null;
+  main.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  main.addEventListener("touchend", function (e) {
+    if (x0 === null || main.classList.contains("is-table")) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1));
+  });
+  // (?) pri kritériách tabuľky: vysvetlenie pod názvom
+  root.querySelectorAll(".ct-q").forEach(function (q) {
+    q.addEventListener("click", function () {
+      var tip = $(q.getAttribute("aria-controls")), open = q.getAttribute("aria-expanded") !== "true";
+      q.setAttribute("aria-expanded", String(open)); tip.hidden = !open;
     });
   });
+  show(0);
 
   // garancia: „Ako to funguje?“ otvorí okno s podmienkami
   var gd = $("gd"), gdBtn = root.querySelector(".pd-gar-l");
