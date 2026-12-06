@@ -35,6 +35,17 @@
 .q-title:focus{outline:none}
 .q-lead{font-size:16px;line-height:1.5}
 .q-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:680px}
+/* veľké monitory (zadanie 12/2026): otázka v strede ľavej plochy, nie prilepená k okraju; širší bočný panel */
+@media (min-width:1400px){
+  .split > .pane{padding-inline:clamp(64px,5vw,120px)}
+  .split .q-body,.split .q-nav{width:100%;max-width:720px;margin-inline:auto}
+  .split > aside{width:clamp(440px,25vw,620px)}
+}
+@media (min-width:1900px){
+  .split .q-body,.split .q-nav{max-width:840px}
+  .split .q-title{font-size:50px}
+  .split .q-lead{font-size:18px}
+}
 .back{font:800 16px/1 var(--font);color:var(--n);text-decoration:none;padding:12px 0;background:none;border:0;cursor:pointer}
 .back:hover{color:var(--k)}
 .next{min-height:52px;padding:14px 26px}
@@ -509,6 +520,12 @@
 .rh .swap-list button[aria-pressed="true"]{border-color:var(--n)}
 .rh .swap-cmp{color:var(--n)}
 .rm{padding:48px 80px 64px;display:flex;flex-direction:column;gap:32px;max-width:1120px;width:100%}
+/* veľké monitory (12/2026): výsledok v jednom strednom stĺpci 1280 px (hlavička, balenia, prechod aj porovnanie zarovnané) */
+@media (min-width:1500px){
+  .rh > *{width:100%;max-width:1280px;margin-inline:auto}
+  .rm{max-width:1280px;margin-inline:auto;padding-inline:0}
+  .rm-tr{max-width:1280px;padding-inline:0}
+}
 .rm-bags{display:flex;flex-direction:column;gap:16px}
 .rm-h{font-size:28px;font-weight:900;text-transform:uppercase}
 .rm-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-top:6px}
