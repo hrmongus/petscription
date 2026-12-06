@@ -84,3 +84,22 @@ describe('SKU (SPEC P0)', () => {
     expect(() => skuItems('x', '4')).toThrow();
   });
 });
+
+describe('zadanie 12/2026', () => {
+  test('odporúčané balenie: najbližšie k 30 dňom (pri zhode dlhšie)', () => {
+    for (const kg of [3, 8, 17, 35, 60]) {
+      const { result } = computeServer({ ...BRUNO, breed: 'krizenec-stredny', kg });
+      const best = Math.min(...result.bags.map((b) => Math.abs(b.days - 30)));
+      const rec = result.bags.find((b) => b.bag.id === result.recBag)!;
+      expect(Math.abs(rec.days - 30)).toBe(best);
+    }
+  });
+  test('schéma: Neviem, Iné s textom a vylúčenými receptúrami, zameranie Zápach', () => {
+    const { answers, result } = computeServer({ ...BRUNO, allergies: ['ine'], allergyOther: 'losos', exclude: ['morka-hus-kacica'], focus: ['zapach'] });
+    expect(answers.exclude).toEqual(['morka-hus-kacica']);
+    expect(result.product!.id).not.toBe('morka-hus-kacica');
+    expect(computeServer({ ...BRUNO, allergies: ['neviem'] }).answers.allergies).toEqual(['neviem']);
+    // neznáme id receptúry v exclude schéma odmietne
+    expect(() => computeServer({ ...BRUNO, exclude: ['nie-je'] })).toThrow();
+  });
+});

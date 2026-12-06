@@ -470,3 +470,17 @@ Každá položka čaká na potvrdenie, kým nie je označená ✅.
     - **Adresa zákazníka aj pri výdajnom mieste:** checkout, `/ucet` aj admin ju vyžadujú pri každom spôsobe doručenia; ide do FHB `recipient.address`, miesto ostáva v `delivery_point`. V DB: `addresses.street/city/zip` = vždy zákazník, nové `point_street/point_city/point_zip` = miesto (migrácia `20261124120000_p1_customer_address_at_pickup`). Staršie objednávky bez adresy zákazníka idú do FHB s adresou miesta ako doteraz.
     - **PSČ sa kontroluje pred platbou** (prehliadač aj server, `public/granula/psc.js` + `lib/psc.ts`): zoznam Slovenskej pošty (obce, ulice, pošty; stav 29. 10. 2026) + PSČ výdajných miest dopravcov z FHB; 71 obcí s PSČ podľa súpisného čísla (v zozname pošty chýbajú) sa prijme podľa názvu obce. Aktualizácia `scripts/psc-update.py`.
     - **Notifikácie** (`notification` v create order, URL s tokenom) fungujú od kroku 2: prijatie sa zapíše do `fhb_events` (`notify.*`), stav sa vždy berie z `GET /order`. Overené naostro 24. 11. (#18 delivered, #19 sent).
+
+**Zadanie zmien, december 2026** (plán a stav: `ZADANIE-DEC-2026.md`)
+
+39. **Rozhodnutia k zadaniu 12/2026 (potvrdené používateľom 6. 12., okrem bodov označených „navrhnuté“):**
+    - **Odporúčané balenie** = najbližšie k 30 dňom, pri zhode dlhšie (`PARAMS.targetBagDays = 30`, `recBag` v engine.js).
+    - **Alergia „Iné“:** voľný text → `/api/allergy-match` (`lib/allergy-match.ts`): Claude API (`claude-opus-5-5`, štruktúrovaný JSON, serverový záložný model `fallbacks: "default"`), bez `ANTHROPIC_API_KEY` alebo pri chybe textové porovnanie so zložením receptúr. Výsledok ide do odpovedí ako `allergyOther` + `exclude` (id receptúr); server ich overí whitelistom (`AnswersSchema`) a engine receptúry z `exclude` vylúči. Endpoint nie je za prepínačom predaja (dotazník funguje aj pri predregistrácii), limit 12 požiadaviek/min na IP.
+    - **„Neviem“ pri alergiách** = rovnaká logika ako „Nemá alergie“ (hodnota `neviem`).
+    - **Aktivita:** Neaktívny = `doma`, Mierne aktívny = `mesto`, Aktívny = `sport`, Super aktívny = `praca` (hodnoty a faktory engine bez zmeny).
+    - **Porovnávacia tabuľka** je v kóde ako 2. snímka galérie produktu.
+    - **Súhlasy pred platbou** (VOP povinný, novinky nepovinný) bez databázy, iba v metadátach Stripe: `terms` (čas servera ISO), `terms_v` (`CONSENT_VERSION` v `lib/checkout.ts`, teraz `2026-12`), `news` (`1`/`0`). Server bez `terms: true` checkout odmietne.
+    - **Navrhnuté:** samostatné políčko pripomenutia nedokončenej objednávky zadanie zrušilo; pripomenutie (Klaviyo „Started Checkout“) sa teraz posiela iba so súhlasom s novinkami (`reminder = news`, doklad `REMINDER_TEXT` = text políčka noviniek v `quiz_sessions`). Bez tohto by sa pripomenutia neposielali vôbec.
+    - **Sociálne siete:** instagram.com/granula.sk, facebook.com/granula.sk, tiktok.com/@granula.sk.
+    - **Podporné články:** zdroje `content/blog/_podpora/*.md`, generuje `build.py` do `/podpora/<slug>/` (náhľady `/podpora/nahlad/`, noindex), zoznam na stránke Podpora; v redakcii záložky Blog / Support, rovnaký tok (koncept → náhľad → schválenie). Kontrola iba `SUPPORT_RULES` (bez GEO pravidiel blogu). Obsah dodá Granula, zatiaľ vzorový koncept.
+    - **„Vrece/vrecko“ → „balenie“** v texte všade (web, portál, e-maily, admin, blog); mená súborov, id a URL bez zmeny.

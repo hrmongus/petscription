@@ -518,3 +518,8 @@ Celé prihlásenie s 2FA som neprešiel: vytvoriť testovací admin účet v pro
 - **Dotazník, kastrácia (30. 11.):** „i“ pri otázke „Je kastrovaný?“ rozbalí vetu „Po kastrácii pes spáli denne asi o desatinu menej energie, preto mu podľa toho upravíme dávku, aby nepriberal.“ (engine: faktor 1,6 vs. 1,8 ≈ −11 %). `kviz.js?v=20261130c`.
 - **Dotazník, alergie (30. 11.):** „Na nič nie je alergický“ → „Nič / Neviem“ (aj chybová hláška: „Ak nemá alergiu alebo nevieš, daj „Nič / Neviem“.“); hodnota `ziadne` a výpočet bez zmeny. `kviz.js?v=20261130d`.
 - **Výsledok (30. 11.):** „… neznáša tento proteín?“ (výmena receptúry) zatiaľ skryté, mätúce. Prepínač `SWAP_OFF` v kviz.js, kód ostáva; skôr uložená výmena receptúry sa zruší (bez tlačidla by ju zákazník nevidel ani nevrátil). `kviz.js?v=20261130e`.
+
+## Zadanie zmien, december 2026 (6. 12. 2026)
+
+Všetkých 46 bodov z `ZADANIE-DEC-2026.md` hotových (rozhodnutia SPEC §10.39): landing (galéria so šípkami a tabuľkou porovnania v kóde, Bezodná Granula, FAQ, pätička so sieťami), konfigurátor (aktivita, alergie Neviem / Iné cez Claude API, poradie, Zápach), výsledok (prechod na nové granule s PDF návodom, väčšie dni, odporúčanie k 30 dňom), objednávka (Bezodná Granula, kroky 1–3, adresa navrchu, Granula Portál, súhlasy v Stripe), podpora (e-mail bez mailto, podporné články + redakcia Blog/Support), „balenie“ všade, veľké monitory. Testy 220, typecheck, web aj admin build OK.
+- **Treba doplniť:** `ANTHROPIC_API_KEY` vo Vercel (web) pre AI pri alergii „Iné“; dovtedy textové porovnanie. Texty podporných článkov (vzor: `content/blog/_podpora/ako-pozastavit-alebo-zmenit-bezodnu-granulu.md`).
