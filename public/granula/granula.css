@@ -462,25 +462,21 @@ section[id]{scroll-margin-top:96px}
 .pd-main{position:relative;aspect-ratio:1/1;border:2px solid var(--n);background:var(--ml);overflow:hidden;
   width:min(100%,calc(100vh - 290px));min-width:min(100%,420px);margin-inline:auto} /* P1: hlavná fotka + miniatúry na prvej obrazovke */
 .pd-gal .pd-thumbs{width:min(100%,calc(100vh - 290px));min-width:min(100%,420px);margin-inline:auto}
-.pd-main.is-table{aspect-ratio:auto;overflow:visible;width:100%;background:var(--m)}
+.pd-main.is-table{background:var(--m)}
 .pd-main.is-table > img{display:none}
 /* šípky a indikátor v hlavnom obrázku */
 .pd-arw{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:44px;height:44px;border:2px solid var(--n);background:var(--ml);color:var(--n);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
 .pd-arw:hover{background:var(--n);color:var(--m)}
 .pd-prev{left:10px}.pd-next{right:10px}
-/* tabuľka je vyššia a širšia ako fotka: šípky ostávajú presne tam, kde sú pri fotkách (stred štvorca fotky), nesmú skákať */
-.pd-gal{container-type:inline-size;--pdw:max(min(100cqw,calc(100vh - 290px)),min(100cqw,420px))}
-.pd-main.is-table .pd-arw{top:calc(var(--pdw) / 2 - 2px);transform:translateY(-50%)}
-.pd-main.is-table .pd-prev{left:calc((100cqw - var(--pdw)) / 2 + 10px)}
-.pd-main.is-table .pd-next{right:calc((100cqw - var(--pdw)) / 2 + 10px)}
-.pd-main.is-table .pd-table{padding-inline:calc((100cqw - var(--pdw)) / 2 + 64px)}
 .pd-dots{position:absolute;left:0;right:0;bottom:12px;z-index:3;display:flex;justify-content:center;gap:8px;pointer-events:none}
 .pd-dots i{width:10px;height:10px;border-radius:50%;border:2px solid var(--n);background:var(--ml)}
 .pd-dots i.on{background:var(--n)}
-.pd-main.is-table .pd-dots{position:static;padding:4px 0 14px}
 /* porovnávacia tabuľka v galérii (P2, kód namiesto obrázka) */
-.pd-table{padding:22px 18px 6px;display:flex;flex-direction:column;gap:14px}
-.ct-top{display:flex;flex-direction:column;gap:6px;padding:0 50px}
+/* tabuľka je v rovnakom štvorci ako fotky (nič neposkočí); produkt.js ju zmenší (zoom), aby sa zmestila, na mobile sa posúva zvisle */
+.pd-table{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
+.pd-table[hidden]{display:none}
+.pd-fit{padding:22px 62px 36px;display:flex;flex-direction:column;gap:14px;margin:auto;flex:none}
+.ct-top{display:flex;flex-direction:column;gap:6px}
 .ct-h{font-size:clamp(26px,3vw,38px);line-height:1}
 .ct-h span{color:var(--k)}
 .ct-scroll{overflow-x:auto}
@@ -516,7 +512,7 @@ section[id]{scroll-margin-top:96px}
 @media (max-width:640px){
   .pd-main,.pd-gal .pd-thumbs{width:100%;min-width:0}
   .pd-arw{width:38px;height:38px}
-  .pd-table,.pd-main.is-table .pd-table{padding:16px 10px 4px}
+  .pd-fit{padding:16px 10px 34px}
   .ct-top{padding:0 44px}
   .ct{font-size:12px}
   .ct thead th{font-size:9px;letter-spacing:.02em;padding:8px 2px 6px}

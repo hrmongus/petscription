@@ -15,11 +15,26 @@
   var main = root.querySelector(".pd-main"), dots = root.querySelector(".pd-dots"), table = $("pd-table");
   root.querySelector(".pd-thumbs").hidden = thumbs.length < 2;
   dots.innerHTML = thumbs.map(function () { return "<i></i>"; }).join("");
+  // tabuľka v štvorci fotky: obsah sa zabalí do .pd-fit a zmenší (zoom), aby sa zmestil; ak by bol príliš malý, posúva sa zvisle
+  var fit = document.createElement("div"); fit.className = "pd-fit";
+  while (table.firstChild) fit.appendChild(table.firstChild);
+  table.appendChild(fit);
+  function fitTable() {
+    if (table.hidden) return;
+    var mob = window.matchMedia("(max-width:640px)").matches, bw = table.clientWidth, bh = table.clientHeight;
+    var d = mob ? bw : Math.max(bw, 760);
+    fit.style.zoom = 1; fit.style.width = d + "px";
+    var z = Math.min(bw / d, bh / fit.offsetHeight);
+    if (z < 0.62) z = bw / d;
+    fit.style.zoom = z;
+  }
+  window.addEventListener("resize", fitTable);
+  if (document.fonts) document.fonts.ready.then(fitTable);
   function show(i) {
     cur = (i + thumbs.length) % thumbs.length;
     var b = thumbs[cur], isTable = b.dataset.kind === "table";
     main.classList.toggle("is-table", isTable);
-    table.hidden = !isTable;
+    table.hidden = !isTable; fitTable();
     if (!isTable) { $("pd-main").src = b.dataset.src; $("pd-main").alt = b.dataset.alt || ""; }
     thumbs.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
     [].forEach.call(dots.children, function (d, j) { d.classList.toggle("on", j === cur); });
