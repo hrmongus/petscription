@@ -528,31 +528,47 @@ section[id]{scroll-margin-top:96px}
   .ct-c{gap:8px}
 }
 /* Bezodná Granula (O3) */
-/* Bezodná Granula: veľký nadpis, nekonečno s pohyblivým textom, 3 karty s číslom, ikonou a štítkami */
-.bz-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center}
-.bz-eye{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
-.bz-eye .star{width:18px;height:18px}
-.bz-title{font:900 clamp(48px,7vw,96px)/.95 var(--font);text-transform:uppercase;margin-top:18px}
+/* Bezodná Granula (návrh Granuly 12/2026): nadpis, nekonečno s pohyblivým textom (SVG SMIL), 3 karty, CTA */
+#bezodna .wrap{display:flex;flex-direction:column;gap:56px}
+.bz-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,620px);gap:48px;align-items:center}
+.bz-head{display:flex;flex-direction:column;gap:20px}
+.bz-eye{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.bz-star{width:20px;height:20px;flex:none;transform:rotate(15deg)}
+.bz-title{margin:0;font-weight:900;text-transform:uppercase;line-height:1;letter-spacing:-.015em;font-size:clamp(56px,6.7vw,96px)}
 .bz-title span{display:block;color:var(--k)}
-.bz-sub{font:900 clamp(22px,2.6vw,34px)/1.1 var(--font);text-transform:uppercase;margin-top:22px}
-.bz-lead{font-size:18px;line-height:1.55;margin-top:14px;max-width:480px}
-.bz-inf svg{display:block;width:100%;height:auto;overflow:visible}
-.bz-rt{font:900 21px var(--font);fill:var(--n);letter-spacing:.04em}
-.bz-cards{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
-.bz-cards li{position:relative;border:2px solid var(--n);background:var(--ml);padding:36px 28px 30px;display:flex;flex-direction:column;gap:12px}
-.bz-num{position:absolute;left:-12px;top:-20px;background:var(--o);font:900 22px/1 var(--font);padding:8px 10px 6px;transform:rotate(-3deg)}
-.bz-tags{position:absolute;right:18px;top:-20px;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
-.bz-tags span{background:var(--o);font-weight:900;font-size:14px;text-transform:uppercase;letter-spacing:.02em;padding:7px 12px 6px;transform:rotate(-2deg)}
-.bz-tags span + span{transform:rotate(1deg)}
-.bz-ico{width:72px;height:72px;background:var(--k);color:var(--ml);border:2px solid var(--n);display:flex;align-items:center;justify-content:center;transform:rotate(-3deg);margin-bottom:14px;box-shadow:3px 3px 0 var(--n)}
-.bz-ico svg{width:34px;height:34px}
-.bz-cards b{font:900 22px/1.1 var(--font);text-transform:uppercase}
-.bz-cards p{font-size:15px;line-height:1.6}
-.bz-cta{margin-top:40px;display:flex;justify-content:flex-end}
-@media (max-width:900px){.bz-top{grid-template-columns:1fr}.bz-inf{max-width:560px}.bz-cards{grid-template-columns:1fr;gap:34px}}
-@media (max-width:640px){.bz-lead{font-size:16px}.bz-cards li{padding:30px 18px 22px;flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:14px}
-  .bz-ico{width:56px;height:56px;margin:0}.bz-ico svg{width:28px;height:28px}.bz-cards li b{flex:1;min-width:0;font-size:19px}.bz-cards li p{flex-basis:100%;margin-left:70px;margin-top:-6px}
-  .bz-cta .btn{width:100%;justify-content:center}.bz-tags{flex-direction:row;top:-18px;right:8px}.bz-tags span{font-size:11px;padding:5px 8px 4px}}
+.bz-sub{font-weight:900;text-transform:uppercase;line-height:1;font-size:clamp(22px,2.2vw,32px)}
+.bz-lead{max-width:520px;font-size:20px;line-height:1.5}
+.bz-inf{justify-self:end;width:100%;max-width:620px}
+.bz-svg{display:block;width:100%;height:auto;overflow:visible}
+.bz-rt{font:900 22px var(--font);fill:#000}
+.bz-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-top:14px}
+.bz-cards article{position:relative;background:var(--ml);border:2px solid var(--n);padding:36px 28px 30px;display:flex;flex-direction:column;gap:18px}
+.bz-num{position:absolute;left:-12px;top:-18px;background:var(--o);color:var(--n);font-weight:900;line-height:1;font-size:26px;padding:7px 10px 6px;transform:rotate(var(--r))}
+.bz-tags{position:absolute;right:16px;top:-20px;display:flex;flex-direction:column;align-items:flex-end;gap:6px;z-index:1}
+.bz-tags span{background:var(--o);color:var(--n);font-weight:900;text-transform:uppercase;line-height:1.05;white-space:nowrap;font-size:18px;padding:9px 12px 8px;transform:rotate(var(--r))}
+.bz-ico{flex:none;width:72px;height:72px;box-sizing:border-box;background:var(--k);color:var(--m);border:2px solid var(--n);display:inline-flex;align-items:center;justify-content:center;transform:rotate(-4deg)}
+.bz-ico svg{width:40px;height:40px}
+.bz-txt{display:flex;flex-direction:column;gap:18px}
+.bz-cards h3{margin:0;font-weight:900;text-transform:uppercase;line-height:1.05;font-size:26px}
+.bz-cards p{margin:0;font-size:17px;line-height:1.5}
+.bz-cta{display:flex;justify-content:flex-end}
+.bz-cta .btn{min-height:56px;padding:0 28px;font-size:16px}
+@media (max-width:1100px){.bz-cards h3{font-size:22px}.bz-tags span{font-size:15px}}
+@media (max-width:900px){.bz-top{grid-template-columns:1fr}.bz-inf{justify-self:center;max-width:560px}.bz-cards{grid-template-columns:1fr;gap:22px}
+  .bz-cards article{flex-direction:row;gap:16px;align-items:flex-start;padding:26px 18px 20px}.bz-txt{gap:6px;min-width:0}}
+@media (max-width:640px){
+  #bezodna .wrap{gap:28px}
+  .bz-top{gap:14px}.bz-head{gap:14px}
+  .bz-eye{font-size:12px}.bz-star{width:18px;height:18px}
+  .bz-title{font-size:50px;letter-spacing:-.01em}.bz-title span{display:inline}
+  .bz-sub{font-size:24px;line-height:1.05}.bz-lead{font-size:17px}
+  .bz-inf{max-width:340px;margin-top:10px}.bz-rt{font-size:24px}
+  .bz-cards{padding-top:8px}
+  .bz-num{left:-8px;top:-14px;font-size:20px}
+  .bz-tags{flex-direction:row;align-items:center;right:-6px;top:-16px}.bz-tags span{font-size:13px;padding:6px 8px 5px}
+  .bz-ico{width:56px;height:56px}.bz-ico svg{width:30px;height:30px}
+  .bz-cards h3{font-size:19px}.bz-cards p{font-size:15px;line-height:1.45}
+  .bz-cta .btn{width:100%;justify-content:center;min-height:54px}}
 
 .pd-main img{width:100%;height:100%;object-fit:cover;display:block}
 .pd-thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
