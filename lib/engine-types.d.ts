@@ -22,6 +22,8 @@ declare module '*/public/granula/engine.js' {
     recommended: Product | null;
     swapped: boolean;
     dose: { product: Product; grams: number; me: number; raw: number } | null;
+    doses: { product: Product; grams: number; me: unknown; raw: number }[];
+    energy: { weight: number; rer: number; factor: number; basis: string; key: string; mult: number; kcal: number; steps: string[] };
     bags: BagResult[];
     recBag: string | null;
     notes: string[];
@@ -35,6 +37,7 @@ declare module '*/public/granula/engine.js' {
     BAGS: Bag[];
     compute(answers: Record<string, unknown>, params?: EngineParams): EngineResult;
     merge<T>(base: T, over: unknown): T;
+    profilPsa(answers: Record<string, unknown>, krok?: number, params?: EngineParams): { hodnoty: Record<string, number>; nasobok: number; [k: string]: unknown };
   };
   export default engine;
 }

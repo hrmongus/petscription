@@ -103,3 +103,81 @@ describe('zadanie 12/2026', () => {
     expect(() => computeServer({ ...BRUNO, exclude: ['nie-je'] })).toThrow();
   });
 });
+
+/* Denná potreba energie podľa FEDIAF 2025 (NAVRH-DAVKA.md, SPEC §10). */
+describe('energia psa (FEDIAF 2025)', () => {
+  const ADULT = { sex: 'pes', breed: null, kg: 20, years: '4', months: '0', weeks: '', activity: 'mesto', neutered: 'ano', body: 'akurat', focus: [], allergies: [] };
+  const run = (o: Record<string, unknown>) => engine.compute({ ...ADULT, ...o });
+  const perKg075 = (o: Record<string, unknown>) => run(o).energy.kcal / Math.pow(Number(o.kg ?? 20), 0.75);
+  const months = (m: number) => ({ years: String(Math.floor(m / 12)), months: String(m % 12) });
+
+  test('dospelý: kcal × kg^0,75 podľa pohybu (FEDIAF tab. VII-7), kastrácia ±5 %', () => {
+    expect(perKg075({ activity: 'doma', neutered: '' })).toBeCloseTo(85, 5);
+    expect(perKg075({ activity: 'mesto', neutered: '' })).toBeCloseTo(95, 5);
+    expect(perKg075({ activity: 'sport', neutered: '' })).toBeCloseTo(110, 5);
+    expect(perKg075({ activity: 'praca', neutered: '' })).toBeCloseTo(125, 5);
+    expect(perKg075({ neutered: 'ano' })).toBeCloseTo(95 * 0.95, 5);
+    expect(perKg075({ neutered: 'nie' })).toBeCloseTo(95 * 1.05, 5);
+  });
+
+  test('Hovädzie s ryžou: mierne aktívny kastrovaný pes do +8 % od tabuľky výrobcu (10–40 kg)', () => {
+    const beef = engine.PRODUCTS.find((p: { id: string }) => p.id === 'hovadzie')!;
+    for (const [kg, maker] of beef.makerTable as [number, number][]) {
+      if (kg < 10) continue;
+      const g = run({ kg, recipe: 'hovadzie' }).doses.find((d: { product: { id: string } }) => d.product.id === 'hovadzie')!.grams;
+      expect(g / maker - 1).toBeGreaterThanOrEqual(-0.05);
+      expect(g / maker - 1).toBeLessThanOrEqual(0.08);
+    }
+  });
+
+  test('super aktívny už nie je 2 × tabuľka výrobcu', () => {
+    const g = run({ activity: 'praca' }).doses.find((d: { product: { id: string } }) => d.product.id === 'hovadzie')!.grams;
+    expect(g).toBeLessThan(220 * 1.5);
+  });
+
+  test('šteňa: (254,1 − 135,0 × p) × kg^0,75, p = hmotnosť / priemer plemena', () => {
+    const r = run({ breed: 'labradorsky-retriever', kg: 14, ...months(4), neutered: 'nie' });
+    const p = 14 / 30;
+    expect(r.derived.stage).toBe('puppy');
+    expect(r.energy.kcal).toBeCloseTo((254.1 - 135 * p) * Math.pow(14, 0.75), 5);
+  });
+
+  test('žiadny skok pri prechode šteňa → dospelý ani dospelý → senior (mesiac po mesiaci < 3 %)', () => {
+    const cases: [string, number, number, number][] = [
+      ['labradorsky-retriever', 30, 12, 108], ['jack-russell-terier', 6, 6, 132], ['nemecka-doga', 65, 18, 96], ['krizenec-stredny', 17, 9, 120],
+    ];
+    for (const [breed, kg, from, to] of cases) {
+      let prev = 0;
+      for (let m = from; m <= to; m++) {
+        const k = run({ breed, kg, ...months(m) }).energy.kcal;
+        if (prev) expect(Math.abs(k / prev - 1)).toBeLessThan(0.03);
+        prev = k;
+      }
+    }
+  });
+
+  test('senior: o 10 % menej po roku nábehu', () => {
+    const adult = run({ breed: 'labradorsky-retriever', kg: 30, years: '5' }).energy.kcal;
+    expect(run({ breed: 'labradorsky-retriever', kg: 30, years: '9' }).energy.kcal / adult).toBeCloseTo(0.9, 5);
+  });
+
+  test('nadváha: 80 % potreby ideálnej hmotnosti, najmenej 1,0 × RER ideálu; Jeleň & králik ostáva povolený', () => {
+    const ideal = 20 / 1.1;
+    const r = run({ body: 'navyse' });
+    expect(r.energy.kcal).toBeCloseTo(Math.max(0.8 * 95 * 0.95 * Math.pow(ideal, 0.75), 70 * Math.pow(ideal, 0.75)), 5);
+    expect(run({ body: 'navyse', activity: 'doma' }).energy.kcal).toBeCloseTo(70 * Math.pow(ideal, 0.75), 5);
+    expect(r.recommended!.id).toBe('jelen-kralik');
+  });
+
+  test('gravidita: 132 × kg^0,75, v posledných týždňoch + 26 × kg', () => {
+    const f = { sex: 'fenka', neutered: 'nie' };
+    expect(run({ ...f, pregnant: 'early' }).energy.kcal).toBeCloseTo(132 * Math.pow(20, 0.75), 5);
+    expect(run({ ...f, pregnant: 'late' }).energy.kcal).toBeCloseTo(132 * Math.pow(20, 0.75) + 26 * 20, 5);
+  });
+
+  test('profil psa: os energie z tej istej energie ako dávka', () => {
+    const pr = engine.profilPsa({ ...ADULT, activity: 'praca' }, 8);
+    const r = run({ activity: 'praca' });
+    expect(pr.nasobok).toBeCloseTo(r.energy.factor, 5);
+  });
+});

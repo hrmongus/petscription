@@ -112,8 +112,12 @@ Receptúry, ktoré engine pre psa nevyhodnotí ako vhodné, sa dajú porovnať, 
 Zmena platí, kým sa nezmení odporúčanie (`recipe` + `recipeFor` v odpovediach).
 
 **Denná dávka** = energia psa / energia krmiva:
-- energia psa = RER × násobok (WSAVA / AAHA), RER = 70 × kg^0,75; pri nadváhe
-  z ideálnej hmotnosti a s násobkom 1,0;
+- energia psa podľa FEDIAF Nutritional Guidelines 2025 (od 12/2026, `NAVRH-DAVKA.md`):
+  dospelý kcal × kg^0,75 podľa pohybu (85 / 95 / 110 / 125), kastrovaný × 0,95,
+  nekastrovaný × 1,05, senior postupne × 0,90; šteňa (254,1 − 135,0 × p) × kg^0,75,
+  p = hmotnosť / priemer dospelého plemena; po šteniatku rok plynulý prechod; nadváha
+  80 % potreby ideálnej hmotnosti (najmenej 1,0 × RER ideálu); gravidita 132 × kg^0,75
+  (+ 26 × kg v posledných týždňoch);
 - energia krmiva = ME podľa rovnice NRC 2006 (odporúča FEDIAF) z analytických zložiek.
 
 Všetky čísla sú v `PARAMS` a na kontrolnej stránke sa dajú meniť naživo
@@ -129,9 +133,9 @@ neposielajú** a čísla karty sa po odoslaní mažú.
 - Objednávka je vypnutá: možnosti predplatného sú sivé a neaktívne, tlačidlo „Objednávky od 1. 12.“ je `disabled`. Po štarte odstrániť `disabled` (plan inputy, `#s-submit`, `fieldset.co-locked` okolo doručenia, kontaktu a platby), triedu `locked`, pásku `.soon-tape` a vrátiť text tlačidla v `renderOrder`.
 
 ## Čo treba doplniť pred spustením
-1. **Výživa.** Násobky, hranice veku a veľkosti a pravidlá výberu má potvrdiť
-   veterinár. Model dáva pri „Hovädzie s ryžou“ o ~25–45 % viac než dávkovacia
-   tabuľka výrobcu (sekcia 6 na kontrolnej stránke); treba rozhodnúť o kalibrácii.
+1. **Výživa.** Energiu (FEDIAF), hranice veku a veľkosti a pravidlá výberu má potvrdiť
+   veterinár. Bežný pes je pri „Hovädzie s ryžou“ 0 až +7 % od dávkovacej tabuľky
+   výrobcu (sekcia 6 na kontrolnej stránke); tabuľky ostatných receptúr chýbajú.
 2. **Jeleň & králik s batátmi.** Chýba cena, popis vhodnosti, popol, vláknina,
    vlhkosť, minerály, vitamíny a stopové prvky. Vhodnosť je zatiaľ predpoklad.
 3. **Ceny.** Jednotné pre všetky receptúry (`PARAMS.bagPrices`): 4 kg 35 €, 9 kg 75 €

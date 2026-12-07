@@ -1,6 +1,15 @@
 # Návrh: nový výpočet dennej dávky (engine.js)
 
-Stav: **návrh, čaká na schválenie** (a ideálne potvrdenie veterinárom). V kóde zatiaľ nič nezmenené.
+Stav: **schválené 7. 12. 2026 a zapracované do `engine.js`** (SPEC §10.40). Rozdiely oproti pôvodnému návrhu sú v sekcii 0. Potvrdenie veterinárom zostáva.
+
+## 0. Čo sa zmenilo pri zapracovaní (overené vo FEDIAF Nutritional Guidelines, september 2025, kap. 7.2.4.1)
+
+- **Hodnoty pre dospelých** sedia s FEDIAF tab. VII-7 presne: < 1 h 95; 1–3 h 110 (nízka záťaž) / 125 (vysoká); 3–6 h pracovné psy 150–175; psy so sklonom priberať ≤ 90. FEDIAF tiež píše, že odporúčania môžu potrebu nadhodnotiť o 10–60 % a je lepšie začať nižšie.
+- **Šteňatá:** FEDIAF 2025 nepoužíva rovnicu NRC, ale novšiu (tab. VII-8b, Klein a kol. 2019, súkromne chované šteňatá): **(254,1 − 135,0 × p) × kg^0,75**. Zapracovaná je táto (⚠️ čaká na potvrdenie, schválená bola NRC). Labrador 3 / 4 / 6 / 9 / 12 mes.: dnes 1 181 / 1 013 / 1 373 / 1 658 / 1 750 kcal → FEDIAF 1 176 / 1 383 / 1 566 / 1 571 / 1 545 (NRC 1 517 / 1 705 / 1 811 / 1 759 / 1 722). Tabuľka C nižšie ukazuje pôvodný návrh podľa NRC.
+- **Senior:** × 0,90 namiesto 0,95 (FEDIAF: psy nad 7 rokov o 10–15 % menej).
+- **Gravidita:** podľa FEDIAF 132 × kg^0,75, v posledných týždňoch + 26 × kg.
+- **Nadváha:** podľa návrhu, ale Jeleň & králik sa pri nadváhe nevylučuje (rozhodnutie používateľa).
+- FAQ na webe upravené (súhlas používateľa).
 Dátum: 7. 12. 2026. Prototyp výpočtu: tabuľky nižšie sú vypočítané z aktuálneho `engine.js` (DNES) a z prototypu návrhu (NÁVRH).
 
 ## 1. Prečo to meníme (zhrnutie auditu)

@@ -48,7 +48,7 @@ function fakeStripe() {
   return { s: { subscriptions: { update, retrieve } } as never, update, retrieve };
 }
 
-const META = { app: 'granula', customer_id: 'c1', dog_id: 'd1', address_id: 'a1', product_id: 'morka-hus-kacica', bag_id: '9', plan: 'mesiac', days: '37', grams: '240', unit_cents: '6750', ship_cents: '490', method: 'dpd_pickup' };
+const META = { app: 'granula', customer_id: 'c1', dog_id: 'd1', address_id: 'a1', product_id: 'morka-hus-kacica', bag_id: '9', plan: 'mesiac', days: '46', grams: '195', unit_cents: '6750', ship_cents: '490', method: 'dpd_pickup' };
 const session = (over: object = {}) => ({ id: 'cs_test_1', mode: 'subscription', subscription: 'sub_1', payment_status: 'paid', amount_total: 7240, metadata: META, ...over }) as never;
 
 describe('checkout.session.completed', () => {
@@ -59,9 +59,9 @@ describe('checkout.session.completed', () => {
     expect(o).toMatchObject({ kind: 'first', stripe_ref: 'cs_test_1', amount_cents: 7240, items: [{ sku: 'GRAN-morka-hus-kacica-9', qty: 1 }] });
     expect(o!.ship_to).toMatchObject({ delivery_method: 'dpd_pickup', point_id: 'SK21286', phone: '+421905123456', point_address: { street: 'Mierová 17', city: 'Tornaľa', zip: '98201' } });
     const sub = [...m.subs.values()][0];
-    // 1. 12. + 3 dni = 4. 12.; + 37 − 7 = 3. 1. 2027 06:00 UTC
-    expect(sub).toMatchObject({ stripe_subscription_id: 'sub_1', days_per_bag: 37, next_charge_at: '2027-01-03T06:00:00.000Z', status: 'active' });
-    expect(f.update).toHaveBeenCalledWith('sub_1', { trial_end: Math.floor(Date.parse('2027-01-03T06:00:00Z') / 1000), proration_behavior: 'none' });
+    // 1. 12. + 3 dni = 4. 12.; + 46 − 7 = 12. 1. 2027 06:00 UTC
+    expect(sub).toMatchObject({ stripe_subscription_id: 'sub_1', days_per_bag: 46, next_charge_at: '2027-01-12T06:00:00.000Z', status: 'active' });
+    expect(f.update).toHaveBeenCalledWith('sub_1', { trial_end: Math.floor(Date.parse('2027-01-12T06:00:00Z') / 1000), proration_behavior: 'none' });
     expect(send).toHaveBeenCalledWith(o!.id);
     await handleCheckoutCompleted(session(), deps);
     expect(m.orders.size).toBe(1);
@@ -94,11 +94,11 @@ describe('invoice.paid (obnovenie)', () => {
     const deps = { store: m.store, stripe: f.s, cycle: CYCLE, now: () => NOW, sendToFhb: send };
     await handleCheckoutCompleted(session(), deps);
     f.update.mockClear();
-    const later = new Date('2027-01-03T06:00:00Z');
+    const later = new Date('2027-01-12T06:00:00Z');
     const o = await handleInvoicePaid(invoice(), { ...deps, now: () => later });
     expect(o).toMatchObject({ kind: 'renewal', stripe_ref: 'in_2', amount_cents: 7240 });
     expect(f.update).not.toHaveBeenCalled();
-    expect([...m.subs.values()][0].next_charge_at).toBe('2027-02-09T06:00:00.000Z'); // + 37 dní
+    expect([...m.subs.values()][0].next_charge_at).toBe('2027-02-27T06:00:00.000Z'); // + 46 dní
     expect(send).toHaveBeenCalledTimes(2);
     await handleInvoicePaid(invoice(), { ...deps, now: () => later });
     expect(m.orders.size).toBe(2);
@@ -172,7 +172,7 @@ describe('emaily z webhooku (krok 5)', () => {
     const confirm = x.sent.get(`order-confirm:${o!.id}`)!;
     expect(confirm).toMatchObject({ kind: 'order_confirmation', to: 'jan@example.sk' });
     expect(confirm.text).toContain('Odstúpiť od zmluvy tu: https://www.granula.sk/odstupenie?objednavka=');
-    expect(confirm.text).toContain('každých 37 dní');
+    expect(confirm.text).toContain('každých 46 dní');
     expect(x.sent.get(`admin-fhb-error:${o!.id}`)).toMatchObject({ kind: 'admin_fhb_error', to: 'admin@granula.sk' });
     const later = new Date('2027-01-03T06:00:00Z');
     const r = await handleInvoicePaid(invoice(), { ...deps, now: () => later });

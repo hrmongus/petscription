@@ -30,19 +30,29 @@
     // „štartér pre šteňatá všetkých plemien – cca do 9. týždňa“
     starterWeeks: 9,
 
-    // násobky pokojovej potreby energie RER (WSAVA / AAHA)
-    factor: {
-      puppyUnder4m: 3.0,      // šteňa 0–4 mesiace
-      puppyOver4m: 2.0,       // šteňa 4 mesiace až dospelosť
-      adultNeutered: 1.6,     // dospelý kastrovaný
-      adultIntact: 1.8,       // dospelý nekastrovaný
-      inactive: 1.4,          // „prevažne doma“ a seniori bez športu
-      lightWork: 2.0,         // „beh, túry, šport“
-      moderateWork: 3.0,      // „pracovný pes“
-      weightLoss: 1.0,        // nadváha: 1,0 × RER ideálnej hmotnosti
-      gestationEarly: 1.8,    // gravidita, prvých 6 týždňov
-      gestationLate: 3.0      // gravidita, posledné 3 týždne
+    // DENNÁ POTREBA ENERGIE podľa FEDIAF Nutritional Guidelines 2025, kap. 7.2.4.1 (od 12/2026, NAVRH-DAVKA.md).
+    // Dospelý: kcal ME × kg^0,75 podľa pohybu (tab. VII-7). FEDIAF: < 1 h 95; 1–3 h 110 (nízka záťaž) / 125 (vysoká);
+    // 3–6 h pracovné psy 150–175; psy so sklonom k tuku ≤ 90. Naše „2+ h“ sú ešte 1–3 h, nie pracovný pes.
+    maintenance: {
+      doma: 85,               // neaktívny, < 30 min (FEDIAF ≤ 90 pre psy so sklonom priberať)
+      mesto: 95,              // mierne aktívny, 30–60 min (FEDIAF nízka aktivita < 1 h)
+      sport: 110,             // aktívny, 1–2 h (FEDIAF 1–3 h, nízka záťaž)
+      praca: 125              // super aktívny, 2+ h (FEDIAF 1–3 h, vysoká záťaž)
     },
+    neuteredMult: 0.95,       // kastrovaný (FEDIAF kastráciu u psov neupravuje; ±5 % okolo stredu ≈ „o desatinu menej“ v dotazníku)
+    intactMult: 1.05,         // nekastrovaný; nevyplnené = 1,00
+    seniorMult: 0.90,         // senior: FEDIAF 7.2.3.3 „psy nad 7 rokov o 10–15 % menej“
+    seniorRampMonths: 12,     // zníženie nabieha postupne počas roka od seniorFromYears (žiadny skok)
+    youngAdultMonths: 12,     // po konci šteniatka plynulý prechod z rastovej potreby na dospelú (FEDIAF: mladí dospelí 1–2 r. 130)
+    // šteňa: FEDIAF tab. VII-8b (Klein a kol. 2019), 8 týždňov – 1 rok: [254,1 − 135,0 × p] × kg^0,75,
+    // p = aktuálna hmotnosť / očakávaná dospelá hmotnosť (priemer plemena), najviac 1
+    growthA: 254.1,
+    growthB: 135.0,
+    // gravidita: FEDIAF tab. VII-8b — prvé týždne 132 × kg^0,75, posledné týždne + 26 × kg
+    gestationBase: 132,
+    gestationLatePerKg: 26,
+    obeseMult: 0.80,          // nadváha: 80 % udržiavacej potreby pri ideálnej hmotnosti…
+    obeseFloorRer: 1.0,       // …najmenej 1,0 × RER ideálnej hmotnosti
     overweightFraction: 0.10, // „kilo navyše“ ≈ o 10 % nad ideálom → ideál = hmotnosť / 1,10
     underweightBonus: 0.10,   // „chudší“ → +10 % energie
     calibration: 1.00,        // globálny korekčný násobok (1,00 = bez korekcie)
@@ -507,47 +517,79 @@
   }
 
   /* ======================================================================
-     8. DENNÁ POTREBA ENERGIE — RER × násobok (WSAVA / AAHA).
+     8. DENNÁ POTREBA ENERGIE — FEDIAF 2025 (kcal ME × kg^0,75), šteňatá podľa rastu.
      ====================================================================== */
-  /* násobok RER: jedno poradie pre dávku aj pre profil psa (graf) */
-  function factorFor(a, d, F) {
-    if (d.pregnant) return d.pregnant === "late" ? { factor: F.gestationLate, basis: "gravidita – posledné 3 týždne", key: "pregnant" } : { factor: F.gestationEarly, basis: "gravidita – prvých 6 týždňov", key: "pregnant" };
-    if (d.isPuppy) return d.ageMonths < 4 ? { factor: F.puppyUnder4m, basis: "šteňa do 4 mesiacov", key: "puppy" } : { factor: F.puppyOver4m, basis: "šteňa od 4 mesiacov do dospelosti", key: "puppy" };
-    if (d.obese) return { factor: F.weightLoss, basis: "redukcia hmotnosti (1,0 × RER ideálnej hmotnosti)", key: "obese" };
-    if (a.activity === "praca") return { factor: F.moderateWork, basis: "pracovný pes (stredná záťaž)", key: "work" };
-    if (a.activity === "sport") return { factor: F.lightWork, basis: "beh, túry, šport (ľahká práca)", key: "sport" };
-    if (a.activity === "doma" || d.stage === "senior") return { factor: F.inactive, basis: d.stage === "senior" && a.activity !== "doma" ? "senior bez športu" : "prevažne doma (nízka aktivita)", key: "inactive" };
-    return a.neutered === "ano" ? { factor: F.adultNeutered, basis: "dospelý kastrovaný", key: "adult" } : { factor: F.adultIntact, basis: "dospelý nekastrovaný", key: "adult" };
+  function rerOf(kg) { return 70 * Math.pow(kg, 0.75); }
+  // rastová potreba šteňaťa (FEDIAF tab. VII-8b): podľa toho, koľko z dospelej hmotnosti už má
+  function growthKcal(d, P) {
+    var p = d.adultKg > 0 ? Math.min(1, Math.max(0.05, d.kg / d.adultKg)) : 1;
+    return { p: p, perKg075: P.growthA - P.growthB * p, kcal: (P.growthA - P.growthB * p) * Math.pow(d.kg, 0.75) };
+  }
+  // udržiavacia potreba dospelého psa na kg^0,75 (pohyb × kastrácia × senior)
+  function adultK(a, d, P) {
+    var act = P.maintenance[a.activity] != null ? a.activity : "mesto";
+    var k = P.maintenance[act];
+    var neut = a.neutered === "ano" ? P.neuteredMult : a.neutered === "nie" ? P.intactMult : 1;
+    var over = d.ageMonths - d.seniorYears * 12;
+    var sen = over > 0 ? 1 - (1 - P.seniorMult) * Math.min(1, over / P.seniorRampMonths) : 1;
+    return { activity: act, base: k, neut: neut, senior: sen, k: k * neut * sen };
   }
 
+  /* energia psa krok za krokom; jedno miesto pre dávku aj pre profil psa (graf).
+     factor = kcal / RER použitej hmotnosti (na porovnanie s násobkami WSAVA a pre graf) */
   function energy(a, d, P) {
-    var F = P.factor, steps = [];
-    var weight = d.kg, factor, basis;
-    if (d.obese && !d.isPuppy && !d.pregnant) {
-      weight = d.kg / (1 + P.overweightFraction);
-      steps.push("Nadváha: počítame z ideálnej hmotnosti " + fmt(d.kg, 1) + " / " + fmt(1 + P.overweightFraction, 2) + " = " + fmt(weight, 2) + " kg");
+    var steps = [], weight = d.kg, kcal, basis, key;
+    if (d.pregnant) {
+      kcal = P.gestationBase * Math.pow(d.kg, 0.75) + (d.pregnant === "late" ? P.gestationLatePerKg * d.kg : 0);
+      key = "pregnant";
+      basis = d.pregnant === "late" ? "gravidita – posledné týždne (FEDIAF)" : "gravidita – prvé týždne (FEDIAF)";
+      steps.push("Gravidita (FEDIAF): " + fmt(P.gestationBase, 0) + " × " + fmt(d.kg, 2) + "^0,75" +
+        (d.pregnant === "late" ? " + " + fmt(P.gestationLatePerKg, 0) + " × " + fmt(d.kg, 2) : "") + " = " + fmt(kcal, 0) + " kcal");
+    } else if (d.isPuppy) {
+      var g = growthKcal(d, P);
+      kcal = g.kcal; key = "puppy"; basis = "šteňa – rast (" + fmt(g.p * 100, 0) + " % dospelej hmotnosti)";
+      steps.push("Šteňa: má " + fmt(d.kg, 2) + " z " + fmt(d.adultKg, 1) + " kg dospelej hmotnosti → p = " + fmt(g.p, 2));
+      steps.push("Rast (FEDIAF): (" + fmt(P.growthA, 1) + " − " + fmt(P.growthB, 1) + " × " + fmt(g.p, 2) + ") × " + fmt(d.kg, 2) + "^0,75 = " + fmt(kcal, 0) + " kcal");
+    } else {
+      var A = adultK(a, d, P);
+      steps.push("Pohyb „" + (ACTIVITY_TEXT[A.activity] || A.activity) + "“: " + fmt(A.base, 0) + " kcal × kg^0,75 (FEDIAF)" +
+        (A.neut !== 1 ? "; " + (a.neutered === "ano" ? "kastrovaný" : "nekastrovaný") + " × " + fmt(A.neut, 2) : "") +
+        (A.senior !== 1 ? "; senior × " + fmt(A.senior, 3) : "") + " = " + fmt(A.k, 1));
+      if (d.obese) {
+        weight = d.kg / (1 + P.overweightFraction);
+        var target = P.obeseMult * A.k * Math.pow(weight, 0.75), floor = P.obeseFloorRer * rerOf(weight);
+        kcal = Math.max(target, floor); key = "obese"; basis = "nadváha (" + fmt(P.obeseMult * 100, 0) + " % potreby ideálnej hmotnosti)";
+        steps.push("Nadváha: ideálna hmotnosť " + fmt(d.kg, 1) + " / " + fmt(1 + P.overweightFraction, 2) + " = " + fmt(weight, 2) + " kg");
+        steps.push("Energia = max(" + fmt(P.obeseMult, 2) + " × " + fmt(A.k, 1) + " × " + fmt(weight, 2) + "^0,75; " +
+          fmt(P.obeseFloorRer, 1) + " × RER " + fmt(floor, 0) + ") = " + fmt(kcal, 0) + " kcal");
+      } else {
+        kcal = A.k * Math.pow(d.kg, 0.75); key = "adult";
+        basis = (d.stage === "senior" ? "senior, " : "") + (ACTIVITY_TEXT[A.activity] || A.activity);
+        steps.push("Energia = " + fmt(A.k, 1) + " × " + fmt(d.kg, 2) + "^0,75 = " + fmt(kcal, 0) + " kcal");
+        var ya = d.ageMonths - d.puppyMonths;
+        if (ya >= 0 && ya < P.youngAdultMonths) {
+          var w = ya / P.youngAdultMonths, gk = growthKcal(d, P).kcal;
+          kcal = (1 - w) * gk + w * kcal; basis = "mladý dospelý – prechod z rastu";
+          steps.push("Mladý dospelý (" + fmt(ya, 1) + " mes. po šteniatku): " + fmt(1 - w, 2) + " × rast " + fmt(gk, 0) +
+            " + " + fmt(w, 2) + " × dospelý = " + fmt(kcal, 0) + " kcal");
+        }
+      }
     }
-    var rer = 70 * Math.pow(weight, 0.75);
-    steps.push("RER = 70 × " + fmt(weight, 2) + "^0,75 = " + fmt(rer, 1) + " kcal");
-
-    var fb = factorFor(a, d, F); factor = fb.factor; basis = fb.basis;
-    steps.push("Násobok: " + fmt(factor, 2) + " (" + basis + ")");
-
+    var rer = rerOf(weight);
     var mult = 1;
     if (a.body === "chudsi" && !d.pregnant) {
-      mult = 1 + P.underweightBonus;
-      steps.push("Postava „chudší“: × " + fmt(mult, 2));
+      mult = 1 + P.underweightBonus; kcal *= mult;
+      steps.push("Postava „chudší“: × " + fmt(mult, 2) + " = " + fmt(kcal, 0) + " kcal");
     }
-    if (P.calibration !== 1) steps.push("Kalibrácia: × " + fmt(P.calibration, 2));
-    var kcal = rer * factor * mult * P.calibration;
-    steps.push("Energia = " + fmt(rer, 1) + " × " + fmt(factor, 2) + (mult !== 1 ? " × " + fmt(mult, 2) : "") +
-      (P.calibration !== 1 ? " × " + fmt(P.calibration, 2) : "") + " = " + fmt(kcal, 0) + " kcal/deň");
-    return { weight: weight, rer: rer, factor: factor, basis: basis, mult: mult, kcal: kcal, steps: steps };
+    if (P.calibration !== 1) { kcal *= P.calibration; steps.push("Kalibrácia: × " + fmt(P.calibration, 2) + " = " + fmt(kcal, 0) + " kcal"); }
+    var factor = kcal / rer;
+    steps.push("Spolu " + fmt(kcal, 0) + " kcal/deň (= " + fmt(factor, 2) + " × RER " + fmt(rer, 0) + ")");
+    return { weight: weight, rer: rer, factor: factor, basis: basis, key: key, mult: mult, kcal: kcal, steps: steps };
   }
 
   /* ======================================================================
      8b. PROFIL PSA — 6 osí potrieb (0–1) pre graf v dotazníku.
-         Berie odvodené údaje z derive() a násobok z factorFor(), takže graf
+         Berie odvodené údaje z derive() a energiu z energy(), takže graf
          a odporúčanie stoja na rovnakých údajoch. Žiadne receptúry.
          krok: 1–6 = aktuálny krok dotazníka, 7 = hotovo (všetko odomknuté).
      ====================================================================== */
@@ -579,9 +621,7 @@
     if (!counts(5)) { x.neutered = ""; x.pregnant = ""; x.body = "akurat"; }
     if (!counts(6)) { x.allergies = []; x.exclude = []; }
     if (!counts(7)) x.focus = [];
-    var d = derive(x, P), fb = factorFor(x, d, P.factor);
-    var n = fb.key === "adult" && !x.neutered ? 1.7 : fb.factor;
-    if (x.body === "chudsi" && !d.pregnant) n *= 1 + P.underweightBonus;
+    var d = derive(x, P), n = energy(x, d, merge(P, { calibration: 1 })).factor;
     var clamp = function (v, lo, hi) { return Math.max(lo == null ? 0 : lo, Math.min(hi == null ? 1 : hi, v)); };
     var young = d.stage === "starter" || (d.stage === "puppy" && d.ageMonths < 4);
     var protein = young ? 0.85 : d.stage === "puppy" ? 0.80 : x.activity === "praca" ? 0.95 : d.active ? 0.85 : d.pregnant ? 0.85 : d.stage === "senior" ? 0.40 : 0.50;

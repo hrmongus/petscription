@@ -148,7 +148,7 @@ code{font-size:12px;background:var(--m);padding:1px 4px}
       <p class="lead2">Metabolizovateľná energia (ME) podľa rovnice NRC 2006, ktorú odporúča FEDIAF. Bezdusíkaté látky (BNLV) = 100 − bielkoviny − tuk − popol − vláknina − vlhkosť. GE = 5,7·B + 9,4·T + 4,1·(BNLV + vláknina). Stráviteľnosť % = 91,2 − 1,43 · vláknina v sušine. ME = GE · stráviteľnosť − 1,04·B. Dávka = energia psa / ME.</p>
       <div class="scroll" id="o-me"></div></section>
     <section class="panel"><h2>6 · Kontrola voči dávkovacej tabuľke výrobcu (Hovädzie s ryžou)</h2>
-      <p class="lead2">Jediná dávkovacia tabuľka v podkladoch. Model počíta pre aktuálne odpovede, len s hmotnosťou z tabuľky. „Implikovaný násobok“ = koľko × RER zodpovedá dávke výrobcu pri našej ME.</p>
+      <p class="lead2">Jediná dávkovacia tabuľka v podkladoch. Model počíta pre aktuálne odpovede, len s hmotnosťou z tabuľky. „Implikovaný násobok“ = koľko × RER zodpovedá dávke výrobcu pri našej ME. Tabuľka zodpovedá ~84–90 kcal × kg^0,75, teda nízkej aktivite podľa FEDIAF.</p>
       <div class="scroll" id="o-maker"></div></section>
     <section class="panel"><h2>7 · Vrecia a ceny</h2><div class="scroll" id="o-bags"></div></section>
     <section class="panel"><h2>8 · Poznámky k zameraniu</h2><p class="lead2">Tieto voľby výber ani dávku nemenia, len informujú.</p><div id="o-notes"></div></section>
@@ -166,14 +166,14 @@ code{font-size:12px;background:var(--m);padding:1px 4px}
       <ol class="list">
         <li><b>Jeleň & králik s batátmi</b>: výrobca neposlal popis vhodnosti, cenu, popol, vlákninu, vlhkosť, vápnik, fosfor, vitamíny ani stopové prvky. Vhodnosť je PREDPOKLAD (dospelí a seniori, nie šteňatá; pri nadváhe a pankrease vyhráva, lebo má najmenej tuku – 12&nbsp;%). Energia počíta s popolom 7&nbsp;%, vlákninou 3&nbsp;% a vlhkosťou 8&nbsp;%.</li>
         <li><b>Zloženie Jeleň & králik</b>: podklady uvádzajú dve verzie (s ryžou 15&nbsp;% a batátmi 8&nbsp;%, alebo bez ryže s batátmi 23&nbsp;%). Obal ukazuje 23&nbsp;% batátov, preto je v katalógu verzia bez ryže.</li>
-        <li><b>Dávka vs. výrobca</b>: model (WSAVA násobky × ME podľa NRC) dáva pri Hovädzom s ryžou o ~25–45&nbsp;% viac než tabuľka výrobcu. Tabuľka zodpovedá ~1,2 × RER, čo je hodnota pre málo aktívneho / kastrovaného psa. Rozhodnúť: nechať model, alebo znížiť parameter <code>kalibrácia</code> (sekcia 6 ukazuje, aká hodnota by sedela).</li>
+        <li><b>Dávka vs. výrobca</b> (od 12/2026, <code>NAVRH-DAVKA.md</code>): energia psa podľa FEDIAF 2025 (dospelý kcal × kg^0,75 podľa pohybu, šteňa podľa rastovej rovnice, gravidita podľa tab. VII-8b) namiesto násobkov WSAVA. Mierne aktívny kastrovaný pes je pri Hovädzom s ryžou 0 až +7&nbsp;% od tabuľky výrobcu (5 kg +14&nbsp;%), predtým +24 až +43&nbsp;%. Tabuľku výrobcu máme len pre jednu receptúru.</li>
         <li><b>Ceny</b>: v podkladoch sú ceny „€/kg bez DPH“. Nie je jasné, či sú predajné alebo nákupné. Web ich zatiaľ zobrazuje ako predajné × (1 + DPH 23&nbsp;%), bez marže. Zľavy predplatného (−10 / −20&nbsp;%) sú z pôvodného návrhu.</li>
         <li><b>Veľkosti vriec</b>: obal ukazuje len 9 kg; ponúkame 9 kg a 2 × 9 kg.</li>
         <li><b>Hranice veku</b> (šteňa do 10/10/12/18/24 mesiacov, senior od 9/9/8/7/6 rokov pre trpasličie/malé/stredné/veľké/obrie) sú bežné orientačné hodnoty, nie údaj výrobcu. Treba potvrdiť s veterinárom.</li>
         <li><b>Plemená</b>: kategóriu berieme z tabuľky plemien (sekcia 12). „Trpasličie“ sa pri výbere granúl ráta ako malé, lebo výrobca rozlišuje len malé, stredné, veľké a obrie. Kríženci majú len malý, stredný a veľký; obrieho kríženca zatiaľ nemáme.</li>
         <li><b>„Zdravý senior“</b> pri Morka, hus & kačica = bez pankreasu, intolerancie a nadváhy. Iné choroby sa v dotazníku nezisťujú.</li>
         <li><b>„Kilo navyše“</b> = odhad 10&nbsp;% nad ideálom (parameter). Presnejšie by bolo pýtať sa na ideálnu hmotnosť alebo BCS 1–9.</li>
-        <li><b>Gravidita</b>: výrobca uvádza len „gravidné feny“ pri Hovädzom s ryžou. Laktácia (dojčenie) sa nepýta; dávka pri nej je 4–8 × RER a patrí k veterinárovi.</li>
+        <li><b>Gravidita</b>: výrobca uvádza len „gravidné feny“ pri Hovädzom s ryžou. Laktácia (dojčenie) sa nepýta; FEDIAF ju počíta podľa počtu šteniat a patrí k veterinárovi.</li>
         <li><b>Texty z podkladov</b> sú na webe s opravenými preklepmi (chontroitín → chondroitín, maso → mäso, peržlen → petržlen, pantotenaén → pantotenan, šteňátá → šteňatá, ostropestrec → pestrec). Pri medi bol v podkladoch omylom aj kód mangánu (3b502); ponechaný je len 3b405. Pred tlačou overiť s výrobcom.</li>
         
       </ol></section>
@@ -212,14 +212,17 @@ code{font-size:12px;background:var(--m);padding:1px 4px}
   try { override = JSON.parse(localStorage.getItem(E.OVERRIDE_KEY)) || {}; $("b-apply").checked = !!localStorage.getItem(E.OVERRIDE_KEY); } catch (e) {}
   var LABELS = {
     sizeMax: "Záloha mimo zoznamu: kategória z aktuálnej hmotnosti (kg, „menej než“)",
-    puppyUntilMonths: "Šteňa do (mesiace)", seniorFromYears: "Senior od (roky)", factor: "Násobky RER (WSAVA / AAHA)", plans: "Zľavy predplatného (podiel)",
+    puppyUntilMonths: "Šteňa do (mesiace)", seniorFromYears: "Senior od (roky)", maintenance: "Dospelý: kcal × kg^0,75 podľa pohybu (FEDIAF 2025, tab. VII-7)", plans: "Zľavy predplatného (podiel)",
     starterWeeks: "Štartér do (týždne)", overweightFraction: "„Kilo navyše“ = nad ideálom (podiel)", underweightBonus: "„Chudší“ = energia navyše (podiel)",
     calibration: "Kalibrácia (× energia)", roundTo: "Zaokrúhlenie dávky (g)", vat: "DPH (podiel)", shipping: "Doprava (€)", minBagDays: "Odporúčané vrece aspoň (dní)",
     reorderLeadDays: "Ďalšia platba a expedícia skôr o (dni, LEAD)", shipDays: "Doručenie od platby, odhad (dni, SHIP_DAYS)", bagPrices: "Ceny balení s DPH (€)", "4": "4 kg", "9": "9 kg", "18": "2 × 9 kg",
     trpaslicie: "trpasličie", male: "malé", stredne: "stredné", velke: "veľké", obrie: "obrie", mesiac: "predplatné (každých X dní podľa balenia)", raz: "jednorazovo",
-    puppyUnder4m: "šteňa 0–4 mes.", puppyOver4m: "šteňa 4 mes.–dospelosť", adultNeutered: "dospelý kastrovaný", adultIntact: "dospelý nekastrovaný",
-    inactive: "prevažne doma / senior", lightWork: "šport (ľahká práca)", moderateWork: "pracovný (stredná práca)", weightLoss: "nadváha (× RER ideálu)",
-    gestationEarly: "gravidita 1.–6. týž.", gestationTop: "", gestationLate: "gravidita posl. 3 týž."
+    doma: "neaktívny (< 30 min)", mesto: "mierne aktívny (30–60 min)", sport: "aktívny (1–2 h)", praca: "super aktívny (2+ h)",
+    neuteredMult: "Kastrovaný (× energia)", intactMult: "Nekastrovaný (× energia)", seniorMult: "Senior (× energia, FEDIAF −10 až −15 %)",
+    seniorRampMonths: "Senior: nábeh zníženia (mesiace)", youngAdultMonths: "Mladý dospelý: prechod z rastu (mesiace)",
+    growthA: "Šteňa: A v (A − B × p) × kg^0,75 (FEDIAF tab. VII-8b)", growthB: "Šteňa: B v (A − B × p) × kg^0,75",
+    gestationBase: "Gravidita: kcal × kg^0,75", gestationLatePerKg: "Gravidita, posledné týždne: + kcal × kg",
+    obeseMult: "Nadváha: podiel potreby ideálnej hmotnosti", obeseFloorRer: "Nadváha: najmenej × RER ideálu"
   };
   function buildParams() {
     var html = "", flat = [];

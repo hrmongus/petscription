@@ -662,7 +662,7 @@
     this.setAttribute("aria-expanded", String(open));
     $("portal-help").hidden = !open;
   });
-  // „i“ pri kastrácii: jedna veta, prečo sa pýtame (faktor energie 1,6 vs. 1,8 v engine.js ≈ o desatinu menej)
+  // „i“ pri kastrácii: jedna veta, prečo sa pýtame (engine.js: kastrovaný × 0,95 vs. nekastrovaný × 1,05 ≈ o desatinu menej)
   $("neut-i").addEventListener("click", function (e) {
     e.preventDefault();
     var open = this.getAttribute("aria-expanded") !== "true";
