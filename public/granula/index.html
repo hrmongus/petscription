@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,900&display=swap">
-<link rel="stylesheet" href="granula.css?v=20261207e">
+<link rel="stylesheet" href="granula.css?v=20261207f">
 <style>
 /* ---------- hero: polovica text (Mlieko), polovica fotka na celú výšku ---------- */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:clamp(560px,calc(100vh - 150px),760px);border-bottom:0}
@@ -311,39 +311,44 @@
 <!-- Bezodná Granula (predplatné) -->
 <section id="bezodna" class="sec bz">
   <div class="wrap">
-    <div class="head bz-head">
-      <div class="eyebrow">Bezodná Granula</div>
-      <h2 class="h2">Granule vypusť <span class="ac">z hlavy.</span></h2>
-      <p class="bz-lead">Už nikdy nemusíš myslieť na to, že dochádzajú granule. Ďalšie balenie pošleme skôr, než to súčasné dôjde.</p>
+    <div class="bz-top">
+      <div class="bz-head">
+        <div class="bz-eye"><span class="star" aria-hidden="true"></span>Predplatné</div>
+        <h2 class="bz-title">Bezodná <span>Granula</span></h2>
+        <p class="bz-sub">Granule vypusť z hlavy.</p>
+        <p class="bz-lead">Už nikdy nemusíš myslieť na to, že dochádzajú granule. Ďalšie balenie pošleme skôr, než to súčasné dôjde.</p>
+      </div>
+      <div class="bz-inf" aria-hidden="true">
+        <svg viewBox="0 0 620 280" data-bz-ribbon>
+          <defs><path id="bz-path" d="M310 140 C370 40 560 30 560 140 C560 250 370 240 310 140 C250 40 60 30 60 140 C60 250 250 240 310 140 Z"/></defs>
+          <use href="#bz-path" fill="none" stroke="var(--n)" stroke-width="60"/>
+          <use href="#bz-path" fill="none" stroke="var(--o)" stroke-width="55"/>
+          <text class="bz-rt" dy="7"><textPath href="#bz-path" data-bz-text>GRANULE, ČO SA NIKDY NEMINÚ ✱ MENEJ STRESU ✱ BEZODNÁ GRANULA ✱ STAROSŤ MENEJ ✱ GRANULE, ČO SA NIKDY NEMINÚ ✱ MENEJ STRESU ✱ BEZODNÁ GRANULA ✱ STAROSŤ MENEJ ✱ </textPath></text>
+        </svg>
+      </div>
     </div>
-    <div class="bz-grid">
-      <ol class="bz-steps">
-        <li><span class="bz-n">1</span><div><b>Vypočítame, koľko balenie vydrží</b><p>Z dennej dávky tvojho psa vieme presne, na koľko dní mu balenie stačí.</p></div></li>
-        <li><span class="bz-n">2</span><div><b>Ďalšie balenie pošleme včas</b><p>Pár dní vopred ti pošleme e-mail. Balenie potom odíde tak, aby prišlo asi 4 dni predtým, ako sa súčasné minie.</p></div></li>
-        <li><span class="bz-n">3</span><div><b>Všetko riadiš v Granula Portáli</b><p>Dodávku posunieš, preskočíš alebo pozastavíš. Zrušiť môžeš kedykoľvek, bez viazanosti a bez poplatku.</p></div></li>
-      </ol>
-      <figure class="bz-tl" aria-label="Príklad: balenie 9 kg pri dávke 240 g denne vydrží 37 dní, ďalšie príde 33. deň">
-        <figcaption><b>Príklad</b> · balenie 9&nbsp;kg, dávka 240&nbsp;g denne = <b>37 dní</b></figcaption>
-        <div class="bz-bar" aria-hidden="true"><i></i></div>
-        <ol class="bz-marks">
-          <li><b>1. deň</b><span>Balenie je u teba</span></li>
-          <li><b>28. deň</b><span>Pošleme ti pripomienku e-mailom</span></li>
-          <li class="hl"><b>33. deň</b><span>Ďalšie balenie je u teba</span></li>
-          <li><b>37. deň</b><span>Pôvodné balenie dojedené</span></li>
-        </ol>
-      </figure>
-    </div>
-    <ul class="bz-perks">
-      <li><b>−10&nbsp;%</b><span>na každé balenie s Bezodnou Granulou</span></li>
-      <li><b>0&nbsp;€</b><span>doprava na výdajné miesto</span></li>
-      <li><b>Bez viazanosti</b><span>zrušíš jedným klikom v portáli</span></li>
-    </ul>
-    <div class="bz-cta">
-      <a class="btn btn-o" href="granule-na-mieru.html">Spočítaj dávku pre svojho psa →</a>
-      <p>Bezodnú Granulu si zvolíš pri objednávke, hneď po výpočte dávky.</p>
-    </div>
+    <ol class="bz-cards">
+      <li><span class="bz-num">01</span><span class="bz-ico"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 12.5h6M9 16h6" stroke-linecap="round"/></g></svg></span><b>Vypočítame, koľko balenie vydrží</b><p>Z dennej dávky tvojho psa vieme presne, na koľko dní mu balenie stačí.</p></li>
+      <li><span class="bz-num">02</span><span class="bz-tags"><span>−10&nbsp;% na každé balenie</span><span>0&nbsp;€ doprava</span></span><span class="bz-ico"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2.5 6.5h11v9h-11zM13.5 9.5h4l3 3v3h-7z"/><circle cx="7" cy="17" r="1.8" fill="var(--k)"/><circle cx="17" cy="17" r="1.8" fill="var(--k)"/></g></svg></span><b>Ďalšie balenie pošleme včas</b><p>Pár dní vopred ti pošleme e-mail. Balenie potom odíde tak, aby prišlo asi 4 dni predtým, ako sa súčasné minie.</p></li>
+      <li><span class="bz-num">03</span><span class="bz-tags"><span>Bez viazanosti</span></span><span class="bz-ico"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/><rect x="7" y="4" width="3" height="4" fill="var(--k)"/><rect x="14" y="10" width="3" height="4" fill="var(--k)"/><rect x="9" y="16" width="3" height="4" fill="var(--k)"/></g></svg></span><b>Všetko riadiš v Granula Portáli</b><p>Dodávku posunieš, preskočíš alebo pozastavíš. Zrušiť môžeš kedykoľvek, bez viazanosti a bez poplatku.</p></li>
+    </ol>
+    <div class="bz-cta"><a class="btn btn-o" href="granule-na-mieru.html">Nájdi granule →</a></div>
   </div>
 </section>
+<script>
+/* Bezodná Granula: text na ribbone nekonečna sa pomaly posúva (pri prefers-reduced-motion stojí) */
+(function () {
+  var svg = document.querySelector("[data-bz-ribbon]"); if (!svg) return;
+  var path = svg.querySelector("#bz-path"), tp = svg.querySelector("[data-bz-text]");
+  var L = path.getTotalLength();
+  tp.setAttribute("textLength", String(L * 2)); tp.setAttribute("lengthAdjust", "spacing");
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var off = 0, last = 0, run = false;
+  function step(t) { if (!run) return; if (last) off = (off + (t - last) * 0.04) % L; last = t; tp.setAttribute("startOffset", String(-off)); requestAnimationFrame(step); }
+  if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { run = e[0].isIntersecting; last = 0; if (run) requestAnimationFrame(step); }).observe(svg);
+  else { run = true; requestAnimationFrame(step); }
+})();
+</script>
 <!-- Granula = nula -->
 <section id="nula" class="sec nula bt">
   <div class="wrap" style="display:flex;flex-direction:column;gap:32px">
