@@ -554,6 +554,7 @@
     $("s-name").textContent = p.name;
     $("s-meta").textContent = x.bag.label + " · denná dávka " + r.dose.grams + " g";
     $("s-bag-l").textContent = "Balenie " + x.bag.label;
+    $("bz-days").textContent = " (pri " + r.dose.grams + "\u00a0g denne vydrží balenie " + x.bag.label + " " + days(x.days) + ")";
     $("s-bag").textContent = x.price == null ? "—" : eur(x.price);
     $("s-disc-row").hidden = !d || x.price == null;
     $("s-disc-l").textContent = "Zľava predplatného −" + Math.round(d * 100) + "\u00a0%";
@@ -672,6 +673,13 @@
       ".Tab--selected": { border: "2px solid #0047BB", boxShadow: "none" }
     }
   };
+  // „i“ pri Bezodnej Granule: rozbalí vysvetlenie pod voľbou (klik nezmení vybraný typ nákupu)
+  $("bz-i").addEventListener("click", function (e) {
+    e.preventDefault(); e.stopPropagation();
+    var open = this.getAttribute("aria-expanded") !== "true";
+    this.setAttribute("aria-expanded", String(open));
+    $("pp-help").hidden = !open;
+  });
   // „i“ pri e-maile: čo sa dá robiť v Granula Portáli
   $("portal-i").addEventListener("click", function (e) {
     e.preventDefault();
