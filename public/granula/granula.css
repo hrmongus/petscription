@@ -488,7 +488,7 @@ section[id]{scroll-margin-top:96px}
 .ct thead th:first-child{border-top:0;border-bottom:2px solid var(--n)}
 .ct td + td,.ct th + td,.ct thead th + th{border-left:2px solid var(--n)}
 .ct thead th:last-child,.ct td:last-child{border-right:2px solid var(--n)}
-.ct thead img{display:block;width:62px;height:62px;margin:0 auto 8px;border-radius:50%;border:2px solid var(--n)}
+.ct thead img{display:block;width:64px;height:64px;margin:0 auto 8px;border-radius:50%;border:2px solid var(--n);object-fit:cover}
 .ct-col{display:block;min-height:2.4em}
 .ct-col .sh{display:none}
 .ct thead .logo{font-size:15px;padding:3px 6px 2px;transform:rotate(-3deg)}
@@ -522,10 +522,11 @@ section[id]{scroll-margin-top:96px}
   .ct tr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
   .ct thead th:first-child{display:none}
   .ct thead th,.ct thead th + th,.ct thead th:last-child,.ct thead .ct-g{border:0;border-bottom:2px solid var(--n);background:transparent;padding:0 0 6px;font-size:9px;letter-spacing:0;text-transform:none;font-weight:800;line-height:1.15;vertical-align:bottom}
-  .ct thead th{display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
-  .ct thead img{width:34px;height:34px;margin:0 auto 5px}
-  .ct-col{min-height:0}.ct-col .lg{display:none}.ct-col .sh{display:inline}
-  .ct thead .logo{font-size:8px;padding:2px 3px 1px;display:inline-block}
+  .ct thead th{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:0 1px 8px}
+  .ct thead img{width:44px;height:44px;margin:0 auto 7px}
+  .ct-col{min-height:0;height:14px;display:flex;align-items:center;justify-content:center;font-size:8px;letter-spacing:0;text-transform:uppercase;white-space:nowrap}
+  .ct-col .lg{display:none}.ct-col .sh{display:inline}
+  .ct thead .logo{font-size:8px;padding:2px 4px 1px;display:inline-block;transform:rotate(-3deg)}
   .ct tbody th{grid-column:1/-1;border:0;background:transparent;padding:14px 0 7px;min-width:0;font-size:13px;line-height:1.25}
   .ct-ico{width:28px;height:28px}.ct-ico svg{width:22px;height:22px}
   .ct-c{gap:8px}
