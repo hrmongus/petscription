@@ -178,7 +178,6 @@
   }
 
   /* ---------------- alergie „Iné“: AI porovná text so zložením receptúr (/api/allergy-match) ---------------- */
-  function productName(id) { var p = E.PRODUCTS.filter(function (x) { return x.id === id; })[0]; return p ? p.name : id; }
   function checkOther() {
     var t = $("al-other-t").value.trim(), res = $("al-res");
     if (t.length < 2) { res.className = "al-res warn"; res.textContent = "Napíš surovinu, na ktorú je alergický."; return; }
@@ -192,7 +191,7 @@
         if (!r.recognized) { res.className = "al-res warn"; res.textContent = "„" + t + "“ sme v zložení nenašli. Ak je to surovina, žiadna naša receptúra ju neobsahuje."; }
         else if (!r.contains.length) { res.className = "al-res ok"; res.textContent = "✓ „" + state.allergyOther + "“ neobsahuje žiadna naša receptúra."; }
         else if (all) { res.className = "al-res warn"; res.textContent = "„" + state.allergyOther + "“ obsahujú všetky receptúry. Napíš nám na podpora@granula.sk, poradíme."; }
-        else { res.className = "al-res ok"; res.textContent = "✓ Vylúčime receptúry so surovinou „" + state.allergyOther + "“: " + r.contains.map(productName).join(", ") + "."; }
+        else { res.className = "al-res ok"; res.textContent = "✓ Receptúry so surovinou „" + state.allergyOther + "“ vylúčime."; }
       })
       .catch(function () { res.className = "al-res warn"; res.textContent = "Overenie sa nepodarilo. Skús to znova."; })
       .then(function () { $("al-check").disabled = false; });
