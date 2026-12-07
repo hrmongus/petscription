@@ -77,7 +77,7 @@
     { id: "jahna", label: "Jahňacie", in: "jahňacie mäso a tuk" },
     { id: "jelen", label: "Jeleň", in: "jelenie mäso a loj" },
     { id: "kralik", label: "Králik", in: "králičie mäso" },
-    { id: "ryby", label: "Ryby", in: "lososový olej" },
+    { id: "ryby", label: "Ryby", in: "rybie mäso" },
     { id: "vajcia", label: "Vajcia", in: "sušené vajcia" },
     { id: "ryza", label: "Ryža", in: "ryža" },
     { id: "zemiaky", label: "Zemiaky", in: "zemiakové vločky" }
@@ -181,7 +181,7 @@
   var PRODUCTS = [
     {
       id: "hovadzie-morka-jahna",
-      allergens: ["hovadzie", "morka", "jahna", "ryby", "ryza", "zemiaky"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
+      allergens: ["hovadzie", "morka", "jahna", "ryza", "zemiaky"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
       proteins: ["Hovädzie", "Morka", "Jahňa"], // druhy mäsa (pre „Netoleruje tento proteín?“)
       name: "Hovädzie, morka & jahňa s ryžou",
       img: "img/produkty/hovadzie-morka-jahna-s-ryzou.webp",
@@ -198,7 +198,7 @@
     },
     {
       id: "morka-hus-kacica",
-      allergens: ["morka", "hus", "kacica", "kuracie", "ryby", "vajcia", "ryza"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
+      allergens: ["morka", "hus", "kacica", "kuracie", "vajcia", "ryza"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
       proteins: ["Morka", "Hus", "Kačica"], // druhy mäsa (pre „Netoleruje tento proteín?“)
       name: "Morka, hus & kačica s tekvicou",
       img: "img/produkty/morka-hus-kacica-s-tekvicou.webp",
@@ -627,6 +627,13 @@
     var d = derive(a, P);
     var elig = eligibility(d);
     var dec = decide(d, elig);
+    // žiadna receptúra bez alergénu (12/2026): neblokujeme, odporučíme najbližšiu vhodnú pre vek a veľkosť a povieme, že alergén obsahuje
+    var allergyFallback = false;
+    if (!dec.winner && ((d.allergies || []).length || (d.exclude || []).length)) {
+      var dNo = Object.assign({}, d, { allergies: [], exclude: [] });
+      var dec2 = decide(dNo, eligibility(dNo));
+      if (dec2.winner) { dec = dec2; allergyFallback = true; }
+    }
     var recommended = dec.winner ? byId(dec.winner.id) : null;
     // ručná zmena receptúry vo výsledku platí, len kým sa nezmení odporúčanie
     var swapped = recommended && a.recipe && a.recipeFor === recommended.id && a.recipe !== recommended.id ? byId(a.recipe) : null;
@@ -662,10 +669,13 @@
     // potreba, pre ktorú nemáme receptúru (pravidlo R1–R4 platí, ale jeho receptúry vypadli, napr. pre alergiu): odporúčame náhradu a povieme to
     var NEED = { R1: "štartér pre šteňa do 9. týždňa", R2: "receptúru pre gravidnú fenu", R3: "receptúru s nízkym tukom", R4: "receptúru s jedným druhom mäsa" };
     var unmet = product ? dec.trace.filter(function (t) { return t.rule.strict && t.applies && t.status === "noCandidate"; }).map(function (t) { return t.rule.id; }) : [];
-    var unmetNote = unmet.length ? "Teraz nemáme " + unmet.map(function (id) { return NEED[id]; }).join(" ani ") +
+    var algL = (d.allergies || []).map(function (id) { var al = ALLERGENS.filter(function (x) { return x.id === id; })[0]; return al ? al.label.toLowerCase() : id; });
+    if ((d.exclude || []).length && d.allergyOther) algL.push(d.allergyOther.toLowerCase());
+    if (allergyFallback) unmet = [];
+    var unmetNote = allergyFallback ? "Teraz nemáme receptúru bez suroviny, na ktorú je alergický (" + algL.join(", ") + "). Odporúčame najbližšiu vhodnú, ktorá ju však obsahuje. Ak chceš poradiť, napíš nám na podpora@granula.sk." : unmet.length ? "Teraz nemáme " + unmet.map(function (id) { return NEED[id]; }).join(" ani ") +
       ", ktorá by sedela aj ostatným odpovediam (napríklad alergiám). Odporúčame najbližšiu vhodnú. Ak chceš poradiť, napíš nám na podpora@granula.sk." : "";
     var second = dec.second ? PRODUCTS.filter(function (p) { return p.id === dec.second.id; })[0] : null;
-    return { params: P, derived: d, products: elig, rules: dec.trace, winner: dec.winner, product: product, unmet: unmet, unmetNote: unmetNote, recommended: recommended, swapped: !!swapped,
+    return { params: P, derived: d, products: elig, rules: dec.trace, winner: dec.winner, product: product, unmet: unmet, unmetNote: unmetNote, allergyFallback: allergyFallback, recommended: recommended, swapped: !!swapped,
       second: dec.second, secondProduct: second, secondDose: second ? doses.filter(function (x) { return x.product === second; })[0] : null,
       energy: en, dose: dose, doses: doses, bags: bags, recBag: recBag, notes: notes };
   }

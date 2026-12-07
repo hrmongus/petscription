@@ -116,5 +116,12 @@ describe('zadanie 12/2026', () => {
     expect(unmet.product).toBeTruthy();
     expect(unmet.unmet).toEqual(['R4']);
     expect(unmet.unmetNote).toMatch(/jedným druhom mäsa/);
+    // ryby: lososový olej nie je alergén
+    expect(computeServer({ ...BRUNO, allergies: ['ryby'] }).result.product!.id).toBe(none.product!.id);
+    // alergén vo všetkých receptúrach: neblokujeme, najbližšia vhodná + poznámka, bez „Bez alergénov“
+    const all: any = computeServer({ ...BRUNO, allergies: ['ine'], allergyOther: 'mrkva', exclude: ['hovadzie-morka-jahna', 'morka-hus-kacica', 'hovadzie', 'jahna', 'jelen-kralik'] }).result;
+    expect(all.product).toBeTruthy();
+    expect(all.allergyFallback).toBe(true);
+    expect(all.unmetNote).toMatch(/mrkva/);
   });
 });

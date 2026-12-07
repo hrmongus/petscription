@@ -190,7 +190,7 @@
         state.allergyOther = r.ingredient || t; state.exclude = r.contains; state.allergyChecked = true; save();
         if (!r.recognized) { res.className = "al-res warn"; res.textContent = "„" + t + "“ sme v zložení nenašli. Ak je to surovina, žiadna naša receptúra ju neobsahuje."; }
         else if (!r.contains.length) { res.className = "al-res ok"; res.textContent = "✓ „" + state.allergyOther + "“ neobsahuje žiadna naša receptúra."; }
-        else if (all) { res.className = "al-res warn"; res.textContent = "„" + state.allergyOther + "“ obsahujú všetky naše receptúry, takže pre tohto psa teraz nemáme vhodné granule. Môžeš pokračovať, alebo nám napíš na podpora@granula.sk, poradíme."; }
+        else if (all) { res.className = "al-res warn"; res.textContent = "„" + state.allergyOther + "“ obsahujú všetky naše receptúry. Vo výsledku ti odporučíme najbližšiu vhodnú, alebo nám napíš na podpora@granula.sk, poradíme."; }
         else { res.className = "al-res ok"; res.textContent = "✓ Receptúry so surovinou „" + state.allergyOther + "“ vylúčime."; }
       })
       .catch(function () { res.className = "al-res warn"; res.textContent = "Overenie sa nepodarilo. Skús to znova."; })
@@ -410,6 +410,7 @@
     }).join("") + '<li><span class="rh-ico g" aria-hidden="true">g</span><span>Denná dávka <b>' + r.dose.grams + "\u00a0g</b></span></li>";
     var algNames = algs.map(function (a) { return a.label.toLowerCase(); });
     if ((r.derived.exclude || []).length && state.allergyOther) algNames.push(state.allergyOther.toLowerCase());
+    if (r.allergyFallback) algNames = []; // odporúčaná receptúra alergén obsahuje: „Bez alergénov“ by klamalo
     $("r-allergy").hidden = !algNames.length;
     $("r-allergy").textContent = algNames.length ? "Bez alergénov: " + algNames.join(", ") : "";
 
