@@ -529,3 +529,4 @@ Všetkých 46 bodov z `ZADANIE-DEC-2026.md` hotových (rozhodnutia SPEC §10.39)
 - **Úvodná stránka (7. 12.):** sekcia Blog presunutá nad FAQ (značky `blog-home` presunuté spolu s ňou, build.py ich nájde), FAQ má hornú čiaru `bt`.
 - **Pätička (7. 12.):** Facebook odkazuje na `facebook.com/profile.php?id=61595539001006` (všetky stránky, šablóny build.py).
 - **Alergie „Iné“ (7. 12.):** plus ako hrubá SVG ikona (18 px ako ostatné), po overení iba „✓ Receptúry so surovinou „…“ vylúčime.“ bez zoznamu receptúr. `kviz.js?v=20261207`.
+- **Alergie „Neviem“ (7. 12.):** ikona otáznik v krúžku namiesto fajky.
