@@ -20,6 +20,7 @@
   var state = JSON.parse(JSON.stringify(BLANK));
   // výmena receptúry („… neznáša tento proteín?“) je od 12/2026 odstránená: staré uložené voľby sa zrušia v result()
   try { Object.assign(state, JSON.parse(sessionStorage.getItem(KEY)) || {}); } catch (e) {}
+  if (state.dogname) state.dogname = state.dogname.charAt(0).toLocaleUpperCase("sk") + state.dogname.slice(1);
   if (!(state.plan in E.PARAMS.plans)) state.plan = "mesiac";
   if (state.breed !== BLANK.breed) state.breedSet = true; // starší uložený stav bez príznaku // napr. zrušená možnosť „na 3 mesiace“
   // dokončené odpovede (max. 3 psy): so súhlasom s funkčnými cookies trvalo v localStorage, bez neho iba v sessionStorage
@@ -222,7 +223,7 @@
   function read() {
     if (current === "krok-1" && once("quiz_started")) { track("quiz_started", { entry: state.entry || (savedDogs().length ? "returning" : "new") }); }
     var fd = new FormData(quiz);
-    state.dogname = (fd.get("dogname") || "").trim();
+    state.dogname = (fd.get("dogname") || "").trim(); state.dogname = state.dogname.charAt(0).toLocaleUpperCase("sk") + state.dogname.slice(1); // vždy s veľkým začiatočným písmenom
     state.sex = fd.get("sex") || "";
     state.breed = fd.get("breed");
     state.kg = +fd.get("kg");

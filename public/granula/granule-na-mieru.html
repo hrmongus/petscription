@@ -559,7 +559,6 @@
 .tr-tips{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.5}
 .tr-pdf{display:flex;flex-direction:column;gap:8px;align-items:flex-start;background:var(--l);border:2px solid var(--n);padding:18px 20px;font-size:16px;line-height:1.5;box-shadow:6px 6px 0 var(--n)}
 .tr-pdf-b{background:var(--n);color:var(--l);font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px 4px}
-.tr-more{font-size:15px}.tr-more a{color:var(--k);font-weight:800}
 @media (max-width:640px){.tr-steps li{grid-template-columns:78px 1fr 40px;gap:8px;font-size:13px}.tr-g{grid-column:1 / -1;text-align:left}}
 .ro:has(input:checked) .ro-days b{color:var(--l)}
 .ro-days b{font-size:20px;font-weight:900;color:var(--k)} /* RS4: väčší údaj, koľko dní balenie vydrží */
@@ -1013,19 +1012,18 @@
     </div>
     <div class="rm-facts">
       <details class="rm-tr" id="r-transition"><summary>Ako prejsť na nové granule<i aria-hidden="true">+</i></summary><div class="tr-in">
-    <p class="tr-lead">Prechod by mal trvať 2–3 týždne. Granulu primiešavaj k doterajšiemu krmivu a jej podiel zvyšuj po krokoch, každý krok aspoň 3 dni. Gramy sú podiel z dennej dávky Granuly pre tvojho psa.</p>
+    <p class="tr-lead">Prechod by mal trvať 2–3 týždne. Nové granule primiešavaj k doterajšiemu krmivu a ich podiel zvyšuj po krokoch. Každý krok by mal trvať aspoň 3 dni. Gramy v grafe sú podiel z dennej dávky nových granúl (<span data-name="tvoj pes">tvoj pes</span>: <b data-pct="100"></b> denne).</p>
     <ol class="tr-steps"><li><span class="tr-d">1.–3. deň</span><span class="tr-bar"><i style="width:10%"></i></span><span class="tr-p">10&nbsp;%</span><span class="tr-g"><b data-pct="10"></b> Granuly</span></li><li><span class="tr-d">4.–6. deň</span><span class="tr-bar"><i style="width:25%"></i></span><span class="tr-p">25&nbsp;%</span><span class="tr-g"><b data-pct="25"></b> Granuly</span></li><li><span class="tr-d">7.–9. deň</span><span class="tr-bar"><i style="width:50%"></i></span><span class="tr-p">50&nbsp;%</span><span class="tr-g"><b data-pct="50"></b> Granuly</span></li><li><span class="tr-d">10.–12. deň</span><span class="tr-bar"><i style="width:75%"></i></span><span class="tr-p">75&nbsp;%</span><span class="tr-g"><b data-pct="75"></b> Granuly</span></li><li><span class="tr-d">13.–15. deň</span><span class="tr-bar"><i style="width:90%"></i></span><span class="tr-p">90&nbsp;%</span><span class="tr-g"><b data-pct="90"></b> Granuly</span></li><li><span class="tr-d">od 16. dňa</span><span class="tr-bar"><i style="width:100%"></i></span><span class="tr-p">100&nbsp;%</span><span class="tr-g"><b data-pct="100"></b> Granuly</span></li></ol>
     <ul class="tr-tips">
-      <li><b>Maj dosť starého krmiva.</b> Pred prechodom si nechaj doterajšie krmivo na celé 2–3 týždne.</li>
-      <li><b>Počítaj z gramov, nie z odmerky.</b> Staré a nové granule majú inú energetickú hodnotu, a teda aj inú dávku v gramoch. Podiel starého krmiva ber z jeho dennej dávky, podiel Granuly z dávky vyššie.</li>
-      <li><b>Tempo určuje pes, nie kalendár.</b> Na ďalší krok sa posuň, až keď má pes pevnú stolicu. Keď stolica zmäkne, vráť sa o krok späť.</li>
-      <li><b>Citlivé trávenie?</b> Nechaj na každý krok 5–7 dní.</li>
+      <li><b>Uisti sa, že máš dosť doterajšieho krmiva</b> na celé 2–3 týždne prechodu.</li>
+      <li><b>Má <span data-name="tvoj pes">tvoj pes</span> citlivé trávenie?</b> Každý krok by mal trvať 5–7 dní namiesto 3.</li>
+      <li><b>Tempo prechodu určuje trávenie.</b> Na ďalší krok sa posuň, až keď má <span data-name="tvoj pes">tvoj pes</span> pevnú stolicu. Keď stolica zmäkne, vráť sa o krok späť.</li>
+      <li><b>Váž v gramoch, nie odmerkou.</b> Každé krmivo má inú energetickú hodnotu, a preto aj inú dennú dávku. Príklad: pri 25&nbsp;% daj 25&nbsp;% dennej dávky nových granúl (gramy v grafe) a 75&nbsp;% dennej dávky doterajšieho krmiva (podľa jeho balenia).</li>
     </ul>
     <div class="tr-pdf">
       <span class="tr-pdf-b">PDF návod zadarmo</span>
       <p><b>Ku každej objednávke dostaneš PDF návod „Ako úspešne prejsť na nové granule“</b>, ktorý sme pripravili v spolupráci s veterinármi.</p>
     </div>
-    <p class="tr-more">Podrobne aj s príkladmi: <a href="blog/ako-spravne-prejst-na-nove-granule/">Ako prejsť na nové granule bez hnačky</a></p>
       </div></details>
       <details><summary>Zloženie<i aria-hidden="true">+</i></summary><p id="f-comp"></p></details>
       <details><summary>Analytické zložky<i aria-hidden="true">+</i></summary><p id="f-anal"></p></details>
@@ -1280,7 +1278,7 @@
 <script src="psc.js?v=20261124a"></script>
 <script src="doprava-config.js?v=20261124a"></script>
 <script src="doprava.js?v=20261206"></script>
-<script src="kviz.js?v=20261207d"></script>
+<script src="kviz.js?v=20261207e"></script>
 <script src="reviews.js?v=20261206"></script>
 <script src="site.js"></script>
 <!-- Klaviyo onsite: vypnutý (type="text/plain"), cookies.js ho zapne až po súhlase s marketingovými cookies -->

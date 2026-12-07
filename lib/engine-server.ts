@@ -19,7 +19,7 @@ const AGE = (max: number) =>
 export const FOCUS = ['alergia', 'energia', 'imunita', 'kby', 'nic', 'pankreas', 'srst', 'svaly', 'travenie', 'vaha', 'vyberavy', 'zapach'] as const;
 
 export const AnswersSchema = z.object({
-  dogname: z.string().trim().min(1).max(30),
+  dogname: z.string().trim().min(1).max(30).transform((v) => v.charAt(0).toLocaleUpperCase('sk') + v.slice(1)), // meno psa vždy s veľkým začiatočným písmenom
   sex: z.enum(['pes', 'fenka']),
   breed: z.enum(ids(engine.BREEDS)),
   breedSet: z.boolean().optional(),
