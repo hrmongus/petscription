@@ -513,31 +513,20 @@ section[id]{scroll-margin-top:96px}
 @media (max-width:640px){
   .pd-main,.pd-gal .pd-thumbs{width:100%;min-width:0}
   .pd-arw{width:38px;height:38px}
-  .pd-fit{padding:16px 10px 34px}
-  /* mobil: kritérium ako celý riadok nad 5 stĺpcami (názvy sa nelámu po slovách), okraje mimo šípok */
-  .pd-fit{padding:18px 50px 34px}
+  /* mobil: rovnaká tabuľka ako na desktope, produkt.js ju zmenší (zoom) do štvorca; hlavičky krátke, veľkým písmom */
+  .pd-fit{padding:20px 100px 60px;gap:12px}
   .ct-top{padding:0}
-  .ct-h{font-size:26px}
-  .ct,.ct thead,.ct tbody{display:block}
-  .ct tr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-  .ct thead th:first-child{display:none}
-  .ct thead th,.ct thead th + th,.ct thead th:last-child,.ct thead .ct-g{border:0;border-bottom:2px solid var(--n);background:transparent;padding:0 0 6px;font-size:9px;letter-spacing:0;text-transform:none;font-weight:800;line-height:1.15;vertical-align:bottom}
-  .ct thead th{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:0 1px 8px}
-  .ct thead img{width:44px;height:44px;margin:0 auto 7px}
-  .ct-col{min-height:0;height:14px;display:flex;align-items:center;justify-content:center;font-size:8px;letter-spacing:0;text-transform:uppercase;white-space:nowrap}
+  .ct-h{font-size:40px}
+  .ct td{padding:6px}
+  .ct thead th{padding:10px 3px 8px}
+  .ct{table-layout:fixed}
+  .ct thead th:first-child{width:36%}
+  .ct thead img{width:52px;height:52px;max-width:100%}
+  .ct-col{min-height:0;height:16px;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.02em;white-space:nowrap}
   .ct-col .lg{display:none}.ct-col .sh{display:inline}
-  .ct thead .logo{font-size:8px;padding:2px 4px 1px;display:inline-block;transform:rotate(-3deg)}
-  .ct tbody th{grid-column:1/-1;border:0;background:transparent;padding:14px 0 7px;min-width:0;font-size:13px;line-height:1.25}
-  .ct-ico{width:28px;height:28px}.ct-ico svg{width:22px;height:22px}
+  .ct thead .logo{font-size:10px;padding:2px 4px 1px}
+  .ct tbody th{min-width:0;font-size:15px}
   .ct-c{gap:8px}
-  .ct-q{width:20px;height:20px;font-size:11px}
-  .ct td,.ct th + td,.ct td + td,.ct .ct-g,.ct tbody tr:last-child .ct-g{border:2px solid var(--n);border-left:0;padding:7px 0;background:var(--ml)}
-  .ct th + td{border-left:2px solid var(--n)}
-  .ct td.ct-g{background:var(--m)}
-  .ct-y,.ct-n{width:24px;height:24px}.ct-y.ct-yg{width:26px;height:26px}
-  .ct-y svg,.ct-n svg{width:14px;height:14px}
-  .ct-tip{font-size:12px;margin-top:6px}
-  .ct-note{font-size:11px}
 }
 /* Bezodná Granula (O3) */
 .bz-box{display:flex;justify-content:center}

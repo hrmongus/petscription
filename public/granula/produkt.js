@@ -22,10 +22,10 @@
   function fitTable() {
     if (table.hidden) return;
     var mob = window.matchMedia("(max-width:640px)").matches, bw = table.clientWidth, bh = table.clientHeight;
-    var d = mob ? bw : Math.max(bw, 760);
+    var d = mob ? 740 : Math.max(bw, 760);
     fit.style.zoom = 1; fit.style.width = d + "px";
     var z = Math.min(bw / d, bh / fit.offsetHeight);
-    if (z < 0.62) z = bw / d;
+    if (!mob && z < 0.62) z = bw / d;
     fit.style.zoom = z;
   }
   window.addEventListener("resize", fitTable);
