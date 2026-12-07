@@ -530,3 +530,4 @@ Všetkých 46 bodov z `ZADANIE-DEC-2026.md` hotových (rozhodnutia SPEC §10.39)
 - **Pätička (7. 12.):** Facebook odkazuje na `facebook.com/profile.php?id=61595539001006` (všetky stránky, šablóny build.py).
 - **Alergie „Iné“ (7. 12.):** plus ako hrubá SVG ikona (18 px ako ostatné), po overení iba „✓ Receptúry so surovinou „…“ vylúčime.“ bez zoznamu receptúr. `kviz.js?v=20261207`.
 - **Alergie „Neviem“ (7. 12.):** ikona otáznik v krúžku namiesto fajky.
+- **Zameranie „Zápach“ (7. 12.):** ikona tri vlnky (`vlny` v icons.js) namiesto yuccy; `icons.js?v=20261207`.
