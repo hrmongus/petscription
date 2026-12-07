@@ -481,6 +481,6 @@ Každá položka čaká na potvrdenie, kým nie je označená ✅.
     - **Porovnávacia tabuľka** je v kóde ako 2. snímka galérie produktu.
     - **Súhlasy pred platbou** (VOP povinný, novinky nepovinný) bez databázy, iba v metadátach Stripe: `terms` (čas servera ISO), `terms_v` (`CONSENT_VERSION` v `lib/checkout.ts`, teraz `2026-12`), `news` (`1`/`0`). Server bez `terms: true` checkout odmietne.
     - **Navrhnuté:** samostatné políčko pripomenutia nedokončenej objednávky zadanie zrušilo; pripomenutie (Klaviyo „Started Checkout“) sa teraz posiela iba so súhlasom s novinkami (`reminder = news`, doklad `REMINDER_TEXT` = text políčka noviniek v `quiz_sessions`). Bez tohto by sa pripomenutia neposielali vôbec.
-    - **Sociálne siete:** instagram.com/granula.sk, facebook.com/granula.sk, tiktok.com/@granula.sk.
+    - **Sociálne siete:** instagram.com/granula.sk, facebook.com/profile.php?id=61595539001006, tiktok.com/@granula.sk.
     - **Podporné články:** zdroje `content/blog/_podpora/*.md`, generuje `build.py` do `/podpora/<slug>/` (náhľady `/podpora/nahlad/`, noindex), zoznam na stránke Podpora; v redakcii záložky Blog / Support, rovnaký tok (koncept → náhľad → schválenie). Kontrola iba `SUPPORT_RULES` (bez GEO pravidiel blogu). Obsah dodá Granula, zatiaľ vzorový koncept.
     - **„Vrece/vrecko“ → „balenie“** v texte všade (web, portál, e-maily, admin, blog); mená súborov, id a URL bez zmeny.
