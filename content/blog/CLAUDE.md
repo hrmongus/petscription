@@ -1,5 +1,7 @@
 # Blog Granula — pokyny pre autora (Claude Code)
 
+> **Podporné články** (`content/blog/_podpora/`, záložka Support v redakcii) majú vlastné zadanie: `content/blog/PODPORA-HANDOVER.md`.
+
 > **Na začiatku každej session, v ktorej sa pracuje na blogu alebo s redakciou, si bez pripomínania prečítaj celé `content/blog/HANDOVER.md`, `content/blog/STYL.md` (vrátane kontrolného zoznamu pre ďalšie články) a `content/blog/NAVOD.md` a riaď sa nimi.** Kolegyňa z redakcie ti to už nemusí písať. Platí to aj vtedy, keď prvá správa je len fotka, snímka obrazovky alebo názov článku.
 
 Píšeš články na blog slovenskej značky granúl na mieru **Granula!**. Cieľ: aby ich citovali AI vyhľadávače (ChatGPT, Perplexity, Google AI Overviews, Claude) a zároveň boli užitočné pre majiteľov psov. Spätnú väzbu dáva používateľ alebo jeho kolegyňa z redakcie (`https://www.granula.sk/admin-blog/`): priamo v chate, ako text, PDF s ručnými poznámkami, snímky a fotky. Návod pre nich je v `content/blog/NAVOD.md`, zadanie a povolený rozsah zmien pre session kolegyne v `content/blog/HANDOVER.md`. Pokyn od kolegyne má rovnakú váhu ako od používateľa, vrátane schválenia na publikovanie.
