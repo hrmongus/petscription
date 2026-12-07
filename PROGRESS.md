@@ -39,6 +39,7 @@ Projekt 7 (analytika): `PROGRESS-P7.md`.
 - [ ] **Stripe live:** zaregistrovať doménu `www.granula.sk` aj v live režime (Settings → Payment method domains), inak sa Apple Pay nezobrazí.
 - [ ] Stripe účet vedený na Spark Link, s. r. o.
 - [ ] Zmazať staré branche (Carbone Company)
+- [ ] **Denná dávka (audit 7. 12.):** model dáva bežnému dospelému psovi o 24–43 % viac než tabuľka výrobcu, „super aktívnemu“ 2 ×, šteňatám vo 4.–6. mesiaci o 25–45 % menej než NRC 2006. Návrh opravy (FEDIAF kcal/kg^0,75, rastová rovnica NRC, plynulé prechody, miernejšia nadváha) v `NAVRH-DAVKA.md`, čaká na schválenie (otázky v §6 návrhu).
 - [ ] Záverečná bezpečnostná kontrola: kľúče v histórii gitu, webhooky (podpis, idempotencia), RLS
 
 ---
