@@ -559,7 +559,17 @@
     $("s-disc-l").textContent = "Zľava predplatného −" + Math.round(d * 100) + "\u00a0%";
     $("s-disc").textContent = x.price == null ? "" : "−" + eur(x.price * d);
     var od = shipFrom ? "od\u00a0" : "";
-    $("s-ship").textContent = shipFrom && !ship ? "zadarmo na výdajné miesto" : od + shipEur(ship);
+    // predplatné: bežnú cenu dopravy (jednorazová) ukážeme prečiarknutú a riadok zvýrazníme ako zľavu
+    var shipFull = null;
+    if (d && window.GranulaCarriers && GranulaCarriers.methodsFor) {
+      var dm2 = window.GranulaDelivery && GranulaDelivery.active() ? GranulaDelivery.method() : null;
+      if (dm2) shipFull = GranulaCarriers.price(dm2, x.bag.id, r.params.shipping, "raz");
+      else { var fo = GranulaCarriers.methodsFor(x.bag.id).map(function (m) { return GranulaCarriers.price(m, x.bag.id, r.params.shipping, "raz"); }); if (fo.length) shipFull = Math.min.apply(null, fo); }
+      if (shipFull != null && shipFull <= ship) shipFull = null;
+    }
+    $("s-ship-row").className = shipFull != null ? "disc" : "";
+    $("s-ship-l").textContent = shipFull != null && !ship ? "Doprava na výdajné miesto" : "Doprava";
+    $("s-ship").innerHTML = shipFull != null ? "<s>" + eur(shipFull) + "</s>" + (ship ? od + eur(ship) : "zadarmo") : od + shipEur(ship);
     var total = x.price == null ? null : Math.round((x.price * (1 - d) + ship) * 100) / 100;
     $("s-total").textContent = total == null ? "—" : od + eur(total);
     $("s-note").textContent = d ? "Potom " + od + eur(total) + " každých " + days(x.days) + ". Ďalšie balenie pošleme tak, aby prišlo asi " + days(r.params.reorderLeadDays - r.params.shipDays) + " predtým, ako sa minie." : "Platíš raz. Ďalšie balenie si objednáš, keď budeš chcieť.";
@@ -765,7 +775,8 @@
     if (!pay) return;
     renderOrder();
     ["name", "meta", "bag-l", "bag", "disc-l", "disc", "total", "note"].forEach(function (k) { $("p-" + k).textContent = $("s-" + k).textContent; });
-    $("p-ship-price").textContent = $("s-ship").textContent;
+    $("p-ship-price").innerHTML = $("s-ship").innerHTML;
+    $("p-ship-row").className = $("s-ship-row").className; $("p-ship-l").textContent = $("s-ship-l").textContent;
     $("p-disc-row").hidden = $("s-disc-row").hidden;
     $("p-pack").src = $("s-pack").src;
     $("p-pack").alt = $("s-pack").alt;

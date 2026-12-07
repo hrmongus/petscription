@@ -528,16 +528,36 @@ section[id]{scroll-margin-top:96px}
   .ct-c{gap:8px}
 }
 /* Bezodná Granula (O3) */
-.bz-box{display:flex;justify-content:center}
-.bz-copy{position:relative;width:100%;background:var(--k);color:var(--m);border:2px solid var(--n);padding:44px clamp(20px,5vw,64px);display:flex;flex-direction:column;align-items:flex-start;gap:18px;overflow:hidden}
-.bz .h2{color:var(--m)}
-.bz .h2 span{color:var(--l)}
-.bz-inf{position:absolute;right:-10px;top:-60px;font:900 260px/1 var(--font);color:rgba(255,247,238,.08);pointer-events:none}
-.bz-lead{font-size:18px;line-height:1.5;max-width:620px}
-.bz-badges{list-style:none;margin:4px 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
-.bz-badges li{background:var(--ml);color:var(--n);border:2px solid var(--n);font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px 7px}
-.bz-badges li:first-child{background:var(--o)}
-@media (max-width:640px){.bz-copy{padding:32px 18px}.bz-lead{font-size:16px}.bz-inf{font-size:180px;top:-40px}}
+/* Bezodná Granula: svetlé pozadie, 3 kroky + časová os balenia, výhody, CTA na dotazník */
+.bz-head{max-width:760px}
+.bz-lead{font-size:18px;line-height:1.5;margin-top:14px;max-width:620px}
+.bz-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:36px;align-items:stretch}
+.bz-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border:2px solid var(--n);background:var(--ml)}
+.bz-steps li{display:flex;gap:18px;padding:20px 22px}
+.bz-steps li + li{border-top:2px solid var(--n)}
+.bz-n{flex:none;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:var(--o);border:2px solid var(--n);font:900 18px/1 var(--font)}
+.bz-steps b{display:block;font-weight:900;font-size:16px;text-transform:uppercase;letter-spacing:.02em;line-height:1.2}
+.bz-steps p{margin-top:6px;font-size:15px;line-height:1.5}
+.bz-tl{margin:0;border:2px solid var(--n);background:var(--ml);padding:22px 24px 24px;display:flex;flex-direction:column;gap:18px}
+.bz-tl figcaption{font-size:15px;line-height:1.4}
+.bz-tl figcaption b{color:var(--k);font-weight:900}
+.bz-bar{height:22px;border:2px solid var(--n);background:var(--m);position:relative;overflow:hidden}
+.bz-bar i{position:absolute;inset:0;background:linear-gradient(90deg,var(--o) 0 89%,var(--k) 89% 100%)}
+.bz-marks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.bz-marks li{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:baseline;padding:10px 0;font-size:15px;line-height:1.4}
+.bz-marks li + li{border-top:2px solid var(--m)}
+.bz-marks b{font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.bz-marks li.hl b,.bz-marks li.hl span{color:var(--k);font-weight:800}
+.bz-perks{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--n)}
+.bz-perks li{padding:18px 22px;display:flex;flex-direction:column;gap:4px;background:var(--ml)}
+.bz-perks li + li{border-left:2px solid var(--n)}
+.bz-perks b{font:900 26px/1.1 var(--font);text-transform:uppercase;color:var(--k)}
+.bz-perks span{font-size:15px;line-height:1.4}
+.bz-cta{margin-top:28px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.bz-cta p{font-size:14px;color:#5E5852}
+@media (max-width:900px){.bz-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.bz-lead{font-size:16px}.bz-steps li{padding:16px}.bz-tl{padding:18px 16px 20px}.bz-marks li{grid-template-columns:78px 1fr;font-size:14px}
+  .bz-perks{grid-template-columns:1fr}.bz-perks li + li{border-left:0;border-top:2px solid var(--n)}.bz-perks b{font-size:22px}}
 
 .pd-main img{width:100%;height:100%;object-fit:cover;display:block}
 .pd-thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}

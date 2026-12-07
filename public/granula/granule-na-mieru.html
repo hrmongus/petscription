@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,900&display=swap">
-<link rel="stylesheet" href="granula.css?v=20261207d">
+<link rel="stylesheet" href="granula.css?v=20261207e">
 <!-- ?v= pri zmene doprava/kviz/cookies zvýšiť, aby prehliadač (Safari) nepoužil starú kópiu -->
 <link rel="stylesheet" href="doprava.css?v=20261206">
 <style>
@@ -445,6 +445,7 @@
 .sum-lines{display:flex;flex-direction:column;gap:10px;padding-top:16px;border-top:1px solid #CDBFB0}
 .sum-lines > div{display:flex;justify-content:space-between;gap:12px;font-size:15px;font-weight:500}
 .sum-lines .disc{color:var(--k);font-weight:700}
+.sum-lines .disc s{font-weight:500;opacity:.75;margin-right:6px}
 /* „i“ pri predplatnom: rozbalí vysvetlenie (štvorcová dlaždica s rámom, farba podľa karty) */
 .pp-i{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-left:6px;vertical-align:2px;border:2px solid currentColor;background:transparent;color:inherit;font:italic 900 13px/1 Montserrat,sans-serif;cursor:pointer;padding:0}
 .pp-i:hover,.pp-i[aria-expanded="true"]{box-shadow:inset 0 0 0 2px currentColor}
@@ -1159,7 +1160,7 @@
         <div class="sum-lines">
           <div><span id="s-bag-l"></span><span id="s-bag"></span></div>
           <div class="disc" id="s-disc-row"><span id="s-disc-l"></span><span id="s-disc"></span></div>
-          <div><span>Doprava</span><span id="s-ship"></span></div>
+          <div id="s-ship-row"><span id="s-ship-l">Doprava</span><span id="s-ship"></span></div>
           <div class="promo"><label class="sr-only" for="promo">Zľavový kód</label><input id="promo" name="promo" placeholder="Zľavový kód" autocomplete="off"><button type="button" id="promo-btn">Použiť</button></div>
           <p class="promo-msg" id="promo-msg" role="status" hidden></p>
         </div>
@@ -1213,7 +1214,7 @@
         <div class="sum-lines">
           <div><span id="p-bag-l"></span><span id="p-bag"></span></div>
           <div class="disc" id="p-disc-row"><span id="p-disc-l"></span><span id="p-disc"></span></div>
-          <div><span>Doprava</span><span id="p-ship-price"></span></div>
+          <div id="p-ship-row"><span id="p-ship-l">Doprava</span><span id="p-ship-price"></span></div>
         </div>
         <div class="sum-total"><div><span>Spolu dnes</span><b id="p-total"></b></div><p id="p-note"></p></div>
       </div>
@@ -1278,7 +1279,7 @@
 <script src="psc.js?v=20261124a"></script>
 <script src="doprava-config.js?v=20261124a"></script>
 <script src="doprava.js?v=20261206"></script>
-<script src="kviz.js?v=20261207e"></script>
+<script src="kviz.js?v=20261207f"></script>
 <script src="reviews.js?v=20261206"></script>
 <script src="site.js"></script>
 <!-- Klaviyo onsite: vypnutý (type="text/plain"), cookies.js ho zapne až po súhlase s marketingovými cookies -->

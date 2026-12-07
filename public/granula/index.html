@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,900&display=swap">
-<link rel="stylesheet" href="granula.css?v=20261207d">
+<link rel="stylesheet" href="granula.css?v=20261207e">
 <style>
 /* ---------- hero: polovica text (Mlieko), polovica fotka na celú výšku ---------- */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:clamp(560px,calc(100vh - 150px),760px);border-bottom:0}
@@ -310,13 +310,37 @@
 
 <!-- Bezodná Granula (predplatné) -->
 <section id="bezodna" class="sec bz">
-  <div class="wrap bz-box">
-    <div class="bz-copy">
-      <span class="bz-inf" aria-hidden="true">∞</span>
-      <h2 class="h2">Bezodná <span>Granula</span> <span class="bz-inf-t" aria-hidden="true">∞</span></h2>
+  <div class="wrap">
+    <div class="head bz-head">
+      <div class="eyebrow">Bezodná Granula</div>
+      <h2 class="h2">Granule vypusť <span class="ac">z hlavy.</span></h2>
       <p class="bz-lead">Už nikdy nemusíš myslieť na to, že dochádzajú granule. Ďalšie balenie pošleme skôr, než to súčasné dôjde.</p>
-      <ul class="bz-badges"><li>Zľava 10&nbsp;%</li><li>Doprava ZDARMA na výdajné miesto</li><li>Bez viazanosti</li></ul>
-      <a class="btn btn-o" href="granule-na-mieru.html">Granule na mieru →</a>
+    </div>
+    <div class="bz-grid">
+      <ol class="bz-steps">
+        <li><span class="bz-n">1</span><div><b>Vypočítame, koľko balenie vydrží</b><p>Z dennej dávky tvojho psa vieme presne, na koľko dní mu balenie stačí.</p></div></li>
+        <li><span class="bz-n">2</span><div><b>Ďalšie balenie pošleme včas</b><p>Pár dní vopred ti pošleme e-mail. Balenie potom odíde tak, aby prišlo asi 4 dni predtým, ako sa súčasné minie.</p></div></li>
+        <li><span class="bz-n">3</span><div><b>Všetko riadiš v Granula Portáli</b><p>Dodávku posunieš, preskočíš alebo pozastavíš. Zrušiť môžeš kedykoľvek, bez viazanosti a bez poplatku.</p></div></li>
+      </ol>
+      <figure class="bz-tl" aria-label="Príklad: balenie 9 kg pri dávke 240 g denne vydrží 37 dní, ďalšie príde 33. deň">
+        <figcaption><b>Príklad</b> · balenie 9&nbsp;kg, dávka 240&nbsp;g denne = <b>37 dní</b></figcaption>
+        <div class="bz-bar" aria-hidden="true"><i></i></div>
+        <ol class="bz-marks">
+          <li><b>1. deň</b><span>Balenie je u teba</span></li>
+          <li><b>28. deň</b><span>Pošleme ti pripomienku e-mailom</span></li>
+          <li class="hl"><b>33. deň</b><span>Ďalšie balenie je u teba</span></li>
+          <li><b>37. deň</b><span>Pôvodné balenie dojedené</span></li>
+        </ol>
+      </figure>
+    </div>
+    <ul class="bz-perks">
+      <li><b>−10&nbsp;%</b><span>na každé balenie s Bezodnou Granulou</span></li>
+      <li><b>0&nbsp;€</b><span>doprava na výdajné miesto</span></li>
+      <li><b>Bez viazanosti</b><span>zrušíš jedným klikom v portáli</span></li>
+    </ul>
+    <div class="bz-cta">
+      <a class="btn btn-o" href="granule-na-mieru.html">Spočítaj dávku pre svojho psa →</a>
+      <p>Bezodnú Granulu si zvolíš pri objednávke, hneď po výpočte dávky.</p>
     </div>
   </div>
 </section>
