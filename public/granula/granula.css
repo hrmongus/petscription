@@ -475,6 +475,7 @@ section[id]{scroll-margin-top:96px}
 /* tabuľka je v rovnakom štvorci ako fotky (nič neposkočí); produkt.js ju zmenší (zoom), aby sa zmestila, na mobile sa posúva zvisle */
 .pd-table{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column}
 .pd-table[hidden]{display:none}
+.pd-main.is-table::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;z-index:2;pointer-events:none;background:linear-gradient(rgba(244,235,226,0),var(--m) 70%)}
 .pd-fit{padding:22px 62px 36px;display:flex;flex-direction:column;gap:14px;margin:auto;flex:none}
 .ct-top{display:flex;flex-direction:column;gap:6px}
 .ct-h{font-size:clamp(26px,3vw,38px);line-height:1}
@@ -513,29 +514,29 @@ section[id]{scroll-margin-top:96px}
   .pd-main,.pd-gal .pd-thumbs{width:100%;min-width:0}
   .pd-arw{width:38px;height:38px}
   .pd-fit{padding:16px 10px 34px}
-  .ct-top{padding:0 44px}
-  .ct{font-size:12px}
-  .ct thead th{font-size:9px;letter-spacing:.02em;padding:8px 2px 6px}
-  .ct thead img{width:40px;height:40px}
-  .ct{table-layout:fixed}
-  .ct thead th:not(:first-child),.ct td{width:13.5%}
-  .ct tbody th{min-width:0;font-size:11px;line-height:1.2}
-  .ct-ico{width:30px;height:30px}.ct-ico svg{width:26px;height:26px}
-  .ct-c{gap:5px;flex-wrap:wrap}
+  /* mobil: kritérium ako celý riadok nad 5 stĺpcami (názvy sa nelámu po slovách), okraje mimo šípok */
+  .pd-fit{padding:18px 50px 34px}
+  .ct-top{padding:0}
+  .ct-h{font-size:26px}
+  .ct,.ct thead,.ct tbody{display:block}
+  .ct tr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+  .ct thead th:first-child{display:none}
+  .ct thead th,.ct thead th + th,.ct thead th:last-child,.ct thead .ct-g{border:0;border-bottom:2px solid var(--n);background:transparent;padding:0 0 6px;font-size:9px;letter-spacing:0;text-transform:none;font-weight:800;line-height:1.15;vertical-align:bottom}
+  .ct thead th{display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+  .ct thead img{width:34px;height:34px;margin:0 auto 5px}
+  .ct-col{min-height:0}.ct-col .lg{display:none}.ct-col .sh{display:inline}
+  .ct thead .logo{font-size:8px;padding:2px 3px 1px;display:inline-block}
+  .ct tbody th{grid-column:1/-1;border:0;background:transparent;padding:14px 0 7px;min-width:0;font-size:13px;line-height:1.25}
+  .ct-ico{width:28px;height:28px}.ct-ico svg{width:22px;height:22px}
+  .ct-c{gap:8px}
   .ct-q{width:20px;height:20px;font-size:11px}
-  .ct-y,.ct-n{width:22px;height:22px}.ct-y.ct-yg{width:24px;height:24px}
+  .ct td,.ct th + td,.ct td + td,.ct .ct-g,.ct tbody tr:last-child .ct-g{border:2px solid var(--n);border-left:0;padding:7px 0;background:var(--ml)}
+  .ct th + td{border-left:2px solid var(--n)}
+  .ct td.ct-g{background:var(--m)}
+  .ct-y,.ct-n{width:24px;height:24px}.ct-y.ct-yg{width:26px;height:26px}
   .ct-y svg,.ct-n svg{width:14px;height:14px}
-  .ct td{padding:6px 1px}
-  .ct thead th{font-size:8px;letter-spacing:0;padding:6px 1px;overflow-wrap:anywhere}
-  .ct-col .lg{display:none}.ct-col .sh{display:inline}.ct-col{min-height:0}
-  .ct thead img{width:34px;height:34px;margin-bottom:5px}
-  .ct thead .logo{font-size:7px;padding:2px 2px 1px;transform:none;display:inline-block;max-width:100%}
-  /* názvy stĺpcov celé (bez lámania uprostred slova), (?) ako odznak na rohu ikony */
-  .ct thead th{overflow-wrap:normal;word-break:normal;text-transform:none;font-size:9px;font-weight:800}
-  .ct thead th:not(:first-child),.ct td{width:14.4%}
-  .ct-c{flex-wrap:nowrap;align-items:center}
-  .ct-q{position:absolute;left:20px;top:50%;margin-top:2px;width:17px;height:17px;font-size:9px}
-  .ct tbody th:has(.ct-tip:not([hidden])) .ct-q{top:8px;margin-top:20px}
+  .ct-tip{font-size:12px;margin-top:6px}
+  .ct-note{font-size:11px}
 }
 /* Bezodná Granula (O3) */
 .bz-box{display:flex;justify-content:center}
