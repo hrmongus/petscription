@@ -529,7 +529,6 @@
 @media (min-width:1500px){
   .rh > *{width:100%;max-width:1280px;margin-inline:auto}
   .rm{max-width:1280px;margin-inline:auto;padding-inline:0}
-  .rm-tr{max-width:1280px;padding-inline:0}
 }
 .rm-bags{display:flex;flex-direction:column;gap:16px}
 .rm-h{font-size:28px;font-weight:900;text-transform:uppercase}
@@ -546,8 +545,8 @@
 .ro-price{font-size:32px;font-weight:900;line-height:1}
 .ro-days{font-size:14px}
 /* výsledok: ako prejsť na nové granule (RS3, 12/2026) */
-.rm-tr{max-width:1100px;margin:0 auto;padding:44px var(--gutter);display:flex;flex-direction:column;gap:18px}
-.rm-tr .rm-h span{color:var(--k)}
+.rm-tr .tr-in{margin-top:14px;display:flex;flex-direction:column;gap:16px}
+.rm-facts .tr-lead,.rm-facts .tr-pdf p{margin-top:0;font-size:15px}
 .tr-lead{font-size:16px;line-height:1.55;max-width:720px}
 .tr-steps{list-style:none;margin:0;padding:0;border:2px solid var(--n);background:var(--ml)}
 .tr-steps li{display:grid;grid-template-columns:110px 1fr 54px 120px;align-items:center;gap:12px;padding:10px 14px;font-size:14px}
@@ -561,7 +560,7 @@
 .tr-pdf{display:flex;flex-direction:column;gap:8px;align-items:flex-start;background:var(--l);border:2px solid var(--n);padding:18px 20px;font-size:16px;line-height:1.5;box-shadow:6px 6px 0 var(--n)}
 .tr-pdf-b{background:var(--n);color:var(--l);font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px 4px}
 .tr-more{font-size:15px}.tr-more a{color:var(--k);font-weight:800}
-@media (max-width:640px){.tr-steps li{grid-template-columns:78px 1fr 40px;gap:8px;font-size:13px}.tr-g{grid-column:1 / -1;text-align:left}.rm-tr{padding:32px 16px}}
+@media (max-width:640px){.tr-steps li{grid-template-columns:78px 1fr 40px;gap:8px;font-size:13px}.tr-g{grid-column:1 / -1;text-align:left}}
 .ro:has(input:checked) .ro-days b{color:var(--l)}
 .ro-days b{font-size:20px;font-weight:900;color:var(--k)} /* RS4: väčší údaj, koľko dní balenie vydrží */
 
@@ -1013,28 +1012,27 @@
       <a class="btn btn-o rm-cta" href="#objednavka">K platbe →</a>
     </div>
     <div class="rm-facts">
-      <details><summary>Zloženie<i aria-hidden="true">+</i></summary><p id="f-comp"></p></details>
-      <details><summary>Analytické zložky<i aria-hidden="true">+</i></summary><p id="f-anal"></p></details>
-      <details><summary>Nutričné doplnkové látky v 1 kg<i aria-hidden="true">+</i></summary><p id="f-add"></p></details>
-      <details><summary>Stopové prvky v 1 kg<i aria-hidden="true">+</i></summary><p id="f-trace"></p></details>
-    </div>
-  </main>
-  <section class="rm-tr" id="r-transition" aria-labelledby="t-tr">
-    <h2 class="rm-h" id="t-tr">Ako prejsť na <span>nové granule</span></h2>
-    <p class="tr-lead">Postupne, počas 2–3 týždňov. Granulu primiešavaj k doterajšiemu krmivu a jej podiel zvyšuj po krokoch, každý krok asi 3 dni. Gramy sú podiel z dennej dávky Granuly pre tvojho psa.</p>
+      <details class="rm-tr" id="r-transition"><summary>Ako prejsť na nové granule<i aria-hidden="true">+</i></summary><div class="tr-in">
+    <p class="tr-lead">Prechod by mal trvať 2–3 týždne. Granulu primiešavaj k doterajšiemu krmivu a jej podiel zvyšuj po krokoch, každý krok aspoň 3 dni. Gramy sú podiel z dennej dávky Granuly pre tvojho psa.</p>
     <ol class="tr-steps"><li><span class="tr-d">1.–3. deň</span><span class="tr-bar"><i style="width:10%"></i></span><span class="tr-p">10&nbsp;%</span><span class="tr-g"><b data-pct="10"></b> Granuly</span></li><li><span class="tr-d">4.–6. deň</span><span class="tr-bar"><i style="width:25%"></i></span><span class="tr-p">25&nbsp;%</span><span class="tr-g"><b data-pct="25"></b> Granuly</span></li><li><span class="tr-d">7.–9. deň</span><span class="tr-bar"><i style="width:50%"></i></span><span class="tr-p">50&nbsp;%</span><span class="tr-g"><b data-pct="50"></b> Granuly</span></li><li><span class="tr-d">10.–12. deň</span><span class="tr-bar"><i style="width:75%"></i></span><span class="tr-p">75&nbsp;%</span><span class="tr-g"><b data-pct="75"></b> Granuly</span></li><li><span class="tr-d">13.–15. deň</span><span class="tr-bar"><i style="width:90%"></i></span><span class="tr-p">90&nbsp;%</span><span class="tr-g"><b data-pct="90"></b> Granuly</span></li><li><span class="tr-d">od 16. dňa</span><span class="tr-bar"><i style="width:100%"></i></span><span class="tr-p">100&nbsp;%</span><span class="tr-g"><b data-pct="100"></b> Granuly</span></li></ol>
     <ul class="tr-tips">
-      <li><b>Počítaj z gramov, nie z odmerky.</b> Podiel starého krmiva ber z jeho dennej dávky, podiel Granuly z dávky vyššie.</li>
-      <li><b>Tempo určuje pes, nie kalendár.</b> Ďalší krok urob, až keď má pevnú stolicu. Keď stolica zmäkne, vráť sa o krok späť.</li>
-      <li><b>Citlivé trávenie?</b> Nechaj na každý krok 5–7 dní, prechod potom trvá 4–6 týždňov.</li>
-      <li><b>Kedy k veterinárovi:</b> pri krvi v stolici, zvracaní alebo hnačke dlhšej ako 1 deň.</li>
+      <li><b>Maj dosť starého krmiva.</b> Pred prechodom si nechaj doterajšie krmivo na celé 2–3 týždne.</li>
+      <li><b>Počítaj z gramov, nie z odmerky.</b> Staré a nové granule majú inú energetickú hodnotu, a teda aj inú dávku v gramoch. Podiel starého krmiva ber z jeho dennej dávky, podiel Granuly z dávky vyššie.</li>
+      <li><b>Tempo určuje pes, nie kalendár.</b> Na ďalší krok sa posuň, až keď má pes pevnú stolicu. Keď stolica zmäkne, vráť sa o krok späť.</li>
+      <li><b>Citlivé trávenie?</b> Nechaj na každý krok 5–7 dní.</li>
     </ul>
     <div class="tr-pdf">
       <span class="tr-pdf-b">PDF návod zadarmo</span>
       <p><b>Ku každej objednávke dostaneš PDF návod „Ako úspešne prejsť na nové granule“</b>, ktorý sme pripravili v spolupráci s veterinármi.</p>
     </div>
     <p class="tr-more">Podrobne aj s príkladmi: <a href="blog/ako-spravne-prejst-na-nove-granule/">Ako prejsť na nové granule bez hnačky</a></p>
-  </section>
+      </div></details>
+      <details><summary>Zloženie<i aria-hidden="true">+</i></summary><p id="f-comp"></p></details>
+      <details><summary>Analytické zložky<i aria-hidden="true">+</i></summary><p id="f-anal"></p></details>
+      <details><summary>Nutričné doplnkové látky v 1 kg<i aria-hidden="true">+</i></summary><p id="f-add"></p></details>
+      <details><summary>Stopové prvky v 1 kg<i aria-hidden="true">+</i></summary><p id="f-trace"></p></details>
+    </div>
+  </main>
   <section class="rm-cp" aria-labelledby="t-cp">
     <h2 class="rm-h" id="t-cp">Na obsahu <span>záleží.</span></h2>
     <div id="r-compare"></div>
