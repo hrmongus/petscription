@@ -119,22 +119,82 @@ Podporný článok, ktorý tvrdí nepravdu, je horší ako žiadny. **Každý fa
 - Odkazy vedú na stránky webu (`ucet.html`, `garancia.html`, `podpora.html`, `granule-na-mieru.html`), nie na blog, keď by zákazník odišiel z objednávky.
 - Žiadne ceny ani čísla, ktoré si neoveril v zdroji.
 
-## 8. Témy (návrh, poradie potvrdí Granula)
+## 8. Zoznam tém (návrh 2026-12-07, poradie a výber potvrdí Granula)
 
-Granula dodá texty alebo zadanie; ty z nich spravíš článok vo formáte. Bez zadania nové články nepíš. Možné témy:
+Každý článok je otázka zákazníka, ako by ju napísal sám („Ako…?“, „Kedy…?“, „Čo ak…?“). Bez zadania nové články nepíš; z tohto zoznamu píš len témy, ktoré Granula potvrdí. Stĺpec **Zdroj** hovorí, kde fakty overiť. **Stav** „treba text“ = fakty v repozitári nie sú, napíšeme až s textom od Granuly. Čísla v stĺpci `order` sú návrh poradia na Podpore (menšie = vyššie).
 
-- Ako pozastavím alebo zmením Bezodnú Granulu? (vzor už existuje, `status: draft`)
-- Ako sa prihlásim do Granula Portálu?
-- Ako zmením adresu alebo výdajné miesto?
-- Ako posuniem alebo preskočím dodávku?
-- Ako zruším Bezodnú Granulu?
-- Ako zmením kartu a kde nájdem faktúry?
-- Kedy mi príde ďalšie balenie a kedy sa platí?
-- Balenie prišlo poškodené alebo nesprávne. Čo teraz?
-- Ako funguje garancia spokojného psa?
-- Ako odstúpim od zmluvy?
-- Psovi sa zmenila váha. Ako upravím dávku?
-- Ako prejsť na nové granule? (krátka verzia s odkazom na PDF návod)
+### Granula Portál
+
+| order | Otázka (titulok) | Zdroj | Stav |
+| --- | --- | --- | --- |
+| 10 | Ako sa prihlásim do Granula Portálu? | `ucet.html`, `app/api/ucet/kod`, `prihlasit` | dá sa napísať |
+| 11 | Neprišiel mi kód na prihlásenie. Čo teraz? | e-mail `8-prihlasovaci-kod`, `ucet.html` | dá sa napísať |
+| 12 | Ako zmením e-mail v Granula Portáli? | `ucet.html` („Zmeniť e-mail“) | dá sa napísať |
+
+### Bezodná Granula: dodávky a zmeny
+
+| order | Otázka (titulok) | Zdroj | Stav |
+| --- | --- | --- | --- |
+| 20 | Kedy mi príde ďalšie balenie? | `engine.js` `PARAMS`, `SPEC.md` §1, portál | dá sa napísať |
+| 21 | Kedy sa platí za ďalšie balenie? | `SPEC.md` §1, e-mail `6-pripomienka-platby` | dá sa napísať |
+| 22 | Ako zmením termín doručenia? | portál (posunúť) | dá sa napísať |
+| 23 | Ako preskočím jednu dodávku? | portál (preskočiť) | dá sa napísať |
+| 24 | Ako pozastavím Bezodnú Granulu? | portál (pozastaviť) | vzor existuje |
+| 25 | Ako obnovím pozastavenú Bezodnú Granulu? | portál („Obnoviť predplatné“) | dá sa napísať |
+| 26 | Ako zmením receptúru alebo veľkosť balenia? | portál (zmena plánu), `engine.js` `BAGS` | dá sa napísať |
+| 27 | Psovi sa zmenila váha. Ako upravím dávku? | portál („Prepočítať“), `lib/subscription-actions.ts` | dá sa napísať |
+| 28 | Ako zruším Bezodnú Granulu? | portál, `SPEC.md` §1 | dá sa napísať |
+| 29 | Rozmyslel som si zrušenie. Dá sa vrátiť? | portál („Odvolať zrušenie“) | dá sa napísať |
+| 30 | Ako prejdem z jednorazovej objednávky na Bezodnú Granulu? | portál („Prejsť na predplatné“) | dá sa napísať |
+| 31 | Mám granúl ešte dosť. Čo mám urobiť? | portál (posunúť, preskočiť), e-mail `6-pripomienka-platby` | dá sa napísať |
+
+### Doručenie
+
+| order | Otázka (titulok) | Zdroj | Stav |
+| --- | --- | --- | --- |
+| 40 | Ako zmením adresu alebo výdajné miesto? | portál („Uložiť doručenie“), `doprava-config.js` | dá sa napísať |
+| 41 | Ako dlho trvá doručenie a koľko stojí? | `doprava-config.js` | prekrýva sa s FAQ na Podpore |
+| 42 | Kde je moja zásielka? | e-mail `4-zasielka-odoslana`, portál („Sledovať zásielku“) | dá sa napísať |
+| 43 | Prečo mi prišli dve balenia po 9 kg? | `engine.js` `BAGS` (18 kg = 2 × 9 kg) | dá sa napísať |
+| 44 | Prečo si pri väčšom balení nemôžem vybrať box? | `doprava-config.js` (Z-BOX iba 4 kg, DPD box nie pre 18 kg) | dá sa napísať |
+| 45 | Čo ak nestihnem vyzdvihnúť balík? | dopravca, Granula | treba text |
+
+### Platby a faktúry
+
+| order | Otázka (titulok) | Zdroj | Stav |
+| --- | --- | --- | --- |
+| 50 | Ako zmením platobnú kartu? | portál („Zmeniť kartu“) | dá sa napísať |
+| 51 | Kde nájdem faktúru? | portál („Karta a faktúry“) | dá sa napísať |
+| 52 | Platba za ďalšie balenie neprešla. Čo teraz? | e-mail `5-neuspesna-platba` | dá sa napísať |
+
+### Problém s objednávkou, garancia, odstúpenie
+
+| order | Otázka (titulok) | Zdroj | Stav |
+| --- | --- | --- | --- |
+| 60 | Balenie prišlo poškodené alebo nesprávne. Čo teraz? | FAQ na Podpore, `lib/email-templates.ts` | dá sa napísať (bez citovania reklamačného poriadku) |
+| 61 | Psovi granule nechutia. Ako funguje garancia? | `garancia.html` | dá sa napísať |
+| 62 | Ako odstúpim od zmluvy? | `odstupenie.html`, portál, e-mail `7-potvrdenie-odstupenia` | dá sa napísať |
+| 63 | Ako reklamujem objednávku? | `reklamacny-poriadok.html` | blokované (Lorem ipsum) |
+
+### Granule a kŕmenie
+
+| order | Otázka (titulok) | Zdroj | Stav |
+| --- | --- | --- | --- |
+| 70 | Ako prejdem na nové granule? | FAQ v `index.html`, PDF návod, výsledok v `granule-na-mieru.html` | dá sa napísať (krátko, odkaz na PDF) |
+| 71 | Pes nechce jesť nové granule. Čo mám robiť? | blogový koncept o tejto téme, `garancia.html` | treba potvrdiť rady (veterinárka) |
+| 72 | Pes má pri prechode mäkšiu stolicu. Je to v poriadku? | publikovaný článok o hnačke na blogu | treba potvrdiť, či tému chceme (bez strašenia) |
+| 73 | Koľko granúl mám psovi dávať denne? | `engine.js`, portál (gramy denne) | dá sa napísať |
+| 74 | Ako mám granule skladovať? | `index.html` („v suchu pri izbovej teplote“) | treba text (balenie po otvorení) |
+| 75 | Môžem granule kombinovať s iným krmivom alebo pamlskami? | | treba text |
+| 76 | Ako zmením údaje o psovi (vek, alergia, aktivita)? | portál mení iba váhu | treba rozhodnutie Granuly |
+| 77 | Mám viac psov. Ako objednám granule pre každého? | | treba overiť, či to web podporuje |
+
+### Osobné údaje a podmienky
+
+| order | Otázka (titulok) | Zdroj | Stav |
+| --- | --- | --- | --- |
+| 80 | Ako zruším účet a vymažete moje údaje? | `ochrana-sukromia.html` | blokované (Lorem ipsum) |
+| 81 | Ako sa odhlásim z e-mailov? | | treba text |
 
 ## 9. Na konci každej session
 
