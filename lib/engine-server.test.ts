@@ -102,4 +102,19 @@ describe('zadanie 12/2026', () => {
     // neznáme id receptúry v exclude schéma odmietne
     expect(() => computeServer({ ...BRUNO, exclude: ['nie-je'] })).toThrow();
   });
+  test('alergie 12/2026: bravčový tuk nie je alergén, alergia sama nezapína monoproteín, nesplnená potreba má poznámku', () => {
+    const none: any = computeServer({ ...BRUNO, allergies: ['ziadne'] }).result;
+    const pork: any = computeServer({ ...BRUNO, allergies: ['bravcove'] }).result;
+    expect(pork.product!.id).toBe(none.product!.id);
+    expect(pork.products.every((e: any) => e.eligible === none.products.find((x: any) => x.product.id === e.product.id).eligible)).toBe(true);
+    // konkrétna alergia iba vylučuje, pravidlo R4 (jeden druh mäsa) zapína iba zameranie
+    const lamb: any = computeServer({ ...BRUNO, allergies: ['jahna'] }).result;
+    expect(lamb.rules.find((t: any) => t.rule.id === 'R4').applies).toBe(false);
+    expect(lamb.unmetNote).toBe('');
+    // citlivé trávenie, ale jahňa aj hovädzie (obe monoproteínové receptúry) vylúčené → náhrada + poznámka
+    const unmet: any = computeServer({ ...BRUNO, focus: ['travenie'], allergies: ['jahna', 'hovadzie'] }).result;
+    expect(unmet.product).toBeTruthy();
+    expect(unmet.unmet).toEqual(['R4']);
+    expect(unmet.unmetNote).toMatch(/jedným druhom mäsa/);
+  });
 });

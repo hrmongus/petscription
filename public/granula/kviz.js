@@ -187,10 +187,10 @@
       .then(function (r) {
         if (r.error) { res.className = "al-res warn"; res.textContent = r.error; return; }
         var all = r.contains.length >= E.PRODUCTS.length;
-        state.allergyOther = r.ingredient || t; state.exclude = all ? [] : r.contains; state.allergyChecked = true; save();
+        state.allergyOther = r.ingredient || t; state.exclude = r.contains; state.allergyChecked = true; save();
         if (!r.recognized) { res.className = "al-res warn"; res.textContent = "„" + t + "“ sme v zložení nenašli. Ak je to surovina, žiadna naša receptúra ju neobsahuje."; }
         else if (!r.contains.length) { res.className = "al-res ok"; res.textContent = "✓ „" + state.allergyOther + "“ neobsahuje žiadna naša receptúra."; }
-        else if (all) { res.className = "al-res warn"; res.textContent = "„" + state.allergyOther + "“ obsahujú všetky receptúry. Napíš nám na podpora@granula.sk, poradíme."; }
+        else if (all) { res.className = "al-res warn"; res.textContent = "„" + state.allergyOther + "“ obsahujú všetky naše receptúry, takže pre tohto psa teraz nemáme vhodné granule. Môžeš pokračovať, alebo nám napíš na podpora@granula.sk, poradíme."; }
         else { res.className = "al-res ok"; res.textContent = "✓ Receptúry so surovinou „" + state.allergyOther + "“ vylúčime."; }
       })
       .catch(function () { res.className = "al-res warn"; res.textContent = "Overenie sa nepodarilo. Skús to znova."; })
@@ -377,12 +377,17 @@
   function renderResult() {
     var r = result(), d = r.derived, p = r.product;
     // vysvetľujúci text sa ukazuje len vtedy, keď pre psa nemáme vhodné granule
-    $("r-why").hidden = !!p;
+    $("r-why").hidden = !!p && !r.unmetNote;
     var algs = (d.allergies || []).map(function (id) { return E.ALLERGENS.filter(function (x) { return x.id === id; })[0]; }).filter(Boolean);
+    var scr = document.querySelector('[data-screen="vysledok"]');
+    scr.classList.toggle("no-match", !p); $("r-nomatch").hidden = !!p;
     if (!p) {
+      $("r-kicker").textContent = "Výsledok";
       $("r-name").textContent = "Pre tohto psa nemáme vhodné granule";
       if (once("quiz_completed")) track("quiz_completed", { recipe: null, no_match: true, allergies: algs.length });
-      $("r-why").textContent = algs.length ? "Každá naša receptúra obsahuje niečo, na čo je " + state.dogname + " alergický (" + algs.map(function (a) { return a.label.toLowerCase(); }).join(", ") + "). Napíš nám na podpora@granula.sk, poradíme osobne." : "Napíš nám, poradíme osobne.";
+      var algL = algs.map(function (a) { return a.label.toLowerCase(); });
+      if ((d.exclude || []).length && state.allergyOther) algL.push(state.allergyOther.toLowerCase());
+      $("r-why").textContent = algL.length ? "Každá naša receptúra, ktorá zodpovedá veku a veľkosti psa, obsahuje niečo, na čo je " + state.dogname + " alergický (" + algL.join(", ") + "). Vráť sa a zmeň odpovede, alebo nám napíš na podpora@granula.sk, poradíme osobne." : "Napíš nám na podpora@granula.sk, poradíme osobne.";
       return;
     }
     // odporúčané balenie je predvolené; vlastný výber platí, kým sa nezmení receptúra alebo dávka
@@ -391,6 +396,7 @@
     var I = GranulaIcons.svg;
     $("r-kicker").textContent = "Hotovo · granule sú vybrané";
     $("r-name").textContent = p.name;
+    if (r.unmetNote) $("r-why").textContent = r.unmetNote;
     rememberDog();
     if (once("quiz_completed")) {
       var qx = bagOf(r);

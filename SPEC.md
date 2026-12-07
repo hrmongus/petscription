@@ -484,3 +484,8 @@ Každá položka čaká na potvrdenie, kým nie je označená ✅.
     - **Sociálne siete:** instagram.com/granula.sk, facebook.com/profile.php?id=61595539001006, tiktok.com/@granula.sk.
     - **Podporné články:** zdroje `content/blog/_podpora/*.md`, generuje `build.py` do `/podpora/<slug>/` (náhľady `/podpora/nahlad/`, noindex), zoznam na stránke Podpora; v redakcii záložky Blog / Support, rovnaký tok (koncept → náhľad → schválenie). Kontrola iba `SUPPORT_RULES` (bez GEO pravidiel blogu). Obsah dodá Granula, zatiaľ vzorový koncept.
     - **„Vrece/vrecko“ → „balenie“** v texte všade (web, portál, e-maily, admin, blog); mená súborov, id a URL bez zmeny.
+40. **Alergie a výber receptúry (potvrdené používateľom 7. 12. 2026):**
+    - **Tuk nie je alergén:** bravčový tuk (vo všetkých receptúrach) nemá bielkovinu, preto „Bravčové“ nevylúči žiadnu receptúru (`allergens` bez `bravcove`). Kuracia pečeň ostáva alergénom pre „Kuracie“ (obsahuje kurací proteín). Lososový olej je zatiaľ pri „Ryby“ (otvorená otázka).
+    - **Konkrétna alergia iba vylučuje** receptúry so surovinou. Pravidlo R4 (jeden druh mäsa) a os grafu „jednoduché zloženie“ zapína iba zameranie „Citlivé trávenie“ alebo „Nesedí mu každé mäso“.
+    - **Nesplnená potreba (možnosť A):** ak platí pravidlo R1–R4, ale všetky jeho receptúry sú vylúčené, odporúčame najbližšiu vhodnú a vo výsledku je poznámka `unmetNote` („Teraz nemáme receptúru s jedným druhom mäsa…“).
+    - **„Iné“ obsiahnuté vo všetkých receptúrach:** vylúčenie sa použije vždy, zákazník môže pokračovať, výsledok je „Pre tohto psa nemáme vhodné granule“ iba so správou, tlačidlom „Zmeniť odpovede“ (krok alergií) a odkazom na podporu (bez balení a platby).

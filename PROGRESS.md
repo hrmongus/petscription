@@ -531,3 +531,4 @@ Všetkých 46 bodov z `ZADANIE-DEC-2026.md` hotových (rozhodnutia SPEC §10.39)
 - **Alergie „Iné“ (7. 12.):** plus ako hrubá SVG ikona (18 px ako ostatné), po overení iba „✓ Receptúry so surovinou „…“ vylúčime.“ bez zoznamu receptúr. `kviz.js?v=20261207`.
 - **Alergie „Neviem“ (7. 12.):** ikona otáznik v krúžku namiesto fajky.
 - **Zameranie „Zápach“ (7. 12.):** ikona tri vlnky (`vlny` v icons.js) namiesto yuccy; `icons.js?v=20261207`.
+- **Alergie (7. 12., SPEC §10.40):** bravčový tuk nie je alergén; alergia sama nezapína monoproteín ani „jednoduché zloženie“; nesplnená potreba R1–R4 má poznámku vo výsledku; „Iné“ vo všetkých receptúrach vylúči všetko; výsledok bez receptúry iba so správou a tlačidlom „Zmeniť odpovede“. Test v `lib/engine-server.test.ts` (221 testov).

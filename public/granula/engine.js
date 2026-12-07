@@ -70,7 +70,7 @@
   var ALLERGENS = [
     { id: "kuracie", label: "Kuracie", in: "kuracia pečeň" },
     { id: "hovadzie", label: "Hovädzie", in: "hovädzie mäso a tuk" },
-    { id: "bravcove", label: "Bravčové", in: "bravčový tuk" },
+    { id: "bravcove", label: "Bravčové", in: "bravčové mäso" },
     { id: "morka", label: "Morka", in: "morčacie mäso" },
     { id: "kacica", label: "Kačica", in: "kačacie mäso a tuk" },
     { id: "hus", label: "Hus", in: "husacie mäso" },
@@ -181,7 +181,7 @@
   var PRODUCTS = [
     {
       id: "hovadzie-morka-jahna",
-      allergens: ["hovadzie", "bravcove", "morka", "jahna", "ryby", "ryza", "zemiaky"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
+      allergens: ["hovadzie", "morka", "jahna", "ryby", "ryza", "zemiaky"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
       proteins: ["Hovädzie", "Morka", "Jahňa"], // druhy mäsa (pre „Netoleruje tento proteín?“)
       name: "Hovädzie, morka & jahňa s ryžou",
       img: "img/produkty/hovadzie-morka-jahna-s-ryzou.webp",
@@ -198,7 +198,7 @@
     },
     {
       id: "morka-hus-kacica",
-      allergens: ["morka", "hus", "kacica", "kuracie", "bravcove", "ryby", "vajcia", "ryza"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
+      allergens: ["morka", "hus", "kacica", "kuracie", "ryby", "vajcia", "ryza"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
       proteins: ["Morka", "Hus", "Kačica"], // druhy mäsa (pre „Netoleruje tento proteín?“)
       name: "Morka, hus & kačica s tekvicou",
       img: "img/produkty/morka-hus-kacica-s-tekvicou.webp",
@@ -215,7 +215,7 @@
     },
     {
       id: "hovadzie",
-      allergens: ["hovadzie", "bravcove", "ryza", "zemiaky"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
+      allergens: ["hovadzie", "ryza", "zemiaky"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
       proteins: ["Hovädzie"], // druhy mäsa (pre „Netoleruje tento proteín?“)
       name: "Hovädzie s ryžou",
       img: "img/produkty/hovadzie-s-ryzou.webp",
@@ -234,7 +234,7 @@
     },
     {
       id: "jahna",
-      allergens: ["jahna", "bravcove"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
+      allergens: ["jahna"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
       proteins: ["Jahňa"], // druhy mäsa (pre „Netoleruje tento proteín?“)
       name: "Jahňa s batátmi & čučoriedkami",
       img: "img/produkty/jahna-s-batatmi-cucoriedkami.webp",
@@ -251,7 +251,7 @@
     },
     {
       id: "jelen-kralik",
-      allergens: ["jelen", "kralik", "bravcove"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
+      allergens: ["jelen", "kralik"], // suroviny pre otázku „alergie“ (kľúče ALLERGENS); z mäsa, tukov, rýb, vajec, ryže a zemiakov
       proteins: ["Jeleň", "Králik"], // druhy mäsa (pre „Netoleruje tento proteín?“)
       name: "Jeleň & králik s batátmi",
       img: "img/produkty/jelen-kralik-s-batatmi.webp",
@@ -339,7 +339,7 @@
       pancreas: has(a, "pankreas"),
       allergies: allergiesOf(a),
       exclude: excludeOf(a), allergyOther: a.allergyOther || "",
-      intolerance: has(a, "alergia") || has(a, "travenie") || allergiesOf(a).length > 0 || excludeOf(a).length > 0,
+      intolerance: has(a, "alergia") || has(a, "travenie"), // „Nesedí mu každé mäso“ / „Citlivé trávenie“; konkrétna alergia iba vylučuje receptúry so surovinou (12/2026)
       active: a.activity === "sport" || a.activity === "praca" || has(a, "svaly") || has(a, "energia"),
       pregnant: pregnant
     };
@@ -659,8 +659,13 @@
     if ((d.allergies || []).indexOf("hovadzie") !== -1 && product && /bovinn/.test(product.composition)) notes.push("Alergia na hovädzie: tieto granule obsahujú hydrolyzovaný hovädzí kolagén. Pri silnej alergii sa poraď s veterinárom.");
     if (d.pregnant) notes.push("Gravidná fena: dávku priebežne upravuj podľa veterinára.");
 
+    // potreba, pre ktorú nemáme receptúru (pravidlo R1–R4 platí, ale jeho receptúry vypadli, napr. pre alergiu): odporúčame náhradu a povieme to
+    var NEED = { R1: "štartér pre šteňa do 9. týždňa", R2: "receptúru pre gravidnú fenu", R3: "receptúru s nízkym tukom", R4: "receptúru s jedným druhom mäsa" };
+    var unmet = product ? dec.trace.filter(function (t) { return t.rule.strict && t.applies && t.status === "noCandidate"; }).map(function (t) { return t.rule.id; }) : [];
+    var unmetNote = unmet.length ? "Teraz nemáme " + unmet.map(function (id) { return NEED[id]; }).join(" ani ") +
+      ", ktorá by sedela aj ostatným odpovediam (napríklad alergiám). Odporúčame najbližšiu vhodnú. Ak chceš poradiť, napíš nám na podpora@granula.sk." : "";
     var second = dec.second ? PRODUCTS.filter(function (p) { return p.id === dec.second.id; })[0] : null;
-    return { params: P, derived: d, products: elig, rules: dec.trace, winner: dec.winner, product: product, recommended: recommended, swapped: !!swapped,
+    return { params: P, derived: d, products: elig, rules: dec.trace, winner: dec.winner, product: product, unmet: unmet, unmetNote: unmetNote, recommended: recommended, swapped: !!swapped,
       second: dec.second, secondProduct: second, secondDose: second ? doses.filter(function (x) { return x.product === second; })[0] : null,
       energy: en, dose: dose, doses: doses, bags: bags, recBag: recBag, notes: notes };
   }
