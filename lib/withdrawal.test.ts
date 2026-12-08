@@ -115,7 +115,7 @@ describe('submitWithdrawal', () => {
       expect(s).toContain('Jana Nováková');
       expect(s).toContain('Pes ich neje');
       expect(s).toContain('Týmto oznamujem, že odstupujem od zmluvy.');
-      expect(s).toContain('Predplatné sme zrušili');
+      expect(s).toContain('Bezodnú Granulu sme zrušili');
       expect(s).toContain('Objednávku č. 7 sme zastavili');
       expect(s).not.toContain('skontrolujeme');
     }

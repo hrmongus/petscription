@@ -160,7 +160,7 @@ describe('akcie /ucet', () => {
     const t = actionDeps();
     await A.pauseSubscription(t.deps, CUSTOMER, 's1');
     expect(t.sub.status).toBe('paused');
-    await expect(A.moveDelivery(t.deps, CUSTOMER, 's1', '2026-12-10')).rejects.toThrow('pozastavené');
+    await expect(A.moveDelivery(t.deps, CUSTOMER, 's1', '2026-12-10')).rejects.toThrow('pozastavená');
     await A.resumeSubscription(t.deps, CUSTOMER, 's1');
     expect(t.sub).toMatchObject({ status: 'active', next_charge_at: '2026-12-26T06:00:00.000Z' });
   });

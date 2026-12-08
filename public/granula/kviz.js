@@ -557,7 +557,7 @@
     $("bz-days").textContent = " (pri " + r.dose.grams + "\u00a0g denne vydrží balenie " + x.bag.label + " " + days(x.days) + ")";
     $("s-bag").textContent = x.price == null ? "—" : eur(x.price);
     $("s-disc-row").hidden = !d || x.price == null;
-    $("s-disc-l").textContent = "Zľava predplatného −" + Math.round(d * 100) + "\u00a0%";
+    $("s-disc-l").textContent = "Zľava Bezodnej Granuly −" + Math.round(d * 100) + "\u00a0%";
     $("s-disc").textContent = x.price == null ? "" : "−" + eur(x.price * d);
     var od = shipFrom ? "od\u00a0" : "";
     // predplatné: bežnú cenu dopravy (jednorazová) ukážeme prečiarknutú a riadok zvýrazníme ako zľavu
@@ -573,11 +573,11 @@
     $("s-ship").innerHTML = shipFull != null ? "<s>" + eur(shipFull) + "</s>" + (ship ? od + eur(ship) : "zadarmo") : od + shipEur(ship);
     var total = x.price == null ? null : Math.round((x.price * (1 - d) + ship) * 100) / 100;
     $("s-total").textContent = total == null ? "—" : od + eur(total);
-    $("s-note").textContent = d ? "Potom " + od + eur(total) + " každých " + days(x.days) + ". Ďalšie balenie pošleme tak, aby prišlo asi " + days(r.params.reorderLeadDays - r.params.shipDays) + " predtým, ako sa minie." : "Platíš raz. Ďalšie balenie si objednáš, keď budeš chcieť.";
-    $("s-fine").textContent = "Platbu bezpečne spracuje Stripe." + (d ? " Predplatné zrušíš jedným klikom v účte." : "");
+    $("s-note").textContent = d ? "Potom " + od + eur(total) + " každých " + days(x.days) + ". Ďalšie balenie odošleme približne " + days(r.params.reorderLeadDays) + " predtým, ako sa minie." : "Platíš raz. Ďalšie balenie si objednáš, keď budeš chcieť.";
+    $("s-fine").textContent = "Platbu bezpečne spracuje Stripe." + (d ? " Bezodnú Granulu zrušíš jedným klikom v Granula Portáli." : "");
     // vlastný súhlas s opakovanou platbou (text Stripe pri karte je vypnutý, terms: never) → na stránke #platba
     $("p-fine").textContent = d && total != null
-      ? "Platbu bezpečne spracuje Stripe. Zaplatením súhlasíš, že ti každých " + days(x.days) + " strhneme z karty " + eur(total) + " za ďalšie balenie, kým predplatné nezrušíš. Zrušíš ho jedným klikom v účte."
+      ? "Platbu bezpečne spracuje Stripe. Zaplatením súhlasíš, že ti každých " + days(x.days) + " strhneme z karty " + eur(total) + " za ďalšie balenie, kým Bezodnú Granulu nezrušíš. Zrušíš ju jedným klikom v Granula Portáli."
       : "Platbu bezpečne spracuje Stripe.";
     var btn = $("s-submit");
     var newFlow = window.GranulaDelivery && GranulaDelivery.active();

@@ -111,7 +111,7 @@ Podporný článok, ktorý tvrdí nepravdu, je horší ako žiadny. **Každý fa
 ### Jazykové a obsahové pravidlá Granuly (záväzné)
 
 - Píšeme **„granule na mieru“**, nikdy „konfigurátor“ ani „recept na mieru“.
-- Predplatné voláme **„Bezodná Granula“**, portál **„Granula Portál“**.
+- Predplatné voláme **„Bezodná Granula“**, portál **„Granula Portál“** (nie „účet“), načasovanie „ďalšie balenie odošleme približne 7 dní predtým, ako sa súčasné minie“ (SPEC §10.41).
 - **„Balenie“**, nikdy „vrece“ ani „vrecko“.
 - Výdajné miesto zadarmo píšeme ako **„doprava na výdajné miesto zadarmo“** (nie „alebo do boxu“).
 - **Nikdy neuvádzaj počet receptúr.** Receptúry pomenúvaj presne podľa mäsa (`public/granula/README.md`).

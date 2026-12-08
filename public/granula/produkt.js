@@ -109,7 +109,7 @@
     if (p) { $("pd-bag").src = p.img; $("pd-bag").alt = "Balenie Granula: " + p.name; }
     var ok = p && r.dose && BEST;
     $("pd-perday").textContent = ok ? eur(r.dose.grams / 1000 * BEST.v) : "—";
-    $("pd-note").textContent = ok ? "s predplatným, pri balení " + BEST.bag.label : "";
+    $("pd-note").textContent = ok ? "s Bezodnou Granulou, pri balení " + BEST.bag.label : "";
   }
   breed.addEventListener("change", function () {
     var b = E.BREEDS.filter(function (x) { return x.id === breed.value; })[0];

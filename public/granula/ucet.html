@@ -2,12 +2,12 @@
 <html lang="sk">
 <head>
 <meta charset="utf-8">
-<title>Môj účet — Granula</title>
+<title>Granula Portál — Granula</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Môj účet Granula: predplatné, doručenie a objednávky."><meta name="robots" content="noindex">
+<meta name="description" content="Granula Portál: Bezodná Granula, doručenie a objednávky."><meta name="robots" content="noindex">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -122,7 +122,7 @@ textarea.input{resize:vertical;min-height:84px}
 </head>
 <body>
 
-<div class="topbar"><span class="tb-a">Granule na mieru pre tvojho psa</span><span class="star" aria-hidden="true"></span><span class="tb-l">S predplatným doprava na výdajné miesto zadarmo</span><span class="tb-s">Výdajné miesto zadarmo s predplatným</span><a class="topbar-cta" href="granule-na-mieru.html">Vybrať granule →</a></div>
+<div class="topbar"><span class="tb-a">Granule na mieru pre tvojho psa</span><span class="star" aria-hidden="true"></span><span class="tb-l">S Bezodnou Granulou doprava na výdajné miesto zadarmo</span><span class="tb-s">Bezodná Granula: výdajné miesto 0&nbsp;€</span><a class="topbar-cta" href="granule-na-mieru.html">Vybrať granule →</a></div>
 <header class="site-head">
   <div class="wrap">
     <a class="logo-link" href="index.html" aria-label="Granula — domov"><span class="logo">Granula!</span></a>
@@ -142,9 +142,9 @@ textarea.input{resize:vertical;min-height:84px}
 <section class="u-hero">
   <div class="wrap u-wrap">
     <div class="u-head">
-      <div class="eyebrow">Môj účet</div>
+      <div class="eyebrow">Granula Portál</div>
       <h1 class="display" id="u-title">Môj <span class="ac">účet.</span></h1>
-      <p class="u-sub" id="u-sub">Predplatné, doručenie a objednávky na jednom mieste.</p>
+      <p class="u-sub" id="u-sub">Bezodná Granula, doručenie a objednávky na jednom mieste.</p>
     </div>
 
     <p class="u-loading" id="u-loading">Načítavam…</p>
@@ -175,9 +175,9 @@ textarea.input{resize:vertical;min-height:84px}
       <p class="u-flash" id="u-flash" role="status" tabindex="-1" hidden></p>
       <div id="u-subs"></div>
       <div class="u-card u-upsell" id="u-upsell" hidden>
-        <h2 class="u-h">Prejsť na predplatné</h2>
-        <p>S predplatným príde ďalšie balenie samo, presne keď to súčasné dochádza, a zaplatíš o 10 % menej. Zrušiť sa dá kedykoľvek.</p>
-        <a class="btn btn-o" href="granule-na-mieru.html">Prejsť na predplatné →</a>
+        <h2 class="u-h">Prejsť na Bezodnú Granulu</h2>
+        <p>S Bezodnou Granulou ti ďalšie balenie odošleme samo, približne 7 dní predtým, ako sa súčasné minie, a zaplatíš o 10 % menej. Zrušiť sa dá kedykoľvek.</p>
+        <a class="btn btn-o" href="granule-na-mieru.html">Prejsť na Bezodnú Granulu →</a>
       </div>
       <section class="u-sec" aria-labelledby="u-orders-h">
         <h2 class="u-h2" id="u-orders-h">Objednávky</h2>
@@ -186,7 +186,7 @@ textarea.input{resize:vertical;min-height:84px}
       <section class="u-sec" aria-labelledby="u-card-h">
         <h2 class="u-h2" id="u-card-h">Karta a faktúry</h2>
         <div class="u-card u-row">
-          <p>Kartu zmeníš na zabezpečenej stránke Stripe. Nová karta platí aj pre ďalšie platby predplatného.</p>
+          <p>Kartu zmeníš na zabezpečenej stránke Stripe. Nová karta platí aj pre ďalšie platby Bezodnej Granuly.</p>
           <button type="button" class="btn btn-line" id="u-portal">Zmeniť kartu →</button>
         </div>
         <p class="u-err" id="u-portal-err" role="alert" hidden></p>
@@ -341,20 +341,20 @@ textarea.input{resize:vertical;min-height:84px}
   function subHtml(s) {
     var tag = s.cancelAt && s.status !== "cancelled" ? "is-warn" : s.status === "active" ? "is-ok" : s.status === "cancelled" ? "" : "is-warn";
     var next;
-    if (s.status === "cancelled") next = "Predplatné je zrušené.";
-    else if (s.cancelAt) next = "Predplatné skončí " + dsk(s.cancelAt) + ". Ďalšie balenie už nepošleme.";
-    else if (s.status === "paused") next = "Predplatné je pozastavené. Nič nepošleme ani neúčtujeme, kým ho neobnovíš.";
+    if (s.status === "cancelled") next = "Bezodná Granula je zrušená.";
+    else if (s.cancelAt) next = "Bezodná Granula skončí " + dsk(s.cancelAt) + ". Ďalšie balenie už nepošleme.";
+    else if (s.status === "paused") next = "Bezodná Granula je pozastavená. Nič nepošleme ani neúčtujeme, kým ju neobnovíš.";
     else if (s.status === "past_due") next = "Posledná platba neprešla. Zmeň kartu v časti Karta a faktúry.";
     else next = s.nextChargeAt ? "Ďalšie balenie pošleme " + dsk(s.nextChargeAt) + " (vtedy aj zaplatíš " + eur(s.totalCents) + ")." : "Ďalšie balenie naplánujeme po doručení prvého.";
     var open = s.openOrder ? '<p class="u-note">' + (s.openOrder.packing ? "Objednávka č. " + s.openOrder.number + " sa už balí. Zmeny platia od ďalšieho balenia." : "Objednávka č. " + s.openOrder.number + " čaká v sklade na odoslanie.") + "</p>" : "";
     var acts = [];
     if (s.canEdit && s.status === "active") acts.push(["posunut", "Posunúť dodávku"], ["preskocit", "Preskočiť dodávku"], ["pauza", "Pozastaviť"]);
-    if (s.canEdit && s.status === "paused") acts.push(["obnovit", "Obnoviť predplatné"]);
+    if (s.canEdit && s.status === "paused") acts.push(["obnovit", "Obnoviť Bezodnú Granulu"]);
     if (s.canEdit) acts.push(["vaha", "Zmeniť váhu psa"], ["plan", "Receptúra a balenie"], ["dorucenie", "Doručenie"]);
     if (s.cancelAt && s.status !== "cancelled") acts.push(["zrusit-spat", "Odvolať zrušenie"]);
-    else if (s.status !== "cancelled") acts.push(["zrusit", "Zrušiť predplatné"]);
+    else if (s.status !== "cancelled") acts.push(["zrusit", "Zrušiť Bezodnú Granulu"]);
     return '<article class="u-card u-sub-card" data-sub="' + esc(s.id) + '">' +
-      '<div class="u-sub-top"><h3>' + esc(s.dog ? s.dog.name : "Predplatné") + '</h3><span class="u-tag ' + tag + '">' + esc(s.statusText) + "</span></div>" +
+      '<div class="u-sub-top"><h3>' + esc(s.dog ? s.dog.name : "Bezodná Granula") + '</h3><span class="u-tag ' + tag + '">' + esc(s.statusText) + "</span></div>" +
       '<p class="u-next">' + esc(next) + "</p>" + open +
       '<dl class="u-facts">' +
       "<dt>Receptúra</dt><dd>" + esc(s.productName) + "</dd>" +
@@ -444,12 +444,12 @@ textarea.input{resize:vertical;min-height:84px}
       wire(panel, function (btn, e) { run(s, "preskocit", {}, btn, e).then(done); });
     },
     pauza: function (panel, s) {
-      panel.innerHTML = panelHtml("Pozastaviť predplatné", "<p>Kým predplatné neobnovíš, nebudeme ti nič posielať ani účtovať. Obnoviť ho môžeš kedykoľvek tu v účte.</p>", "Pozastaviť");
+      panel.innerHTML = panelHtml("Pozastaviť Bezodnú Granulu", "<p>Kým Bezodnú Granulu neobnovíš, nebudeme ti nič posielať ani účtovať. Obnoviť ju môžeš kedykoľvek tu v Granula Portáli.</p>", "Pozastaviť");
       wire(panel, function (btn, e) { run(s, "pauza", {}, btn, e).then(done); });
     },
     obnovit: function (panel, s) {
       var min = ymd(new Date(Date.now() + 86400000)), max = ymd(new Date(Date.now() + 120 * 86400000));
-      panel.innerHTML = panelHtml("Obnoviť predplatné", "<p>Vyber, kedy máme poslať ďalšie balenie.</p>" +
+      panel.innerHTML = panelHtml("Obnoviť Bezodnú Granulu", "<p>Vyber, kedy máme poslať ďalšie balenie.</p>" +
         '<label class="pf"><span>Poslať dňa</span><input class="input" type="date" min="' + min + '" max="' + max + '" value="' + (dayIso(s.nextChargeAt) > min ? dayIso(s.nextChargeAt) : min) + '"></label>', "Obnoviť");
       wire(panel, function (btn, e) { run(s, "obnovit", { day: panel.querySelector("input").value }, btn, e).then(done); });
     },
@@ -518,17 +518,17 @@ textarea.input{resize:vertical;min-height:84px}
       });
     },
     zrusit: function (panel, s) {
-      panel.innerHTML = panelHtml("Zrušiť predplatné", "<p>Ďalšie platby ani dodávky už nebudú. Balenia, ktoré už prišli alebo sú na ceste, ostávajú tvoje. Toto nie je odstúpenie od zmluvy; to nájdeš pri objednávke v časti Objednávky.</p>" +
+      panel.innerHTML = panelHtml("Zrušiť Bezodnú Granulu", "<p>Ďalšie platby ani dodávky už nebudú. Balenia, ktoré už prišli alebo sú na ceste, ostávajú tvoje. Toto nie je odstúpenie od zmluvy; to nájdeš pri objednávke v časti Objednávky.</p>" +
         '<label class="pf"><span>Prečo rušíš? (pomôže nám to zlepšiť sa)</span><textarea class="input" maxlength="500" rows="3"></textarea></label>' +
-        '<p class="u-note">Rozmýšľaš len o prestávke? Predplatné môžeš aj pozastaviť alebo posunúť dodávku.</p>', "Zrušiť predplatné");
+        '<p class="u-note">Rozmýšľaš len o prestávke? Bezodnú Granulu môžeš aj pozastaviť alebo posunúť dodávku.</p>', "Zrušiť Bezodnú Granulu");
       wire(panel, function (btn, e) {
         var why = panel.querySelector("textarea").value.trim();
-        if (!why) { err(e, "Napíš prosím krátko, prečo predplatné rušíš."); panel.querySelector("textarea").focus(); return; }
+        if (!why) { err(e, "Napíš prosím krátko, prečo Bezodnú Granulu rušíš."); panel.querySelector("textarea").focus(); return; }
         run(s, "zrusit", { reason: why }, btn, e).then(done);
       });
     },
     "zrusit-spat": function (panel, s) {
-      panel.innerHTML = panelHtml("Odvolať zrušenie", "<p>Predplatné bude pokračovať ako doteraz, ďalšie balenie pošleme " + dsk(s.nextChargeAt) + ".</p>", "Pokračovať v predplatnom");
+      panel.innerHTML = panelHtml("Odvolať zrušenie", "<p>Bezodná Granula bude pokračovať ako doteraz, ďalšie balenie pošleme " + dsk(s.nextChargeAt) + ".</p>", "Pokračovať v Bezodnej Granule");
       wire(panel, function (btn, e) { run(s, "zrusit-spat", {}, btn, e).then(done); });
     }
   };

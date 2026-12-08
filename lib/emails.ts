@@ -135,7 +135,7 @@ export function footerText(v: Vars) {
     '',
     `Niečo nesedí alebo sa chceš na niečo opýtať? Odpíš na tento e-mail alebo napíš na ${SUPPORT_EMAIL}.`,
     '',
-    `Môj účet: ${v.url_account}`,
+    `Granula Portál: ${v.url_account}`,
     `Obchodné podmienky: ${v.url_vop}`,
     `Reklamácie: ${v.url_claims}`,
     `Odstúpiť od zmluvy tu: ${v.url_withdraw}`,
@@ -185,20 +185,20 @@ export function orderConfirmationEmail(i: ConfirmationInput): Mail {
   const tpl: EmailTemplate = o.kind === 'renewal' ? '2-obnovenie-predplatneho' : o.kind === 'one_off' ? '3-potvrdenie-jednorazova' : '1-potvrdenie-predplatne';
   const subject = o.kind === 'renewal' ? `Ďalšie balenie už chystáme · objednávka č. ${o.number}` : `Objednávka č. ${o.number} je potvrdená`;
 
-  const plan = o.kind === 'one_off' ? 'jednorazová objednávka' : `predplatné, každých ${days} dní`;
+  const plan = o.kind === 'one_off' ? 'jednorazová objednávka' : `Bezodná Granula, každých ${days} dní`;
   const intro =
     o.kind === 'renewal'
-      ? `Ahoj ${v.first_name}, ${v.dog_name_dat} sa pomaly míňajú granule, preto sme z predplatného zaplatili ďalšie balenie a už ho chystáme v sklade. Keď balík odíde, pošleme ti odkaz na sledovanie.`
+      ? `Ahoj ${v.first_name}, ${v.dog_name_dat} sa pomaly míňajú granule, preto sme v rámci Bezodnej Granuly zaplatili ďalšie balenie a už ho chystáme v sklade. Keď balík odíde, pošleme ti odkaz na sledovanie.`
       : `Ďakujeme, ${v.first_name}! Platbu sme prijali a granule pre ${v.dog_name_acc} už chystáme v sklade. Hneď ako balík odovzdáme dopravcovi, pošleme ti e-mail s odkazom na sledovanie.`;
   const outro =
     o.kind === 'renewal'
-      ? [`Ďalšia platba bude okolo ${v.next_charge}. Ak má ${v.dog_name} granúl ešte dosť alebo sa zmenila ${v.dog_poss} váha, dodávku si posuň alebo uprav v účte: ${v.url_account}`]
+      ? [`Ďalšia platba bude okolo ${v.next_charge}. Ak má ${v.dog_name} granúl ešte dosť alebo sa zmenila ${v.dog_poss} váha, dodávku si posuň alebo uprav v Granula Portáli: ${v.url_account}`]
       : o.kind === 'one_off'
-        ? [`Nechceš strážiť, kedy dôjdu? S predplatným príde ďalšie balenie samo, presne keď ${v.dog_name_dat} dochádza to súčasné, a zaplatíš o 10 % menej. Zrušiť sa dá kedykoľvek: ${v.url_account}`]
+        ? [`Nechceš strážiť, kedy dôjdu? S Bezodnou Granulou ti ďalšie balenie odošleme samo, približne 7 dní predtým, ako sa ${v.dog_name_dat} to súčasné minie, a zaplatíš o 10 % menej. Zrušiť sa dá kedykoľvek: ${v.url_account}`]
         : [
-            `Ako funguje tvoje predplatné: jedno balenie vystačí ${v.dog_name_dat} približne na ${days} dní. Ďalšie preto pošleme samo, skôr ako sa to súčasné minie. Najbližšia platba ${v.price_total} bude okolo ${v.next_charge} a pár dní vopred ti pripomenieme, že sa blíži.`,
+            `Ako funguje tvoja Bezodná Granula: jedno balenie vystačí ${v.dog_name_dat} približne na ${days} dní. Ďalšie preto pošleme samo, skôr ako sa to súčasné minie. Najbližšia platba ${v.price_total} bude okolo ${v.next_charge} a pár dní vopred ti pripomenieme, že sa blíži.`,
             '',
-            `V účte môžeš dodávku kedykoľvek posunúť, preskočiť, zmeniť adresu alebo predplatné zrušiť. Bez poplatkov a bez viazanosti: ${v.url_account}`,
+            `V Granula Portáli môžeš dodávku kedykoľvek posunúť, preskočiť, zmeniť adresu alebo Bezodnú Granulu zrušiť. Bez poplatkov a bez viazanosti: ${v.url_account}`,
           ];
   const text = tidy(
     [
@@ -297,16 +297,16 @@ export function paymentFailedEmail(i: PaymentFailedInput): Mail {
   const subject = 'Platba za granule zlyhala';
   const text = tidy(
     [
-      `Predplatné · ${v.dog_name}`,
+      `Bezodná Granula · ${v.dog_name}`,
       '',
       `Ahoj ${v.first_name}, platba ${v.price_total} za ďalšie balenie pre ${v.dog_name_acc} z tvojej karty zlyhala. Najčastejšie ide o kartu, ktorej skončila platnosť, vyčerpaný limit alebo banku, ktorá chce platbu potvrdiť.`,
       '',
       `${i.nextAttempt ? `Platbu skúsime znova ${v.retry_date}. ` : ''}Ak chceš, aby balenie odišlo čo najskôr, zaplať hneď. Pokojne aj inou kartou.`,
       `Zaplatiť ${v.price_total}: ${v.pay_url}`,
       '',
-      `Prípadne zmeň kartu v účte, ďalšie platby potom pôjdu z nej: ${v.url_account}`,
+      `Prípadne zmeň kartu v Granula Portáli, ďalšie platby potom pôjdu z nej: ${v.url_account}`,
       '',
-      `${prod.name}, ${prod.bagKg} kg · predplatné, každých ${v.days} dní`,
+      `${prod.name}, ${prod.bagKg} kg · Bezodná Granula, každých ${v.days} dní`,
       `Na úhradu: ${v.price_total} (granule ${v.price_food}, doprava ${v.price_shipping})`,
       'Balenie odošleme hneď, ako platba prejde.',
       footerText(v),
@@ -366,13 +366,13 @@ export function renewalReminderEmail(i: RenewalReminderInput): Mail {
   const subject = `Ďalšie balenie pošleme o pár dní · ${v.next_charge}`;
   const text = tidy(
     [
-      `Predplatné · ${v.dog_name}`,
+      `Bezodná Granula · ${v.dog_name}`,
       '',
       `Ahoj ${v.first_name}, okolo ${v.next_charge} zaplatíme z tvojej karty ${v.price_total} za ďalšie balenie pre ${v.dog_name_acc} a hneď ho pošleme. Nemusíš nič robiť.`,
       '',
-      `Ak má ${v.dog_name} granúl ešte dosť alebo sa zmenila ${v.dog_poss} váha, dodávku si posuň, preskoč alebo uprav v účte: ${v.url_account}. Stačí aj odpísať na tento e-mail.`,
+      `Ak má ${v.dog_name} granúl ešte dosť alebo sa zmenila ${v.dog_poss} váha, dodávku si posuň, preskoč alebo uprav v Granula Portáli: ${v.url_account}. Stačí aj odpísať na tento e-mail.`,
       '',
-      `${prod.name}, ${prod.bagKg} kg · predplatné, každých ${v.days} dní`,
+      `${prod.name}, ${prod.bagKg} kg · Bezodná Granula, každých ${v.days} dní`,
       `Na úhradu: ${v.price_total} (granule ${v.price_food}, doprava ${v.price_shipping})`,
       `Balenie pošleme na: ${v.carrier}, ${v.delivery_address}. Ak sa adresa zmenila, daj nám vedieť.`,
       footerText(v),
@@ -443,7 +443,7 @@ export function withdrawalConfirmationEmail(i: WithdrawalConfirmationInput): Mai
     'Vyhlásenie: Týmto oznamujem, že odstupujem od zmluvy.',
     '',
     'ČO BUDE ĎALEJ',
-    ...(subCancelled ? ['Predplatné sme zrušili. Ďalšie platby ani dodávky už nebudú.'] : []),
+    ...(subCancelled ? ['Bezodnú Granulu sme zrušili. Ďalšie platby ani dodávky už nebudú.'] : []),
     ...(stopped.length ? [`${orderList(stopped)} sme zastavili, zo skladu neodíde.`] : []),
     ...(ret.length ? [`${returnClause(ret)}. Tovar nám prosím vráť najneskôr do 14 dní od odstúpenia. Pokyny k vráteniu ti pošleme e-mailom.`] : []),
     ...(review ? ['Odstúpenie skontrolujeme a do 3 pracovných dní sa ti ozveme.'] : []),
@@ -460,12 +460,12 @@ export function loginCodeEmail(i: { to: string; name?: string | null; code: stri
   const v: Vars = { ...common(i.siteUrl, i.name, null), code: i.code, valid_minutes: String(i.validMinutes) };
   const html = render('8-prihlasovaci-kod', v, { has_name: !!first });
   const text = [
-    `Ahoj${first ? ` ${first}` : ''}, tento kód zadaj na stránke prihlásenia do účtu Granula:`,
+    `Ahoj${first ? ` ${first}` : ''}, tento kód zadaj na stránke prihlásenia do Granula Portálu:`,
     '',
     i.code,
     '',
     `Kód platí ${i.validMinutes} minút a dá sa použiť iba raz.`,
-    'Ak si o kód nežiadal, e-mail pokojne ignoruj. Bez kódu sa do tvojho účtu nikto neprihlási.',
+    'Ak si o kód nežiadal, e-mail pokojne ignoruj. Bez kódu sa do Granula Portálu za teba nikto neprihlási.',
     footerText(v),
   ].join('\n');
   return { key: i.key, kind: 'login_code', to: i.to, subject: `${i.code} je tvoj kód na prihlásenie do Granuly`, html, text, orderId: null };

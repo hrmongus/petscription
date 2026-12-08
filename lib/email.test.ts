@@ -86,7 +86,7 @@ describe('šablóny (návrh content/emails)', () => {
     const o = orderConfirmationEmail({ order: { ...ORDER, kind: 'one_off' }, to: 'a@b.sk', name: 'Ján', dog: BODKA, siteUrl: SITE });
     noPlaceholders(o);
     expect(o.html).toContain('jednorazová objednávka');
-    expect(o.html).toContain('Prejsť na predplatné');
+    expect(o.html).toContain('Prejsť na Bezodnú Granulu');
   });
   test('4 zásielka odoslaná: tracking, doba doručenia podľa dopravcu, blok „Prvé balenie“ iba pri prvej', () => {
     const m = shippedEmail({ order: ORDER, to: 'a@b.sk', name: 'Ján', dog: BODKA, siteUrl: SITE, trackingLinks: ['https://tracking.example/1'], trackingNumbers: ['1'] });

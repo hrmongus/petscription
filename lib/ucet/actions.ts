@@ -85,23 +85,23 @@ const OPEN = ['paid', 'fhb_error', 'sent_to_fhb', 'confirmed'];
 
 async function own(deps: ActionDeps, customer: Customer, subId: string) {
   const sub = await deps.store.getSubscription(subId);
-  if (!sub || sub.customer_id !== customer.id) throw new ActionError('Predplatné sme nenašli.', 404);
-  if (!sub.stripe_subscription_id) throw new ActionError('Predplatné ešte nie je aktívne.', 409);
+  if (!sub || sub.customer_id !== customer.id) throw new ActionError('Bezodnú Granulu sme nenašli.', 404);
+  if (!sub.stripe_subscription_id) throw new ActionError('Bezodná Granula ešte nie je aktívna.', 409);
   return sub as Sub & { stripe_subscription_id: string };
 }
 
 function requireStatus(sub: Sub, allowed: Sub['status'][], msg?: string) {
   if (allowed.includes(sub.status)) return;
   const m: Record<string, string> = {
-    cancelled: 'Predplatné je zrušené.',
-    paused: 'Predplatné je pozastavené. Najprv ho obnov.',
+    cancelled: 'Bezodná Granula je zrušená.',
+    paused: 'Bezodná Granula je pozastavená. Najprv ju obnov.',
     past_due: 'Posledná platba neprešla. Najprv zmeň kartu v časti Karta a faktúry.',
   };
   throw new ActionError(msg ?? m[sub.status] ?? 'Túto zmenu teraz nemôžeš urobiť.', 409);
 }
 
 function requireNotCancelling(sub: Sub) {
-  if (sub.cancel_at) throw new ActionError('Predplatné je zrušené ku koncu obdobia. Ak ho chceš ďalej, najprv zrušenie odvolaj.', 409);
+  if (sub.cancel_at) throw new ActionError('Bezodná Granula je zrušená ku koncu obdobia. Ak ju chceš ďalej, najprv zrušenie odvolaj.', 409);
 }
 
 const ymd = (d: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Bratislava' }).format(d);
@@ -146,7 +146,7 @@ export function parseChargeDay(day: unknown, now: Date): Date {
   const min = chargeTime(addDays(new Date(`${ymd(now)}T00:00:00Z`), 1));
   const max = chargeTime(addDays(new Date(`${ymd(now)}T00:00:00Z`), MAX_MOVE_DAYS));
   if (Number.isNaN(at.getTime()) || at < min) throw new ActionError('Najskôr sa dá zajtra.');
-  if (at > max) throw new ActionError(`Najneskôr o ${MAX_MOVE_DAYS} dní. Ak potrebuješ dlhšiu prestávku, predplatné pozastav.`);
+  if (at > max) throw new ActionError(`Najneskôr o ${MAX_MOVE_DAYS} dní. Ak potrebuješ dlhšiu prestávku, Bezodnú Granulu pozastav.`);
   return at;
 }
 
@@ -185,12 +185,12 @@ export async function pauseSubscription(deps: ActionDeps, customer: Customer, su
   await deps.store.updateSubscription(sub.id, { status: 'paused' });
   await audit(deps, customer, 'ucet.pause', sub, { status: 'paused' }, { status: sub.status });
   await pauseMail(deps, customer, sub, 'paused', null);
-  return { ok: true, message: 'Predplatné je pozastavené. Kým ho neobnovíš, nič nepošleme ani neúčtujeme.' };
+  return { ok: true, message: 'Bezodná Granula je pozastavená. Kým ju neobnovíš, nič nepošleme ani neúčtujeme.' };
 }
 
 export async function resumeSubscription(deps: ActionDeps, customer: Customer, subId: string, day?: unknown): Promise<ActionResult> {
   const sub = await own(deps, customer, subId);
-  requireStatus(sub, ['paused'], 'Predplatné nie je pozastavené.');
+  requireStatus(sub, ['paused'], 'Bezodná Granula nie je pozastavená.');
   const now = deps.now?.() ?? new Date();
   let at: Date;
   if (day) at = parseChargeDay(day, now);
@@ -203,7 +203,7 @@ export async function resumeSubscription(deps: ActionDeps, customer: Customer, s
   await deps.store.updateSubscription(sub.id, { status: 'active', next_charge_at: at.toISOString() });
   await audit(deps, customer, 'ucet.resume', sub, { status: 'active', next_charge_at: at.toISOString() }, { status: sub.status });
   await pauseMail(deps, customer, sub, 'resumed', at);
-  return { ok: true, message: `Predplatné opäť beží. Ďalšie balenie pošleme ${dateSkShort(at)}.` };
+  return { ok: true, message: `Bezodná Granula opäť beží. Ďalšie balenie pošleme ${dateSkShort(at)}.` };
 }
 
 /* ---------------------------------------------------------------- váha, receptúra, balenie */
@@ -341,9 +341,9 @@ export async function changeDelivery(deps: ActionDeps, customer: Customer, subId
 export async function cancelSubscription(deps: ActionDeps, customer: Customer, subId: string, reason: unknown): Promise<ActionResult> {
   const sub = await own(deps, customer, subId);
   requireStatus(sub, ['active', 'paused', 'past_due']);
-  if (sub.cancel_at) return { ok: true, message: 'Predplatné už je zrušené ku koncu obdobia.' };
+  if (sub.cancel_at) return { ok: true, message: 'Bezodná Granula už je zrušená ku koncu obdobia.' };
   const why = typeof reason === 'string' ? reason.trim().slice(0, 500) : '';
-  if (!why) throw new ActionError('Napíš prosím krátko, prečo predplatné rušíš.');
+  if (!why) throw new ActionError('Napíš prosím krátko, prečo Bezodnú Granulu rušíš.');
   const now = deps.now?.() ?? new Date();
   await deps.stripe.cancelAtPeriodEnd(sub.stripe_subscription_id, true);
   const end = sub.next_charge_at ? new Date(sub.next_charge_at) : now;
@@ -353,18 +353,18 @@ export async function cancelSubscription(deps: ActionDeps, customer: Customer, s
     subscriptionCancelledEmail({
       to: customer.email, name: customer.name, dog, siteUrl: deps.siteUrl, sub, mode: 'period_end',
       key: `subscription-cancelled:${sub.id}:${now.getTime()}`,
-      outro: `Ak si to rozmyslíš, do ${dateSkShort(end)} predplatné v účte obnovíš jedným klikom. Zrušenie predplatného nie je odstúpenie od zmluvy.`,
+      outro: `Ak si to rozmyslíš, do ${dateSkShort(end)} Bezodnú Granulu v Granula Portáli obnovíš jedným klikom. Zrušenie Bezodnej Granuly nie je odstúpenie od zmluvy.`,
     }),
   );
-  return { ok: true, message: 'Predplatné sme zrušili. Ďalšie platby ani dodávky už nebudú.' };
+  return { ok: true, message: 'Bezodnú Granulu sme zrušili. Ďalšie platby ani dodávky už nebudú.' };
 }
 
 export async function revokeCancel(deps: ActionDeps, customer: Customer, subId: string): Promise<ActionResult> {
   const sub = await own(deps, customer, subId);
-  if (!sub.cancel_at || sub.status === 'cancelled') throw new ActionError('Predplatné nie je zrušené ku koncu obdobia.', 409);
+  if (!sub.cancel_at || sub.status === 'cancelled') throw new ActionError('Bezodná Granula nie je zrušená ku koncu obdobia.', 409);
   await deps.stripe.cancelAtPeriodEnd(sub.stripe_subscription_id, false);
   await deps.store.updateSubscription(sub.id, { cancel_at: null, cancel_requested_at: null, cancel_reason: null });
   await audit(deps, customer, 'ucet.cancel_revoke', sub, { cancel_at: null }, { cancel_at: sub.cancel_at, cancel_reason: sub.cancel_reason });
   await pauseMail(deps, customer, sub, 'cancel_revoked', sub.next_charge_at ? new Date(sub.next_charge_at) : null);
-  return { ok: true, message: 'Zrušenie sme odvolali, predplatné pokračuje.' };
+  return { ok: true, message: 'Zrušenie sme odvolali, Bezodná Granula pokračuje.' };
 }
