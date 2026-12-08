@@ -48,7 +48,7 @@
   }
   function photoCard(r, hidden) {
     return '<li class="rw-c rw-ph"' + (hidden ? ' aria-hidden="true"' : "") + '><img class="rw-img" src="' + r.img + '" alt="' + (hidden ? "" : r.alt) +
-      '" width="600" height="720" loading="lazy"><div class="rw-prod">' + bagImg(r.bag) + '<span class="rw-pt"><b>' + r.dog + "</b><small>" + r.by + "</small></span></div></li>";
+      '" width="600" height="720" loading="lazy"><div class="rw-prod"><span class="rw-pt"><b>' + r.dog + "</b><small>" + r.by + "</small></span></div></li>";
   }
   function textCard(r, hidden) {
     return '<li class="rw-c rw-tx rw-w' + r.w + '"' + (hidden ? ' aria-hidden="true"' : "") + ">" + stars(r.stars) + "<p>„" + r.text + "“</p>" +

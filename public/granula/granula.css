@@ -277,13 +277,12 @@ a.topbar-cta{display:inline-block;text-decoration:none}
 .rw-c{flex:none;height:240px;border:2px solid var(--n);background:var(--ml)}
 .rw-ph{position:relative;width:240px;overflow:hidden}
 .rw-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.rw-prod{position:absolute;left:8px;right:8px;bottom:8px;min-height:48px;display:flex;align-items:center;gap:8px;padding:6px 10px 6px 58px;
-  background:var(--m);border:2px solid var(--n);color:var(--n)}
-.rw-prod img{position:absolute;left:8px;bottom:3px;height:76px;width:auto}
-.rw-pt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+/* foto recenzia: iba malý štítok s menom psa a majiteľa (balenie je na fotke, 8. 12.) */
+.rw-prod{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);display:flex;padding:5px 8px 4px;background:var(--m);border:2px solid var(--n);color:var(--n)}
+.rw-pt{min-width:0;display:flex;flex-direction:column;gap:1px}
 /* foto recenzia: pes, plemeno; pod tým menšie a tenšie majiteľ */
-.rw-pt b{font-size:12px;font-weight:800;line-height:1.25}
-.rw-pt small{font-size:11px;font-weight:400;line-height:1.25}
+.rw-pt b{font-size:11px;font-weight:800;line-height:1.2}
+.rw-pt small{font-size:10px;font-weight:400;line-height:1.2}
 .rw-tx{padding:18px 20px 14px;display:flex;flex-direction:column;gap:10px}
 .rw-w1{width:300px}.rw-w2{width:360px}.rw-w3{width:420px}
 .rate{display:flex;gap:4px;color:var(--o)}
@@ -297,8 +296,7 @@ a.topbar-cta{display:inline-block;text-decoration:none}
   .rw-c{height:220px}.rw-ph{width:200px}.rw-tx{padding:14px 14px 12px;gap:8px}
   .rw-w1{width:240px}.rw-w2{width:280px}.rw-w3{width:320px}
   .rw-tx p{font-size:12.5px}.rw-by img{height:44px}
-  .rw-prod{min-height:44px;padding-left:50px}.rw-prod img{height:62px}
-  .rw-pt b{font-size:11px}.rw-pt small{font-size:10px}
+  .rw-pt b{font-size:10.5px}.rw-pt small{font-size:9.5px}
 }
 @media (prefers-reduced-motion:reduce){
   .rw-wrap{overflow-x:auto}.rw-row{animation:none}

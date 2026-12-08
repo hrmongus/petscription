@@ -543,3 +543,4 @@ Všetkých 46 bodov z `ZADANIE-DEC-2026.md` hotových (rozhodnutia SPEC §10.39)
 - **Bezodná Granula v3 (7. 12.):** presne podľa HTML návrhu Granuly (desktop aj mobil): nekonečno s prekrížením (horný pás nad spodným), frázy a hviezdičky sa posúvajú cez SVG SMIL (bez JS), ikony a rozmery kariet z návrhu. `granula.css?v=20261207g`.
 - **Úvodná stránka, navigácia sekcií (7. 12.):** pridaná položka „Bezodná Granula“ (#bezodna) medzi „My vs. bežné granule“ a „Otázky“.
 - **Pásky (8. 12.):** všetky pásky idú rovnako 30 px/s (site.js dopočíta animation-duration zo šírky, aj po zmene veľkosti okna a načítaní písma). `site.js?v=20261208`.
+- **Recenzie (8. 12.):** pri foto recenziách bez obrázka balenia, štítok s menom psa a majiteľa menší a len na šírku textu. `reviews.js?v=20261208`, `granula.css?v=20261208`.
