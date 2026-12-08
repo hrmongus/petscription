@@ -1,5 +1,17 @@
 /* Granula — drobné interakcie pre obsahové stránky. */
 (function () {
+  // pásky (.tape .track): rovnaká rýchlosť 30 px/s bez ohľadu na dĺžku textu a veľkosť obrazovky (CSS animácia posúva o polovicu šírky)
+  var TAPE_PX_S = 30;
+  function tapeSpeed() {
+    document.querySelectorAll(".tape .track").forEach(function (t) {
+      var half = t.scrollWidth / 2;
+      if (half > 0) t.style.animationDuration = (half / TAPE_PX_S).toFixed(1) + "s";
+    });
+  }
+  tapeSpeed();
+  window.addEventListener("resize", tapeSpeed);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(tapeSpeed);
+
   // objavovanie pri scrolle
   var els = document.querySelectorAll("[data-reveal]");
   if ("IntersectionObserver" in window) {
