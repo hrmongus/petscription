@@ -9,30 +9,30 @@
   var P = "img/produkty/";
   var PHOTOS = [
     // foto recenzie zákazníkov (26. 11. 2026, „Reviews pre Granulu“): fotka, pes, majiteľ, balenie na fotke
-    { img: "img/recenzie/beny.webp", alt: "Maltézsky psík Beny vedľa balenia Granula Hovädzie, morka a jahňa s ryžou", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Beny, maltézsky psík, 4 roky", by: "Matej K." },
-    { img: "img/recenzie/lola-2.webp", alt: "Border kólia Lola sa hrá s lanom na tráve pred balením Granula Hovädzie, morka a jahňa", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Lola, border kólia, 4 mesiace", by: "Barbora L." },
-    { img: "img/recenzie/bruno-2.webp", alt: "Bernský salašnícky pes Bruno s vyplazeným jazykom sedí v kufri auta pri balení Granula Morka, hus a kačica", bag: "morka-hus-kacica-s-tekvicou", dog: "Bruno, bernský salašnícky, 7 rokov", by: "Robert H." },
-    { img: "img/recenzie/bady.webp", alt: "Yorkshirský teriér Bady leží na gauči, pred ním balenie Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Bady, yorkshirský teriér, 12 rokov", by: "Martina F." },
-    { img: "img/recenzie/riky.webp", alt: "Šteňa kokeršpaniela Riky nesie papuču, v pozadí balenie Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Riky, anglický kokeršpaniel, 6 r.", by: "Michal S." },
-    { img: "img/recenzie/sara.webp", alt: "Kríženka Sára leží v jesennom lístí s palicou, v pozadí balenie Granula", bag: "jahna-s-batatmi-cucoriedkami", dog: "Sára, veľký kríženec, 5 rokov", by: "Andrea M." },
-    { img: "img/recenzie/ema.webp", alt: "Jazvečík Ema ovoniava balenie Granula Jeleň a králik pri dverách", bag: "jelen-kralik-s-batatmi", dog: "Ema, jazvečík, 4 roky", by: "Julia O." },
-    { img: "img/recenzie/roko-2.webp", alt: "Francúzsky buldog Roko je z misky v kuchyni vedľa balenia Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Roko, francúzsky buldog, 9 rokov", by: "Boris F." },
-    { img: "img/recenzie/sunny-2.webp", alt: "Šteňa čivavy Sunny leží na chrbte na koberci a nechá sa škrabkať na brušku, vedľa balenie Granula Hovädzie, morka a jahňa", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Sunny, čivava, 4 mesiace", by: "Anastazia L." },
-    { img: "img/recenzie/spotty-2.webp", alt: "Dalmatín Spotty leží na schodoch pred domom vedľa balenia Granula Morka, hus a kačica", bag: "morka-hus-kacica-s-tekvicou", dog: "Spotty, dalmatín, 10 rokov", by: "Albert S." },
-    { img: "img/recenzie/emil.webp", alt: "Zlatý retríver Emil sedí pri Z-BOXe Packety vedľa balenia Granula", bag: "morka-hus-kacica-s-tekvicou", dog: "Emil, zlatý retríver, 1 rok", by: "Darina J." },
-    { img: "img/recenzie/lejdy.webp", alt: "Pudel Lejdy schádza po drevených schodoch k baleniu Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Lejdy, pudel, 4 roky", by: "Jaro A." }
+    { img: "img/recenzie/beny.webp", alt: "Maltézsky psík Beny vedľa balenia Granula Hovädzie, morka a jahňa s ryžou", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Beny, maltézsky psík, 4 r.", by: "Matej K." },
+    { img: "img/recenzie/lola-2.webp", alt: "Border kólia Lola sa hrá s lanom na tráve pred balením Granula Hovädzie, morka a jahňa", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Lola, border kólia, 4 mes.", by: "Barbora L." },
+    { img: "img/recenzie/bruno-2.webp", alt: "Bernský salašnícky pes Bruno s vyplazeným jazykom sedí v kufri auta pri balení Granula Morka, hus a kačica", bag: "morka-hus-kacica-s-tekvicou", dog: "Bruno, bernský salašnícky, 7 r.", by: "Robert H." },
+    { img: "img/recenzie/bady.webp", alt: "Yorkshirský teriér Bady leží na gauči, pred ním balenie Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Bady, yorkshirský teriér, 12 r.", by: "Martina F." },
+    { img: "img/recenzie/riky.webp", alt: "Šteňa kokeršpaniela Riky nesie papuču, v pozadí balenie Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Riky, anglický kokeršpaniel, 6 mes.", by: "Michal S." },
+    { img: "img/recenzie/sara.webp", alt: "Kríženka Sára leží v jesennom lístí s palicou, v pozadí balenie Granula", bag: "jahna-s-batatmi-cucoriedkami", dog: "Sára, veľký kríženec, 5 r.", by: "Andrea M." },
+    { img: "img/recenzie/ema.webp", alt: "Jazvečík Ema ovoniava balenie Granula Jeleň a králik pri dverách", bag: "jelen-kralik-s-batatmi", dog: "Ema, jazvečík, 4 r.", by: "Julia O." },
+    { img: "img/recenzie/roko-2.webp", alt: "Francúzsky buldog Roko je z misky v kuchyni vedľa balenia Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Roko, francúzsky buldog, 9 r.", by: "Boris F." },
+    { img: "img/recenzie/sunny-2.webp", alt: "Šteňa čivavy Sunny leží na chrbte na koberci a nechá sa škrabkať na brušku, vedľa balenie Granula Hovädzie, morka a jahňa", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Sunny, čivava, 4 mes.", by: "Anastazia L." },
+    { img: "img/recenzie/spotty-2.webp", alt: "Dalmatín Spotty leží na schodoch pred domom vedľa balenia Granula Morka, hus a kačica", bag: "morka-hus-kacica-s-tekvicou", dog: "Spotty, dalmatín, 10 r.", by: "Albert S." },
+    { img: "img/recenzie/emil.webp", alt: "Zlatý retríver Emil sedí pri Z-BOXe Packety vedľa balenia Granula", bag: "morka-hus-kacica-s-tekvicou", dog: "Emil, zlatý retríver, 1 r.", by: "Darina J." },
+    { img: "img/recenzie/lejdy.webp", alt: "Pudel Lejdy schádza po drevených schodoch k baleniu Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Lejdy, pudel, 4 r.", by: "Jaro A." }
   ];
   // poradie = priorita (prvé sa ukážu aj na menších obrazovkách)
   var TEXTS = [
     { w: 2, stars: 5, text: "Ako prvé sme si všimli, že Ranakin prestal smrdieť. Predtým som ho musela kúpať každé dva týždne, teraz ani nie. PS nesmrdia ani granule, čo je pri mojom nose plus.", bag: "morka-hus-kacica-s-tekvicou", by: "Júlia L.", dog: "Ranakin, zlatý retriever" },
     { w: 2, stars: 5, text: "Som typ čo číta zloženie. Mäso na prvom mieste a reálne ho cítiť, nie len na papieri. Bruno je vyberavý a toto zje bez prehrabávania.", bag: "hovadzie-morka-jahna-s-ryzou", by: "Rasťo C.", dog: "Bruno, francúzsky buldoček" },
-    { w: 2, stars: 5, text: "Manžel tvrdil, že granule sú granule. Po mesiaci uznal, že Lord v obývačke už nesmrdí a hovienka na prechádzke sa dajú normálne zobrať do vrecka. Viac netreba hovoriť.", bag: "jelen-kralik-s-batatmi", by: "Ľubomíra P.", dog: "Lord, rotvajler, 6 rokov" },
+    { w: 2, stars: 5, text: "Manžel tvrdil, že granule sú granule. Po mesiaci uznal, že Lord v obývačke už nesmrdí a hovienka na prechádzke sa dajú normálne zobrať do vrecka. Viac netreba hovoriť.", bag: "jelen-kralik-s-batatmi", by: "Ľubomíra P.", dog: "Lord, rotvajler, 6 r." },
     { w: 2, stars: 5, text: "Mega pohodlné. Granule prídu samé, presne keď dochádzajú. Dvakrát sa mi predtým stalo, že som v nedeľu večer zistila, že nemám čím kŕmiť… o jednu starosť menej.", bag: "jelen-kralik-s-batatmi", by: "Bibi S.", dog: "Luna a Oskar, bígle" },
     { w: 2, stars: 5, text: "naša Roxy pekne rastie a osvaľuje sa najlepšie z celého vrhu, chovateľka bola prekvapená keď sme prišli na kontrolu. fakt kvalita", bag: "morka-hus-kacica-s-tekvicou", by: "Peter O.", dog: "Roxy, šteňa nemeckého ovčiaka" },
     { w: 2, stars: 5, text: "Kvalita výborná, trávenie bez problémov. Prvé doručenie meškalo o deň, odvtedy chodí presne. Oceňujem, že sa dá posunúť termín, keď sme na dovolenke.", bag: "hovadzie-s-ryzou", by: "Janka R.", dog: "Arya, vizsla" },
     { w: 3, stars: 4, text: "trávenie super, stolica konečne normálna. prvý týždeň to bolo trochu na striedačku, miešali sme so starými granulami, ale zvládli sme to. hviezdička dole len za ten prechod, inak spokojnosť", bag: "morka-hus-kacica-s-tekvicou", by: "Michaela K.", dog: "Ella, labrador" },
     { w: 1, stars: 5, text: "pohoda", bag: "hovadzie-morka-jahna-s-ryzou", by: "Monika B.", dog: "Kika, jack russell teriér" },
-    { w: 2, stars: 5, text: "Bady má 9 rokov a citlivé brucho odjakživa. Po prechode žiadne nafukovanie ani hnačky ako predtým. Veterinárka sa pýtala, čo sme zmenili.", bag: "jahna-s-batatmi-cucoriedkami", by: "Laura B.", dog: "Bady, kríženec, 9 rokov" },
+    { w: 2, stars: 5, text: "Bady má 9 rokov a citlivé brucho odjakživa. Po prechode žiadne nafukovanie ani hnačky ako predtým. Veterinárka sa pýtala, čo sme zmenili.", bag: "jahna-s-batatmi-cucoriedkami", by: "Laura B.", dog: "Bady, kríženec, 9 r." },
     { w: 1, stars: 5, text: "dlho sme hladali nieco co mu sadne, vsetko skoncilo hnackou. tu konecne pevne hovienka a ziadne behanie von o 3 rano 😅", bag: "jahna-s-batatmi-cucoriedkami", by: "Juraj H.", dog: "Max, border kólia" }
   ];
   // pre produktovú sekciu (počet recenzií, fotky zákazníkov)
