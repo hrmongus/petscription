@@ -13,7 +13,7 @@
     { img: "img/recenzie/lola-2.webp", alt: "Border kólia Lola sa hrá s lanom na tráve pred balením Granula Hovädzie, morka a jahňa", bag: "hovadzie-morka-jahna-s-ryzou", dog: "Lola, border kólia, 4 mes.", by: "Barbora L." },
     { img: "img/recenzie/bruno-2.webp", alt: "Bernský salašnícky pes Bruno s vyplazeným jazykom sedí v kufri auta pri balení Granula Morka, hus a kačica", bag: "morka-hus-kacica-s-tekvicou", dog: "Bruno, bernský salašnícky, 7 r.", by: "Robert H." },
     { img: "img/recenzie/bady.webp", alt: "Yorkshirský teriér Bady leží na gauči, pred ním balenie Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Bady, yorkshirský teriér, 12 r.", by: "Martina F." },
-    { img: "img/recenzie/riky.webp", alt: "Šteňa kokeršpaniela Riky nesie papuču, v pozadí balenie Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Riky, anglický kokeršpaniel, 6 mes.", by: "Michal S." },
+    { img: "img/recenzie/riky.webp", alt: "Šteňa kokeršpaniela Riky nesie papuču, v pozadí balenie Granula Hovädzie s ryžou", bag: "hovadzie-s-ryzou", dog: "Riky, kokeršpaniel, 6 mes.", by: "Michal S." },
     { img: "img/recenzie/sara.webp", alt: "Kríženka Sára leží v jesennom lístí s palicou, v pozadí balenie Granula", bag: "jahna-s-batatmi-cucoriedkami", dog: "Sára, veľký kríženec, 5 r.", by: "Andrea M." },
     { img: "img/recenzie/ema.webp", alt: "Jazvečík Ema ovoniava balenie Granula Jeleň a králik pri dverách", bag: "jelen-kralik-s-batatmi", dog: "Ema, jazvečík, 4 r.", by: "Julia O." },
     { img: "img/recenzie/roko-2.webp", alt: "Francúzsky buldog Roko je z misky v kuchyni vedľa balenia Granula Jahňa s batátmi", bag: "jahna-s-batatmi-cucoriedkami", dog: "Roko, francúzsky buldog, 9 r.", by: "Boris F." },
