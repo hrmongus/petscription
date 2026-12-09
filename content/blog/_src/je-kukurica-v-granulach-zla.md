@@ -7,9 +7,9 @@ category: "Zloženie a suroviny"
 priority: P1
 description: "Varenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé."
 author: marcela-glezgova
-hero: placeholder
-hero_alt: "Pes v kuchyni pri miske s granulami, na linke vedľa leží klas kukurice a miska kukuričnej krupice"
-hero_caption: "Nerozhoduje samotné slovo kukurica na obale, ale jej forma, množstvo a kvalita."
+hero: img/blog/je-kukurica-v-granulach-zla/hero.webp
+hero_alt: "Pes stojí v kuchyni pri miske s granulami a pozerá hore na linku, kde leží klas kukurice a miska kukuričnej krupice"
+hero_caption: "Nerozhoduje samotné slovo kukurica na obale, ale jej forma, množstvo a kvalita. Ilustrácia vygenerovaná AI."
 published: 2026-11-18
 updated: 2026-12-09
 tldr: >
@@ -24,6 +24,7 @@ key_points:
   - "Plesnivá kukurica môže obsahovať aflatoxín. V USA po takom krmive zomrelo viac ako 110 zvierat."
   - "Najčastejší mýtus: kukurica je len plnáč. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
 changelog:
+  - "2026-12-09: Hlavná fotka (ilustrácia vygenerovaná AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-24: Zdroje pri prvej zmienke predstavené (kto to je a prečo mu veriť)"
