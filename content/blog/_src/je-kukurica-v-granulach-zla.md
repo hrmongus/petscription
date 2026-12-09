@@ -24,6 +24,7 @@ key_points:
   - "Plesnivá kukurica môže obsahovať aflatoxín. V USA po takom krmive zomrelo viac ako 110 zvierat."
   - "Najčastejší mýtus: kukurica je len lacná výplň. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
 changelog:
+  - "2026-12-09: Aflatoxín poškodzuje pečeň (prirodzenejšia formulácia)"
   - "2026-12-09: „plnáč“ nahradené slovom „výplň“"
   - "2026-12-09: Hlavná fotka, formy kukurice a čítanie zloženia (ilustrácie vygenerované AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika"
@@ -122,7 +123,7 @@ Ak psa trápi svrbenie alebo má často problémy s trávením, samotné vyraden
 
 ## Prečo je nebezpečná plesnivá kukurica?
 
-**Plesnivá kukurica môže obsahovať aflatoxín. Je to jed z plesne, ktorý môže psa vážne poškodiť, ba aj zabiť.** Pleseň, ktorá ho tvorí, rastie na kukurici a iných obilninách, najmä v teple a vlhku.
+**Plesnivá kukurica môže obsahovať aflatoxín. Je to jed z plesne, ktorý môže psovi vážne poškodiť pečeň, ba ho aj zabiť.** Pleseň, ktorá ho tvorí, rastie na kukurici a iných obilninách, najmä v teple a vlhku.
 
 V USA v rokoch 2020 a 2021 zomrelo po krmive s kontaminovanou kukuricou viac ako 110 zvierat. Ďalších viac ako 210 ochorelo.[^fda] V EÚ je pre aflatoxín v krmivách stanovený najvyšší povolený obsah.[^limit]
 

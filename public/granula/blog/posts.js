@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 17:53",
+ "built": "2026-12-09 18:14",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -2526,7 +2526,7 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/je-kukurica-v-granulach-zla/hero.webp",
-   "words": 1288,
+   "words": 1290,
    "description": "Varenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé.",
    "id": "A2",
    "category": "Zloženie a suroviny",
@@ -2594,9 +2594,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Aflatoxín poškodzuje pečeň (prirodzenejšia formulácia)",
       "2026-12-09: „plnáč“ nahradené slovom „výplň“",
-      "2026-12-09: Hlavná fotka, formy kukurice a čítanie zloženia (ilustrácie vygenerované AI)",
-      "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika"
+      "2026-12-09: Hlavná fotka, formy kukurice a čítanie zloženia (ilustrácie vygenerované AI)"
      ]
     },
     {
@@ -2857,7 +2857,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1288 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1290 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -2924,7 +2924,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Prečo je nebezpečná plesnivá kukurica?",
      "kind": "main",
-     "words": 166,
+     "words": 168,
      "numbers": 4,
      "question": true,
      "firstBold": true,
