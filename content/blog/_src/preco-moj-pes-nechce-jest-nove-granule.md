@@ -24,7 +24,7 @@ key_points:
   - "„Pravidlo 15 minút“ je praktický tip, nie veterinárna norma."
   - "Najčastejšia chyba: po odmietnutej miske dať psovi niečo lepšie. Tak sa naučí granule odmietať."
 changelog:
-  - "2026-12-09: Hlavná fotka a fotka ovoniavania granúl (ilustrácie vygenerované AI)"
+  - "2026-12-09: Hlavná fotka, ovoniavanie granúl a prehliadka zubov (ilustrácie vygenerované AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-24: „čulý“ nahradené prirodzenejšími slovami (správa sa normálne, aktívny)"
@@ -150,7 +150,7 @@ Chuť do jedla môžu psovi vziať choroby zubov a ďasien, bolesť, infekcia s 
 
 Pes, ktorý granule vezme do papule a hneď ich pustí, často nie je vyberavý. Môžu ho bolieť zuby. Choroby zubov a ďasien sú u psov časté a veterinár ich pri prehliadke ľahko odhalí. Takého psa nevychovávaj, ale objednaj ho na prehliadku.
 
-![Veterinárka pri prehliadke pozerá psovi do papule na zuby a ďasná, pes sedí na vyšetrovacom stole](placeholder "Bolesť zubov je častý dôvod, prečo pes granule odmieta alebo ich púšťa z papule.")
+![Veterinárka v ambulancii dvíha bíglovi pysk a prezerá mu zuby a ďasná, pes sedí na nerezovom vyšetrovacom stole](img/blog/preco-moj-pes-nechce-jest-nove-granule/zuby.webp "Bolesť zubov je častý dôvod, prečo pes granule odmieta alebo ich púšťa z papule. Ilustrácia vygenerovaná AI.")
 
 [^pdsa24]: PDSA, 2018. Texty píšu veterinári a veterinárne sestry.
 [^vca]: Kanadská akadémia veterinárnej výživy pre VCA Animal Hospitals, 2025.
