@@ -16,7 +16,7 @@ tldr: >
   Zdravý pes nové granule najčastejšie odmieta, lebo je opatrný voči neznámemu jedlu.
   Odborne sa to volá neofóbia. Druhým častým dôvodom sú maškrty. Pes sa naučí, že keď
   granule nezje, dostane niečo chutnejšie. V štúdii s 8 bíglami psy najviac váhali v prvý deň
-  a do 8.–9. dňa to prešlo. Ak pes neje nič viac ako 24 hodín, choď k veterinárovi.
+  a do 8.–9. dňa to prešlo. Ak pes neje viac ako 24 hodín, choď k veterinárovi.
 key_points:
   - "Strach z nového jedla je najsilnejší v prvý deň. V štúdii prešiel do 8.–9. dňa."
   - "Maškrty a jedlo zo stola majú tvoriť najviac 10 % dennej energie. Inak pes nepríde k miske hladný."

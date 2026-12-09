@@ -5362,7 +5362,7 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/preco-moj-pes-nechce-jest-nove-granule/hero.webp",
-   "words": 1575,
+   "words": 1574,
    "description": "Zdravý pes nové granule často odmieta zo strachu z neznámeho jedla. V štúdii to prešlo do 8–9 dní. Ak neje viac ako 24 hodín, patrí k veterinárovi.",
    "id": "F3",
    "category": "Problémy",
@@ -5439,14 +5439,14 @@ window.GRANULA_POSTS = {
      "id": "tldr",
      "level": "error",
      "ok": true,
-     "msg": "Krátka odpoveď (tldr) má 40–60 slov (má 61)",
+     "msg": "Krátka odpoveď (tldr) má 40–60 slov (má 60)",
      "details": []
     },
     {
      "id": "tldr-range",
      "level": "warn",
-     "ok": false,
-     "msg": "Krátka odpoveď presne v rozsahu 40–60 slov (má 61)",
+     "ok": true,
+     "msg": "Krátka odpoveď presne v rozsahu 40–60 slov (má 60)",
      "details": []
     },
     {
@@ -5694,7 +5694,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1575 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1574 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
