@@ -13,17 +13,18 @@ hero_caption: "Nerozhoduje samotné slovo kukurica na obale, ale jej forma, mno�
 published: 2026-11-18
 updated: 2026-12-09
 tldr: >
-  Kukurica v granulách psovi zvyčajne neškodí. Uvarenú kukuricu pes dobre strávi.
-  Škrob z nej strávi z viac ako 98 %. Problém nastáva, keď kukurica v granulách nahrádza mäso. Riziko je aj plesnivé
-  zrno, ktoré môže obsahovať jed aflatoxín. Alergia na kukuricu je zriedkavá: týka sa asi 4 % psov
-  s alergiou na krmivo.
+  Kukurica sama psovi neškodí. Uvarenú dobre strávi, škrob z nej z viac ako 98 %.
+  Problém je, ako ju výrobcovia často používajú: ako lacnú náhradu mäsa. V mnohých
+  granulách tvoria obilniny 30–60 % sušiny. Rozhoduje, či je v zložení pred mäsom, alebo
+  za ním. Riziko je aj plesnivé zrno s jedom aflatoxínom.
 key_points:
   - "Uvarenú kukuricu pes dobre strávi. Škrob z nej strávi z viac ako 98 %."
   - "Kukuričný glutén zvýši bielkoviny na obale, ale mäso nenahradí."
-  - "Na kukuricu reagujú len 4 % psov s alergiou na krmivo. Na hovädzie 34 %."
+  - "V mnohých granulách tvoria obilniny 30–60 % sušiny. Rozhoduje, či je kukurica pred mäsom, alebo za ním."
   - "Plesnivá kukurica môže obsahovať aflatoxín. V USA po takom krmive zomrelo viac ako 110 zvierat."
   - "Najčastejší mýtus: kukurica je len lacná výplň. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
 changelog:
+  - "2026-12-09: Prepracované podľa redakcie: hlavná pointa (kukurica ako lacná náhrada mäsa), nová sekcia o množstve kukurice, priamočiarejšia sekcia o bielkovinách, bez sekcie o alergii"
   - "2026-12-09: Záverečná kontrola: rada o čítaní zloženia aj pri granulách bez kukurice, poradie viet pri aflatoxíne, drobnosti"
   - "2026-12-09: Aflatoxín poškodzuje pečeň (prirodzenejšia formulácia)"
   - "2026-12-09: „plnáč“ nahradené slovom „výplň“"
@@ -40,9 +41,9 @@ sources:
   - "Stalk About Nutritious: It’s Corn! (C. R. Heinze) – Tufts Petfoodology, Cummings School of Veterinary Medicine, 2023 | https://sites.tufts.edu/petfoodology/?p=10403"
   - "Effect of dietary protein on lean body wasting in dogs (Wakshlag a kol.) – Journal of Animal Physiology and Animal Nutrition, 2003 | https://pubmed.ncbi.nlm.nih.gov/14633050/"
   - "Comparing the standardized amino acid digestibility of an alternative protein source with commercially available protein-based ingredients (Oba a kol.) – Journal of Animal Science, 2023 | https://pmc.ncbi.nlm.nih.gov/articles/PMC10393201/"
-  - "Critically appraised topic on adverse food reactions of companion animals (2): common food allergen sources in dogs and cats (Mueller, Olivry, Prélaud) – BMC Veterinary Research, 2016 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4710035/"
   - "FDA Alert: Certain Lots of … Pet Food Recalled for Potentially Fatal Levels of Aflatoxin – U.S. Food and Drug Administration, 2021 | https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-alert-certain-lots-sportmix-pet-food-recalled-potentially-fatal-levels-aflatoxin"
   - "Nariadenie Komisie (EÚ) č. 574/2011, ktorým sa mení príloha I smernice 2002/32/ES (maximálne obsahy aflatoxínu B1 v krmivách) – Európska únia, 2011 | https://eur-lex.europa.eu/legal-content/SK/TXT/?uri=CELEX:32011R0574"
+  - "The role of carbohydrates in canine and feline nutrition – Animal Frontiers, 2024 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11188962/"
   - "Mycotoxins in pet food: a review on worldwide prevalence and preventative strategies (Leung a kol.) – Journal of Agricultural and Food Chemistry, 2006 | https://pubmed.ncbi.nlm.nih.gov/17177480/"
 cta_title: "Granule, pri ktorých vidíš celé zloženie"
 cta_text: "Povedz nám o svojom psovi. Odporučíme granule podľa jeho veku, veľkosti a aktivity, ukážeme ti celé zloženie a dennú dávku spočítame na gramy."
@@ -61,14 +62,27 @@ V mnohých krmivách tvoria obilniny 30–60 % sušiny.[^podiel] Kukurica je med
 
 ## Je kukurica v granulách len lacná výplň?
 
-**Nie. Uvarenú kukuricu pes dobre strávi a dostane z nej energiu.** Surové zrno pes trávi zle. Pri výrobe granúl sa však kukurica varí pod tlakom, vďaka čomu pes škrob strávi.
+**Kukurica sama výplňou nie je. Stáva sa ňou vtedy, keď ju výrobca použije namiesto mäsa.** Je lacnejšia ako mäso, a tak jej v granulách často býva viac než mäsa. Uvarenú kukuricu pes pritom dobre strávi a dostane z nej energiu. Surové zrno trávi zle. Pri výrobe granúl sa však kukurica varí pod tlakom, vďaka čomu pes škrob strávi.
 
 V dvoch štúdiách s granulami psy strávili škrob z kukurice z viac ako 98 %.[^stravitelnost] Rovnako dobre strávili aj škrob z ryže, jačmeňa či zemiakov. Kukurica navyše obsahuje kyselinu linolovú, vitamíny skupiny B, horčík, draslík a karotenoidy.[^tufts]
 
-==Lacnou výplňou sa stáva až vtedy, keď kukurica a iné obilniny tvoria väčšinu granúl a mäso je v zložení až za nimi.== Dobre stráviteľná energia nenahradí kvalitné bielkoviny z mäsa. Granule s vysokým podielom škrobu majú navyše veľa energie. Pri nich si treba strážiť dávku, inak pes priberie.
+==Dobre stráviteľná energia však nenahradí kvalitné bielkoviny z mäsa.== Granule s vysokým podielom škrobu majú navyše veľa energie. Pri nich si treba strážiť dávku, inak pes priberie.
 
 [^stravitelnost]: Murray a kol., Journal of Animal Science, 1999: granule so šiestimi druhmi múky (jačmenná, kukuričná, zemiaková, ryžová, ciroková a pšeničná). Škrob psy strávili z viac ako 99 %, bielkoviny najlepšie pri kukurici (87 %). Podľa autorov sa dá použiť ktorákoľvek z týchto múk bez zlého vplyvu na trávenie. Carciofi a kol., Journal of Animal Physiology and Animal Nutrition, 2008: 36 psov, šesť zdrojov škrobu, stráviteľnosť škrobu vo všetkých diétach nad 98 %. Kukurica a cirok mali celkovú stráviteľnosť nižšiu ako ryža a maniok, ale vyššiu ako hrach a šošovica. Kukurica, ryža a maniok zvýšili hladinu glukózy a inzulínu po jedle skôr ako strukoviny.
 [^tufts]: C. R. Heinze, veterinárna nutričná špecialistka, Tufts Petfoodology, 2023. Škrob z mletej kukurice a kukuričnej múky je podľa nej v štúdiách stráviteľný na 90–99 %.
+
+## Koľko kukurice v granulách je v poriadku?
+
+**Pevná hranica neexistuje. Rozhoduje, či je v zložení na prvom mieste mäso, alebo kukurica.** Psy nepotrebujú sacharidy ako povinnú živinu, glukózu si telo vie vytvoriť samo.[^sacharidy] Uvarený škrob však dobre strávia a v granulách je potrebný, aby granula držala tvar. Žiadna odborná inštitúcia preto neurčuje, koľko kukurice smú granule mať.
+
+Podľa zloženia to posúdiš ľahko:
+
+- **V poriadku:** na prvom mieste je pomenované mäso s percentom a kukurica alebo iná obilnina je až za ním. Dodáva hlavne energiu.
+- **Lacná výplň:** kukurica je pred mäsom, alebo je v zložení vo viacerých formách (kukurica, glutén, škrob), ktoré spolu mäso prevážia.
+
+==Najlepšie je, keď je mäso na začiatku zloženia a kukurica čo najďalej za ním.== Veterinári pri hodnotení krmiva preto pozerajú najprv na to, čo je na prvých miestach v zložení.
+
+[^sacharidy]: The role of carbohydrates in canine and feline nutrition, Animal Frontiers, 2024 (prehľad): psy a mačky nemajú potrebu sacharidov v strave, majú len metabolickú potrebu glukózy. Sacharidy sú užitočné ako zdroj glukózy a pri výrobe krmív.
 
 ::: ponuka
 nadpis: Chceš granule, v ktorých je na prvom mieste mäso?
@@ -77,56 +91,35 @@ tlacidlo: Nájdi granule pre svojho psa
 odkaz: granule-na-mieru.html
 :::
 
-## Prečo je kukuričný glutén slabší zdroj bielkovín ako mäso?
+## Prečo je bielkovina z kukurice horšia ako bielkovina z mäsa?
 
-**Kukuričný glutén má málo lyzínu a tryptofánu, dvoch aminokyselín, ktoré pes nutne potrebuje.** Na obale zvýši percento bielkovín. Pes z neho však nedostane také vyvážené bielkoviny ako z mäsa alebo z vajec.
+**Pretože jej chýbajú dve aminokyseliny, ktoré pes nutne potrebuje: lyzín a tryptofán. Mäso ich má dosť.**
 
-Kukuričný glutén (niekedy aj „kukuričný lepok“) vzniká pri výrobe kukuričného škrobu. Nie je to lepok z pšenice a s celiakiou nesúvisí. Lyzín a tryptofán si pes nevie vytvoriť sám. Musí ich dostať v krmive.
+Bielkovina sa skladá z aminokyselín. Niektoré si pes nevie vytvoriť sám a musí ich dostať v krmive. Mäso ich má všetky. Kukuričnej bielkovine chýba hlavne lyzín a tryptofán.
 
-V štúdii z roku 2003 mali psy krmivo, v ktorom časť bielkovín pochádzala z kukuričného gluténu a časť z kuracieho mäsa. Čím viac gluténu krmivo obsahovalo, tým viac svalov psy stratili. Najviac to platilo pri krmive s málo bielkovinami.[^svaly] Podľa novšej štúdie z roku 2023 sa kukuričný glutén dobre trávi. Lyzínu v ňom však nie je dosť pre psa v žiadnom veku.[^lyzin]
+Výrobcovia do granúl pridávajú kukuričný glutén, bielkovinu, ktorá ostane pri výrobe kukuričného škrobu. Zvýši percento bielkovín na obale, ale svaly z nej pes neudrží. V štúdii z roku 2003 strácali psy tým viac svalov, čím viac bielkovín v krmive pochádzalo z kukuričného gluténu namiesto kuracieho mäsa.[^svaly] Lyzínu v ňom nie je dosť pre psa v žiadnom veku.[^lyzin]
 
-==Vysoké percento bielkovín na obale preto ešte nič nehovorí o ich kvalite.== Ak je kukuričný glutén v zložení vysoko a mäso nízko, časť bielkovín je rastlinná. Výrobca môže chýbajúce aminokyseliny doplniť, napríklad čistým lyzínom. Z obalu to však nevyčítaš.
+==Rovnaké percento bielkovín na obale preto neznamená rovnako kvalitné bielkoviny.== Výrobca môže chýbajúce aminokyseliny doplniť, napríklad čistým lyzínom. Z obalu to však nevyčítaš.
 
 [^svaly]: Wakshlag a kol., Journal of Animal Physiology and Animal Nutrition, 2003: 56 dospelých feniek, 10 týždňov, krmivo s 12 % alebo 28 % bielkovín z kukuričného gluténu a kuracieho mäsa v rôznom pomere. Súvislosť medzi podielom gluténu a stratou svalov: R = 0,56. Autori stratu svalov spojili hlavne s krmivom s málo bielkovinami, ktoré stálo prevažne na kukuričnom gluténe.
 [^lyzin]: Oba a kol., Journal of Animal Science, 2023. Stráviteľnosť aminokyselín merali na kohútoch, čo je bežný laboratórny model. Väčšinu aminokyselín z kukuričného gluténu kohúty strávili dobre, lyzín bol však výrazne nedostatkový pre všetky životné fázy psov.
-
-## Sú psy často alergické na kukuricu?
-
-**Nie. Na kukuricu reagujú len 4 % psov s alergiou na krmivo.** Oveľa častejšie sú psy alergické na hovädzie a kuracie mäso a mliečne výrobky.[^alergeny]
-
-::: graf
-nazov: Na čo reagovali psy s alergiou na krmivo
-jednotka: % psov
-os: Surovina
-zdroj: Mueller, Olivry, Prélaud – BMC Veterinary Research, 2016
-zvyraznit: Kukurica
-Hovädzie | 34
-Mliečne výrobky | 17
-Kuracie | 15
-Pšenica | 13
-Sója | 6
-Jahňacie | 5
-Kukurica | 4
-Vajcia | 4
-Bravčové | 2
-Ryby | 2
-Ryža | 2
-:::
-
-^ Jeden pes môže reagovať na viacero surovín, preto je súčet vyšší ako 100 %.
-
-Kukurica patrí spolu s vajcami medzi menej časté alergény. Poradie čiastočne odráža, čo psy najčastejšie jedli. Alergia totiž vzniká na to, čo pes dostáva roky. ==Kukurica teda nie je bezpečná pre každého psa. Ako alergén je však oveľa zriedkavejšia ako mäso.==
-
-Ak psa trápi svrbenie alebo má často problémy s trávením, samotné vyradenie kukurice väčšinou nepomôže.[^zriedka] S istotou príčinu zistí len eliminačná diéta pod dohľadom veterinára. Vo veterinárnej praxi je to jediný spoľahlivý spôsob, ako alergiu na krmivo potvrdiť.
-
-[^alergeny]: Mueller, Olivry a Prélaud, BMC Veterinary Research, 2016. Údaje o 297 psoch, ktorým alergiu potvrdila eliminačná diéta a opätovné podanie suroviny: hovädzie 102 psov (34 %), mliečne výrobky 51 (17 %), kuracie 45 (15 %), pšenica 38 (13 %), kukurica 13 (4 %). Ide o malé a staršie štúdie.
-[^zriedka]: Tufts Petfoodology, 2023: kukurica sa ako príčina alergie u psov potvrdí len zriedka.
 
 ## Prečo je nebezpečná plesnivá kukurica?
 
 **Plesnivá kukurica môže obsahovať aflatoxín. Je to jed z plesne, ktorý môže psovi vážne poškodiť pečeň, ba ho aj zabiť.** Pleseň, ktorá ho tvorí, rastie na kukurici a iných obilninách, najmä v teple a vlhku.
 
 V USA v rokoch 2020 a 2021 zomrelo po krmive s kontaminovanou kukuricou viac ako 110 zvierat. Ďalších viac ako 210 ochorelo.[^fda] V EÚ je pre aflatoxín v krmivách stanovený najvyšší povolený obsah.[^limit]
+
+::: graf
+nazov: Následky krmiva s plesnivou kukuricou v USA (december 2020 – január 2021)
+jednotka: zvierat
+os: Následok
+zdroj: FDA, 2021 (stav k 21. januáru 2021)
+zvyraznit: Zomrelo
+popis: Najmenej toľko zvierat. Podľa FDA nie všetky prípady boli potvrdené a skutočný počet môže byť iný.
+Zomrelo | 110
+Ochorelo | 210
+:::
 
 Príznaky otravy aflatoxínom sú malátnosť, nechuť do jedla, zvracanie, hnačka a žltačka (žlté oči, ďasná alebo koža). Pečeň môže byť poškodená aj bez viditeľných príznakov. ==Ak pes po načatí nového balenia granúl prestane jesť, zvracia alebo mu zožltnú ďasná, choď hneď k veterinárovi.== Pri podozrení na otravu aflatoxínom veterinár kontroluje hlavne pečeňové hodnoty v krvi, preto s návštevou nečakaj. Balenie si odlož aj s číslom šarže.
 
@@ -172,7 +165,7 @@ V našich granulách kukurica nie je. Škrob v nich pochádza podľa receptúry 
 
 **Prečo vidím v stolici psa celé kukuričné zrná?** Celé zrná sladkej kukurice môžu prejsť črevom nestrávené, najmä ak ich pes nerozhryzie. V granulách je kukurica pomletá a uvarená, preto sa trávi oveľa lepšie.
 
-**Je kukuričný glutén to isté ako pšeničný lepok?** Nie, ide o inú bielkovinu. Podľa špecialistov z Tuftsovej univerzity by s kukuricou nemali mať problém ani psy z plemien citlivých na lepok.
+**Je kukuričný glutén to isté ako pšeničný lepok?** Nie, ide o inú bielkovinu a s celiakiou nesúvisí. Podľa špecialistov z Tuftsovej univerzity by s kukuricou nemali mať problém ani psy z plemien citlivých na lepok.
 
 **Priberie pes z kukurice v granulách?** Kukurica sama nadváhu nespôsobuje, spôsobuje ju priveľa energie. Granule s vysokým podielom škrobu majú veľa energie, preto dávku odvažuj podľa potreby psa, nie podľa odmerky.
 
@@ -180,8 +173,8 @@ V našich granulách kukurica nie je. Škrob v nich pochádza podľa receptúry 
 
 ## Zhrnutie
 
-- Kukurica v granulách nie je jed. Uvarenú kukuricu pes dobre strávi. Škrob z nej strávi z viac ako 98 %.
+- Kukurica sama psovi neškodí. Problém je, keď ju výrobca použije namiesto mäsa ako lacnú výplň.
 - Problém je, keď kukurica a kukuričný glutén nahrádzajú mäso. Glutén má málo lyzínu a tryptofánu.
-- Alergia na kukuricu je zriedkavá, týka sa asi 4 % psov s alergiou na krmivo. Častejšie sú psy alergické na hovädzie a kuracie mäso a mliečne výrobky.
+- Pevná hranica pre množstvo kukurice neexistuje. V poriadku je, keď je na prvom mieste mäso a kukurica až za ním.
 - Najväčšie riziko je aflatoxín z plesnivého zrna. Chráni pred ním kontrola u výrobcu a suché skladovanie doma.
 - Ďalší krok: vezmi balenie granúl svojho psa, pozri prvé tri zložky a spočítaj všetky kukuričné suroviny.

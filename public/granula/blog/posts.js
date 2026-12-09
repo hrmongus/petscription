@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 18:24",
+ "built": "2026-12-09 19:13",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -2526,7 +2526,7 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/je-kukurica-v-granulach-zla/hero.webp",
-   "words": 1292,
+   "words": 1270,
    "description": "Uvarenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé.",
    "id": "A2",
    "category": "Zloženie a suroviny",
@@ -2594,23 +2594,23 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Prepracované podľa redakcie: hlavná pointa (kukurica ako lacná náhrada mäsa), nová sekcia o množstve kukurice, priamočiarejšia sekcia o bielkovinách, bez sekcie o alergii",
       "2026-12-09: Záverečná kontrola: rada o čítaní zloženia aj pri granulách bez kukurice, poradie viet pri aflatoxíne, drobnosti",
-      "2026-12-09: Aflatoxín poškodzuje pečeň (prirodzenejšia formulácia)",
-      "2026-12-09: „plnáč“ nahradené slovom „výplň“"
+      "2026-12-09: Aflatoxín poškodzuje pečeň (prirodzenejšia formulácia)"
      ]
     },
     {
      "id": "tldr",
      "level": "error",
      "ok": true,
-     "msg": "Krátka odpoveď (tldr) má 40–60 slov (má 53)",
+     "msg": "Krátka odpoveď (tldr) má 40–60 slov (má 52)",
      "details": []
     },
     {
      "id": "tldr-range",
      "level": "warn",
      "ok": true,
-     "msg": "Krátka odpoveď presne v rozsahu 40–60 slov (má 53)",
+     "msg": "Krátka odpoveď presne v rozsahu 40–60 slov (má 52)",
      "details": []
     },
     {
@@ -2631,7 +2631,7 @@ window.GRANULA_POSTS = {
      "id": "tldr-numbers",
      "level": "warn",
      "ok": true,
-     "msg": "Krátka odpoveď a kľúčové body obsahujú aspoň 3 čísla (majú 6)",
+     "msg": "Krátka odpoveď a kľúčové body obsahujú aspoň 3 čísla (majú 7)",
      "details": []
     },
     {
@@ -2814,8 +2814,8 @@ window.GRANULA_POSTS = {
     {
      "id": "atomic",
      "level": "info",
-     "ok": true,
-     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 8)",
+     "ok": false,
+     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 4)",
      "details": []
     },
     {
@@ -2857,7 +2857,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1292 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1270 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -2885,21 +2885,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Je kukurica v granulách len lacná výplň?",
      "kind": "main",
-     "words": 115,
+     "words": 122,
      "numbers": 1,
-     "question": true,
-     "firstBold": true,
-     "table": false,
-     "steps": false,
-     "images": 0,
-     "charts": 0,
-     "offers": 1
-    },
-    {
-     "title": "Prečo je kukuričný glutén slabší zdroj bielkovín ako mäso?",
-     "kind": "main",
-     "words": 167,
-     "numbers": 2,
      "question": true,
      "firstBold": true,
      "table": false,
@@ -2909,16 +2896,29 @@ window.GRANULA_POSTS = {
      "offers": 0
     },
     {
-     "title": "Sú psy často alergické na kukuricu?",
+     "title": "Koľko kukurice v granulách je v poriadku?",
      "kind": "main",
-     "words": 104,
+     "words": 127,
+     "numbers": 0,
+     "question": true,
+     "firstBold": true,
+     "table": false,
+     "steps": false,
+     "images": 0,
+     "charts": 0,
+     "offers": 1
+    },
+    {
+     "title": "Prečo je bielkovina z kukurice horšia ako bielkovina z mäsa?",
+     "kind": "main",
+     "words": 124,
      "numbers": 1,
      "question": true,
      "firstBold": true,
      "table": false,
      "steps": false,
      "images": 0,
-     "charts": 1,
+     "charts": 0,
      "offers": 0
     },
     {
@@ -2931,7 +2931,7 @@ window.GRANULA_POSTS = {
      "table": false,
      "steps": false,
      "images": 0,
-     "charts": 0,
+     "charts": 1,
      "offers": 0
     },
     {
@@ -2963,7 +2963,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Časté otázky",
      "kind": "faq",
-     "words": 153,
+     "words": 157,
      "numbers": 0,
      "question": false,
      "firstBold": true,
@@ -2976,8 +2976,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Zhrnutie",
      "kind": "summary",
-     "words": 95,
-     "numbers": 2,
+     "words": 83,
+     "numbers": 0,
      "question": false,
      "firstBold": false,
      "table": false,
