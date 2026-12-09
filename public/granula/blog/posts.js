@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 14:48",
+ "built": "2026-12-09 15:00",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -2521,12 +2521,12 @@ window.GRANULA_POSTS = {
    "wanted": "draft",
    "example": false,
    "published": "2026-11-18",
-   "updated": "2026-11-24",
+   "updated": "2026-12-09",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "placeholder",
-   "words": 1269,
+   "words": 1289,
    "description": "Varenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé.",
    "id": "A2",
    "category": "Zloženie a suroviny",
@@ -2594,9 +2594,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika",
       "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)",
-      "2026-11-24: Zdroje pri prvej zmienke predstavené (kto to je a prečo mu veriť)",
-      "2026-11-20: Autorka MVDr. Marcela Glezgová"
+      "2026-11-24: Zdroje pri prvej zmienke predstavené (kto to je a prečo mu veriť)"
      ]
     },
     {
@@ -2719,9 +2719,9 @@ window.GRANULA_POSTS = {
      "ok": false,
      "msg": "Zástupné obrázky sú nahradené skutočnými (pred publikovaním)",
      "details": [
-      "hero: Detail zadnej strany balenia granúl so zoznamom zloženia, v ktorom je zvýraznené slovo kukurica; vedľa balenia leží na drevenej doske hrsť granúl a niekoľko suchých kukuričných zŕn",
-      "obrázok: Na drevenom stole vedľa seba štyri misky so surovinami s popiskami: celé kukuričné zrná, žltá kukuričná múka, biely kukuričný škrob a zlatistý prášok kukuričného gluténu",
-      "obrázok: Ruka s perom podčiarkuje na zadnej strane balenia granúl všetky kukuričné zložky v zozname zloženia, prvé tri zložky sú zakrúžkované"
+      "hero: Pes v kuchyni pri miske s granulami, na linke vedľa leží klas kukurice a miska kukuričnej krupice",
+      "obrázok: Na stole vedľa seba celý klas kukurice, kukuričné zrná, kukuričná múka a hrsť granúl",
+      "obrázok: Majiteľka v kuchyni drží balenie granúl a pozorne číta zložení na zadnej strane, pes sedí pri jej nohách"
      ]
     },
     {
@@ -2861,7 +2861,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1269 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1289 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -2902,8 +2902,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Prečo je kukuričný glutén slabší zdroj bielkovín ako mäso?",
      "kind": "main",
-     "words": 162,
-     "numbers": 0,
+     "words": 167,
+     "numbers": 2,
      "question": true,
      "firstBold": true,
      "table": false,
@@ -2915,7 +2915,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Sú psy často alergické na kukuricu?",
      "kind": "main",
-     "words": 100,
+     "words": 104,
      "numbers": 1,
      "question": true,
      "firstBold": true,
@@ -2928,7 +2928,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Prečo je nebezpečná plesnivá kukurica?",
      "kind": "main",
-     "words": 165,
+     "words": 166,
      "numbers": 4,
      "question": true,
      "firstBold": true,
@@ -2941,7 +2941,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako spoznáš kukuricu na obale granúl?",
      "kind": "main",
-     "words": 199,
+     "words": 202,
      "numbers": 2,
      "question": true,
      "firstBold": true,
@@ -2954,7 +2954,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako posúdiš kukuricu v granulách svojho psa: 5 krokov",
      "kind": "main",
-     "words": 150,
+     "words": 152,
      "numbers": 1,
      "question": false,
      "firstBold": true,
@@ -2967,8 +2967,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Časté otázky",
      "kind": "faq",
-     "words": 152,
-     "numbers": 1,
+     "words": 153,
+     "numbers": 0,
      "question": false,
      "firstBold": true,
      "table": false,
@@ -2980,7 +2980,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Zhrnutie",
      "kind": "summary",
-     "words": 91,
+     "words": 95,
      "numbers": 2,
      "question": false,
      "firstBold": false,

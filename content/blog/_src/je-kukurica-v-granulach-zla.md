@@ -8,10 +8,10 @@ priority: P1
 description: "Varenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé."
 author: marcela-glezgova
 hero: placeholder
-hero_alt: "Detail zadnej strany balenia granúl so zoznamom zloženia, v ktorom je zvýraznené slovo kukurica; vedľa balenia leží na drevenej doske hrsť granúl a niekoľko suchých kukuričných zŕn"
+hero_alt: "Pes v kuchyni pri miske s granulami, na linke vedľa leží klas kukurice a miska kukuričnej krupice"
 hero_caption: "Nerozhoduje samotné slovo kukurica na obale, ale jej forma, množstvo a kvalita."
 published: 2026-11-18
-updated: 2026-11-24
+updated: 2026-12-09
 tldr: >
   Kukurica v granulách psovi zvyčajne neškodí. Varenú kukuricu pes dobre strávi.
   Škrob z nej strávi z viac ako 98 %. Problém nastáva, keď kukurica v granulách nahrádza mäso. Riziko je aj plesnivé
@@ -24,6 +24,7 @@ key_points:
   - "Plesnivá kukurica môže obsahovať aflatoxín. V USA po takom krmive zomrelo viac ako 110 zvierat."
   - "Najčastejší mýtus: kukurica je len plnáč. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
 changelog:
+  - "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-24: Zdroje pri prvej zmienke predstavené (kto to je a prečo mu veriť)"
   - "2026-11-20: Autorka MVDr. Marcela Glezgová"
@@ -48,9 +49,9 @@ cta_button: "Nájdi granule pre svojho psa"
 
 **Kukurica v granulách je obilnina, ktorá dodáva psovi hlavne energiu zo škrobu.** Bielkovín a vlákniny v nej je menej. Na obale ju nájdeš pod rôznymi názvami: kukurica, kukuričná múka, kukuričný škrob, kukuričný glutén alebo kukuričný olej. Každý názov znamená inú surovinu.
 
-V mnohých krmivách tvoria obilniny 30–60 % sušiny.[^podiel] Kukurica je medzi nimi častá. Je dostupná a granula z nej dobre drží tvar. ==Nerozhoduje teda, či je kukurica v granulách, ale v akej forme, v akom množstve a v akej kvalite.==
+V mnohých krmivách tvoria obilniny 30–60 % sušiny.[^podiel] Kukurica je medzi nimi častá. Je dostupná a granule z nej dobre držia tvar. ==Nerozhoduje teda, či je kukurica v granulách, ale v akej forme, v akom množstve a v akej kvalite.==
 
-![Na drevenom stole vedľa seba štyri misky so surovinami s popiskami: celé kukuričné zrná, žltá kukuričná múka, biely kukuričný škrob a zlatistý prášok kukuričného gluténu](placeholder "Kukurica, kukuričná múka, škrob a glutén sú na obale štyri rôzne suroviny.")
+![Na stole vedľa seba celý klas kukurice, kukuričné zrná, kukuričná múka a hrsť granúl](placeholder "Kukurica sa do granúl dostáva v rôznych formách: ako mleté zrno, múka, škrob či glutén.")
 
 [^podiel]: Murray a kol., Journal of Animal Science, 1999.
 
@@ -60,7 +61,7 @@ V mnohých krmivách tvoria obilniny 30–60 % sušiny.[^podiel] Kukurica je med
 
 V dvoch štúdiách s granulami psy strávili škrob z kukurice z viac ako 98 %.[^stravitelnost] Rovnako dobre strávili aj škrob z ryže, jačmeňa či zemiakov. Kukurica navyše obsahuje kyselinu linolovú, vitamíny skupiny B, horčík, draslík a karotenoidy.[^tufts]
 
-Slovo „plnáč“ sa hodí inde. ==Problém je, keď kukurica a iné obilniny tvoria väčšinu granúl a mäso je v zložení až za nimi.== Dobre stráviteľná energia nenahradí kvalitné bielkoviny z mäsa. Granule s vysokým podielom škrobu majú navyše veľa energie. Pri nich si treba strážiť dávku, inak pes priberie.
+==O plnáči sa dá hovoriť až vtedy, keď kukurica a iné obilniny tvoria väčšinu granúl a mäso je v zložení až za nimi.== Dobre stráviteľná energia nenahradí kvalitné bielkoviny z mäsa. Granule s vysokým podielom škrobu majú navyše veľa energie. Pri nich si treba strážiť dávku, inak pes priberie.
 
 [^stravitelnost]: Murray a kol., Journal of Animal Science, 1999: granule so šiestimi druhmi múky (jačmenná, kukuričná, zemiaková, ryžová, ciroková a pšeničná). Škrob psy strávili z viac ako 99 %, bielkoviny najlepšie pri kukurici (87 %). Podľa autorov sa dá použiť ktorákoľvek z týchto múk bez zlého vplyvu na trávenie. Carciofi a kol., Journal of Animal Physiology and Animal Nutrition, 2008: 36 psov, šesť zdrojov škrobu, stráviteľnosť škrobu vo všetkých diétach nad 98 %. Kukurica a cirok mali celkovú stráviteľnosť nižšiu ako ryža a maniok, ale vyššiu ako hrach a šošovica. Kukurica, ryža a maniok zvýšili hladinu glukózy a inzulínu po jedle skôr ako strukoviny.
 [^tufts]: C. R. Heinze, veterinárna nutričná špecialistka, Tufts Petfoodology, 2023. Škrob z mletej kukurice a kukuričnej múky je podľa nej v štúdiách stráviteľný na 90–99 %.
@@ -78,7 +79,7 @@ odkaz: granule-na-mieru.html
 
 Kukuričný glutén (niekedy aj „kukuričný lepok“) vzniká pri výrobe kukuričného škrobu. Nie je to lepok z pšenice a s celiakiou nesúvisí. Lyzín a tryptofán si pes nevie vytvoriť sám. Musí ich dostať v krmive.
 
-V jednej štúdii mali psy krmivo, v ktorom časť bielkovín pochádzala z kukuričného gluténu a časť z kuracieho mäsa. Čím viac gluténu krmivo obsahovalo, tým viac svalov psy stratili. Najviac to platilo pri krmive s málo bielkovinami.[^svaly] Podľa novšej štúdie pes kukuričný glutén dobre strávi. Lyzínu v ňom však nie je dosť pre psa v žiadnom veku.[^lyzin]
+V štúdii z roku 2003 mali psy krmivo, v ktorom časť bielkovín pochádzala z kukuričného gluténu a časť z kuracieho mäsa. Čím viac gluténu krmivo obsahovalo, tým viac svalov psy stratili. Najviac to platilo pri krmive s málo bielkovinami.[^svaly] Podľa novšej štúdie z roku 2023 sa kukuričný glutén dobre trávi. Lyzínu v ňom však nie je dosť pre psa v žiadnom veku.[^lyzin]
 
 ==Vysoké percento bielkovín na obale preto ešte nič nehovorí o ich kvalite.== Ak je kukuričný glutén v zložení vysoko a mäso nízko, časť bielkovín je rastlinná. Výrobca môže chýbajúce aminokyseliny doplniť, napríklad čistým lyzínom. Z obalu to však nevyčítaš.
 
@@ -87,7 +88,7 @@ V jednej štúdii mali psy krmivo, v ktorom časť bielkovín pochádzala z kuku
 
 ## Sú psy často alergické na kukuricu?
 
-**Nie. Na kukuricu reagujú len 4 % psov s alergiou na krmivo.** Oveľa častejšie psom vadí hovädzie, mliečne výrobky a kuracie.[^alergeny]
+**Nie. Na kukuricu reagujú len 4 % psov s alergiou na krmivo.** Oveľa častejšie sú psy alergické na hovädzie a kuracie mäso a mliečne výrobky.[^alergeny]
 
 ::: graf
 nazov: Na čo reagovali psy s alergiou na krmivo
@@ -108,9 +109,9 @@ Ryby | 2
 Ryža | 2
 :::
 
-^ Jeden pes môže reagovať na viac surovín, preto je súčet vyšší ako 100 %.
+^ Jeden pes môže reagovať na viacero surovín, preto je súčet vyšší ako 100 %.
 
-Kukurica patrí spolu s vajcami medzi menej časté spúšťače. Poradie čiastočne odráža, čo psy najčastejšie jedli. Alergia totiž vzniká na to, čo pes je roky. ==Kukurica teda nie je bezpečná pre každého psa. Ako alergén je však oveľa zriedkavejšia ako mäso.==
+Kukurica patrí spolu s vajcami medzi menej časté spúšťače. Poradie čiastočne odráža, čo psy najčastejšie jedli. Alergia totiž vzniká na to, čo pes dostáva roky. ==Kukurica teda nie je bezpečná pre každého psa. Ako alergén je však oveľa zriedkavejšia ako mäso.==
 
 Ak psa trápi svrbenie alebo má často problémy s trávením, samotné vyradenie kukurice väčšinou nepomôže.[^zriedka] S istotou príčinu zistí len eliminačná diéta pod dohľadom veterinára. Vo veterinárnej praxi je to jediný spoľahlivý spôsob, ako alergiu na krmivo potvrdiť.
 
@@ -121,7 +122,7 @@ Ak psa trápi svrbenie alebo má často problémy s trávením, samotné vyraden
 
 **Plesnivá kukurica môže obsahovať aflatoxín. Je to jed z plesne, ktorý môže psa vážne poškodiť, ba aj zabiť.** Pleseň, ktorá ho tvorí, rastie na kukurici a iných obilninách, najmä v teple a vlhku.
 
-V USA v rokoch 2020 a 2021 zomrelo po krmive s kontaminovanou kukuricou viac ako 110 zvierat. Ďalších viac ako 210 ochorelo.[^fda] V EÚ má aflatoxín v krmivách stanovený najvyšší povolený obsah.[^limit]
+V USA v rokoch 2020 a 2021 zomrelo po krmive s kontaminovanou kukuricou viac ako 110 zvierat. Ďalších viac ako 210 ochorelo.[^fda] V EÚ je pre aflatoxín v krmivách stanovený najvyšší povolený obsah.[^limit]
 
 Príznaky otravy aflatoxínom sú malátnosť, nechuť do jedla, zvracanie, hnačka a žltačka (žlté oči, ďasná alebo koža). Pečeň môže byť poškodená aj bez viditeľných príznakov. ==Ak pes po novom balení granúl prestane jesť, zvracia alebo mu zožltnú ďasná, choď hneď k veterinárovi.== Balenie si odlož aj s číslom šarže.
 
@@ -143,17 +144,17 @@ Riziko nie je v kukurici samotnej, ale v kvalite zrna a v tom, ako ho výrobca k
 | Kukuričné otruby, vláknina | obal zrna | nerozpustná vláknina, pevnejšia stolica | v malom množstve bez problémov |
 | Kukuričný olej | tuk z klíčkov | energia, kyselina linolová | bez zásadných obáv |
 
-Kukurica môže byť v zložení aj v 2 alebo 3 formách naraz, napríklad ako kukurica, glutén a škrob. Každá z nich môže stáť za mäsom, no spolu ho môžu prevážiť. ==Spočítaj preto všetky kukuričné zložky dohromady.==
+Kukurica môže byť v zložení aj v 2 alebo 3 formách naraz, napríklad ako kukurica, glutén a škrob. Každá z nich môže byť v zozname až za mäsom, no spolu ho môžu prevážiť. ==Spočítaj preto všetky kukuričné zložky dohromady.==
 
 V našich granulách kukurica nie je. Škrob v nich pochádza podľa receptúry z ryže, zemiakových vločiek, tekvice alebo batátov. Na prvom mieste je vždy mäso.
 
-![Ruka s perom podčiarkuje na zadnej strane balenia granúl všetky kukuričné zložky v zozname zloženia, prvé tri zložky sú zakrúžkované](placeholder "Spočítaj všetky kukuričné zložky a pozri sa, čo je na prvom mieste.")
+![Majiteľka v kuchyni drží balenie granúl a pozorne číta zložení na zadnej strane, pes sedí pri jej nohách](placeholder "Spočítaj všetky kukuričné zložky a pozri sa, čo je na prvom mieste.")
 
 ## Ako posúdiš kukuricu v granulách svojho psa: 5 krokov
 
 **Stačí 5 krokov: pozri poradie, formy kukurice, zdroj bielkovín, skladovanie a to, ako sa psovi darí.**
 
-1. **Pozri prvé tri zložky.** Ak je prvé mäso a kukurica až za ním, kukurica dodáva hlavne energiu. Ak je kukurica prvá, tvorí väčšinu granúl.
+1. **Pozri prvé tri zložky.** Ak je prvé mäso a kukurica až za ním, kukurica dodáva hlavne energiu. Ak je kukurica prvá, je jej v granulách najviac.
 2. **Spočítaj všetky kukuričné zložky.** Kukurica, kukuričná múka, glutén aj škrob sú jedna plodina, aj keď sú v zozname na rôznych miestach.
 3. **Zisti, odkiaľ sú bielkoviny.** Ak je kukuričný glutén v zozname vysoko, časť bielkovín je rastlinná a má menej lyzínu a tryptofánu.
 4. **Skladuj granule v suchu a v uzavretom balení.** V teple a vlhku rastú plesne. Granule, ktoré páchnu plesňou, vyhoď.
@@ -167,7 +168,7 @@ V našich granulách kukurica nie je. Škrob v nich pochádza podľa receptúry 
 
 **Prečo vidím v stolici psa celé kukuričné zrná?** Celé zrná sladkej kukurice môžu prejsť črevom nestrávené, najmä ak ich pes nerozhryzie. V granulách je kukurica pomletá a uvarená, preto sa trávi oveľa lepšie.
 
-**Je kukuričný glutén to isté ako pšeničný lepok?** Nie, ide o inú bielkovinu. Podľa Tufts Petfoodology (2023) by s kukuricou nemali mať problém ani psy z plemien citlivých na lepok.
+**Je kukuričný glutén to isté ako pšeničný lepok?** Nie, ide o inú bielkovinu. Podľa špecialistov z Tuftsovej univerzity by s kukuricou nemali mať problém ani psy z plemien citlivých na lepok.
 
 **Priberie pes z kukurice v granulách?** Kukurica sama nadváhu nespôsobuje, spôsobuje ju priveľa energie. Granule s vysokým podielom škrobu majú veľa energie, preto dávku odvažuj podľa potreby psa, nie podľa odmerky.
 
@@ -177,6 +178,6 @@ V našich granulách kukurica nie je. Škrob v nich pochádza podľa receptúry 
 
 - Kukurica v granulách nie je jed. Uvarenú kukuricu pes dobre strávi. Škrob z nej strávi z viac ako 98 %.
 - Problém je, keď kukurica a kukuričný glutén nahrádzajú mäso. Glutén má málo lyzínu a tryptofánu.
-- Alergia na kukuricu je zriedkavá, týka sa asi 4 % psov s alergiou na krmivo. Častejšie psom vadí hovädzie, mliečne výrobky a kuracie.
+- Alergia na kukuricu je zriedkavá, týka sa asi 4 % psov s alergiou na krmivo. Častejšie sú psy alergické na hovädzie a kuracie mäso a mliečne výrobky.
 - Najväčšie riziko je aflatoxín z plesnivého zrna. Chráni pred ním kontrola u výrobcu a suché skladovanie doma.
 - Ďalší krok: vezmi balenie granúl svojho psa, pozri prvé tri zložky a spočítaj všetky kukuričné suroviny.
