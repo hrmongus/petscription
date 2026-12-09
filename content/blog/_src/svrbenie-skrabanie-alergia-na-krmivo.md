@@ -9,7 +9,7 @@ description: "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie.
 author: marcela-glezgova
 hero: img/blog/svrbenie-skrabanie-alergia-na-krmivo/hero.webp
 hero_alt: "Westík leží v obývačke na koberci pri gauči a olizuje si prednú labku. Biela srsť na labke je od slín sfarbená do hrdzavohneda."
-hero_caption: "Krmivo môže spôsobiť, že si pes olizuje labky a škrabe sa. Častejšie to však spôsobujú blchy alebo alergia na peľ a roztoče. Ilustrácia vygenerovaná AI."
+hero_caption: "Krmivo môže spôsobiť, že si pes olizuje labky a škriabe sa. Častejšie to však spôsobujú blchy alebo alergia na peľ a roztoče. Ilustrácia vygenerovaná AI."
 published: 2026-11-18
 updated: 2026-12-09
 tldr: >
@@ -21,8 +21,9 @@ key_points:
   - "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie."
   - "Psy sú najčastejšie alergické na hovädzie a kuracie mäso, mliečne výrobky a pšenicu."
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
-  - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
+  - "Najčastejší omyl: veriť testu zo srsti. V štúdii vyšla „alergia“ aj pri vzorke umelej kožušiny."
 changelog:
+  - "2026-12-09: Záverečná kontrola: bez opakovaní, jasnejší kľúčový bod o teste zo srsti, jednotné „sú alergické“"
   - "2026-12-09: Prirodzenejšia odpoveď v otázke, ako rýchlo sa svrbenie zlepší"
   - "2026-12-09: Jasnejšie vety o granulách s jedným druhom mäsa a o veterinárnej diéte"
   - "2026-12-09: „Psy sú najčastejšie alergické na…“ namiesto „Psom najčastejšie vadí…“"
@@ -131,7 +132,7 @@ Ryža | 2
 
 ^ Jeden pes môže reagovať na viacero surovín, preto je súčet vyšší ako 100 %.
 
-Neznamená to, že hovädzie je samo osebe horšie. Psy ho jednoducho dlho a často jedia a alergia vzniká na to, čo pes už pozná. Jahňacie bolo kedysi „nové“ mäso. Dnes vadí 5 % alergických psov.
+Neznamená to, že hovädzie je samo osebe horšie. Psy ho jednoducho dlho a často jedia a alergia vzniká na to, čo pes už pozná. Jahňacie bolo kedysi „nové“ mäso. Dnes je naň alergických 5 % psov s alergiou na krmivo.
 
 ==Pri alergickom psovi preto nerozhoduje, koľko druhov mäsa je v krmive, ale ktoré to sú.== Na otázku, na čo je konkrétny pes alergický, veterinár neodpovie podľa tabuľky. Spoľahlivú odpoveď dá až eliminačná diéta u veterinára.
 
@@ -168,17 +169,15 @@ Testy zo srsti a slín, ktoré si môžeš objednať domov, dopadli ešte horši
 
 ## Pomôžu granule s jedným druhom mäsa?
 
-**Pri potvrdenej alergii áno, ak neobsahujú mäso, ktoré psovi vadí. Na zistenie alergie však nestačia.** Na diagnózu sa používa špeciálna veterinárna diéta, ktorá trvá aspoň 8 týždňov.[^dlzka] Pri nej má veterinár istotu, že pes nedostáva nič iné. Granule s jedným druhom mäsa majú zmysel až potom, keď vieš, čo psovi vadí.
+**Pri potvrdenej alergii áno, ak neobsahujú mäso, ktoré psovi vadí. Na zistenie alergie však nestačia.** Na diagnózu sa používa špeciálna veterinárna diéta, ktorá trvá aspoň 8 týždňov.[^dlzka] Pri nej má veterinár istotu, že pes nedostáva nič iné.
 
 Granule s jedným druhom mäsa majú zmysel, keď:
 
 - veterinár alergiu potvrdil a vieš, ktoré mäso psovi nesedí,
 - pes má po krmive s viacerými druhmi mäsa opakovane mäkšiu stolicu,
-- po diéte hľadáš bežné krmivo bez mäsa, na ktoré pes reaguje.
+- po diéte hľadáš bežné krmivo, v ktorom nie je mäso, na ktoré pes reaguje.
 
-Jeden druh mäsa ešte neznamená, že v granulách nie je nič iné zo zvierat. Aj granule s jedným druhom mäsa môžu obsahovať tuk alebo kolagén z iného zvieraťa. ==Pri potvrdenej alergii preto ukáž veterinárovi celé zloženie, nielen názov na balení.==
-
-Pri výbere granúl s jedným druhom mäsa sa pozri, ktoré mäso to je. Ak je pes alergický na hovädzie, musíš mu vybrať granule s iným mäsom, ktoré pes ešte nejedol. Skontroluj aj ostatné živočíšne suroviny v zložení, napríklad tuk či kolagén.
+Pri výbere sa pozri, ktoré mäso to je. Ak je pes alergický na hovädzie, vyber granule s iným mäsom, ktoré ešte nejedol. Jeden druh mäsa však ešte neznamená, že v granulách nie je nič iné zo zvierat, napríklad tuk alebo kolagén. ==Pri potvrdenej alergii preto ukáž veterinárovi celé zloženie, nielen názov na balení.==
 
 
 ## Časté otázky
@@ -191,7 +190,7 @@ Pri výbere granúl s jedným druhom mäsa sa pozri, ktoré mäso to je. Ak je p
 
 **Môžem počas diéty dávať maškrty?** Len tie, ktoré schváli veterinár a ktoré majú rovnakú bielkovinu ako diéta. Jedna bežná maškrta môže pokaziť týždne snahy.
 
-**Pomôžu pri svrbení granule bez obilia?** Samy osebe nie. Pšenica vadí 13 % alergických psov, hovädzie 34 %. Rozhoduje konkrétna surovina, nie to, či je v krmive obilie.
+**Pomôžu pri svrbení granule bez obilia?** Samy osebe nie. Na pšenicu je alergických 13 % psov s alergiou na krmivo, na hovädzie 34 %. Rozhoduje konkrétna surovina, nie to, či je v krmive obilie.
 
 ## Zhrnutie
 
