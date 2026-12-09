@@ -24,6 +24,7 @@ key_points:
   - "„Pravidlo 15 minút“ je praktický tip, nie veterinárna norma."
   - "Najčastejšia chyba: po odmietnutej miske dať psovi niečo lepšie. Tak sa naučí granule odmietať."
 changelog:
+  - "2026-12-09: Prirodzenejší popis príznakov bolesti zubov a ďasien"
   - "2026-12-09: Hlavná fotka, ovoniavanie granúl, prehliadka zubov a váženie dávky (ilustrácie vygenerované AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
@@ -145,7 +146,7 @@ Chuť do jedla môžu psovi vziať choroby zubov a ďasien, bolesť, infekcia s 
 - neje a zároveň zvracia alebo má hnačku,
 - odmieta aj vodu,
 - je nezvyčajne unavený, chudne alebo má žltkasté sliznice,
-- slintá, má červené alebo krvácajúce ďasná, chytá sa za papuľu alebo mu granule vypadávajú z papule,
+- slintá, má červené alebo krvácajúce ďasná, šúcha si papuľu labkou alebo mu pri žutí padajú granule z papule, lebo ho bolia zuby alebo ďasná,
 - pred chvíľou dostal nový liek.
 
 Pes, ktorý granule vezme do papule a hneď ich pustí, často nie je vyberavý. Môžu ho bolieť zuby. Choroby zubov a ďasien sú u psov časté a veterinár ich pri prehliadke ľahko odhalí. Takého psa nevychovávaj, ale objednaj ho na prehliadku.
