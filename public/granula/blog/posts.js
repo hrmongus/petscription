@@ -2721,7 +2721,7 @@ window.GRANULA_POSTS = {
      "details": [
       "hero: Pes v kuchyni pri miske s granulami, na linke vedľa leží klas kukurice a miska kukuričnej krupice",
       "obrázok: Na stole vedľa seba celý klas kukurice, kukuričné zrná, kukuričná múka a hrsť granúl",
-      "obrázok: Majiteľka v kuchyni drží balenie granúl a pozorne číta zložení na zadnej strane, pes sedí pri jej nohách"
+      "obrázok: Majiteľka v kuchyni drží balenie granúl a pozorne číta zloženie na zadnej strane, pes sedí pri jej nohách"
      ]
     },
     {

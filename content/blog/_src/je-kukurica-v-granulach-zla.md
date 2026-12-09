@@ -148,7 +148,7 @@ Kukurica môže byť v zložení aj v 2 alebo 3 formách naraz, napríklad ako k
 
 V našich granulách kukurica nie je. Škrob v nich pochádza podľa receptúry z ryže, zemiakových vločiek, tekvice alebo batátov. Na prvom mieste je vždy mäso.
 
-![Majiteľka v kuchyni drží balenie granúl a pozorne číta zložení na zadnej strane, pes sedí pri jej nohách](placeholder "Spočítaj všetky kukuričné zložky a pozri sa, čo je na prvom mieste.")
+![Majiteľka v kuchyni drží balenie granúl a pozorne číta zloženie na zadnej strane, pes sedí pri jej nohách](placeholder "Spočítaj všetky kukuričné zložky a pozri sa, čo je na prvom mieste.")
 
 ## Ako posúdiš kukuricu v granulách svojho psa: 5 krokov
 
