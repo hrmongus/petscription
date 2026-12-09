@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-08 07:31",
+ "built": "2026-12-09 09:14",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5357,12 +5357,12 @@ window.GRANULA_POSTS = {
    "wanted": "draft",
    "example": false,
    "published": "2026-11-18",
-   "updated": "2026-11-24",
+   "updated": "2026-12-09",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "placeholder",
-   "words": 1546,
+   "words": 1568,
    "description": "Zdravý pes nové granule často odmieta zo strachu z neznámeho jedla. V štúdii to prešlo do 8–9 dní. Ak neje viac ako 24 hodín, patrí k veterinárovi.",
    "id": "F3",
    "category": "Problémy",
@@ -5430,9 +5430,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm",
       "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)",
-      "2026-11-24: „čulý“ nahradené prirodzenejšími slovami (správa sa normálne, aktívny)",
-      "2026-11-20: Autorka MVDr. Marcela Glezgová"
+      "2026-11-24: „čulý“ nahradené prirodzenejšími slovami (správa sa normálne, aktívny)"
      ]
     },
     {
@@ -5539,7 +5539,7 @@ window.GRANULA_POSTS = {
     {
      "id": "chart",
      "level": "warn",
-     "ok": false,
+     "ok": true,
      "msg": "Aspoň 1 graf (blok ::: graf), keď článok porovnáva čísla",
      "details": []
     },
@@ -5558,7 +5558,6 @@ window.GRANULA_POSTS = {
      "details": [
       "hero: Dospelý pes strednej veľkosti stojí nad plnou miskou nových granúl, ovoniava ich, ale neje; v pozadí kuchyňa, prirodzené denné svetlo",
       "obrázok: Pes opatrne ovoniava jednu granulu na dlani majiteľa, telo trochu vzadu, uši nastražené; detailný záber",
-      "obrázok: Otvorené balenie granúl zrolované a zopnuté štipcom, uložené v suchej špajzi mimo slnka; vedľa čistá prázdna miska",
       "obrázok: Veterinárka pri prehliadke pozerá psovi do papule na zuby a ďasná, pes sedí na vyšetrovacom stole",
       "obrázok: Majiteľ odváži dennú dávku granúl na kuchynskej váhe, vedľa stojí miska a malá kôpka maškŕt odložená bokom"
      ]
@@ -5637,7 +5636,7 @@ window.GRANULA_POSTS = {
      "id": "sources",
      "level": "error",
      "ok": true,
-     "msg": "Aspoň 3 zdroje s URL (má 6)",
+     "msg": "Aspoň 3 zdroje s URL (má 7)",
      "details": []
     },
     {
@@ -5650,7 +5649,7 @@ window.GRANULA_POSTS = {
     {
      "id": "first-third",
      "level": "info",
-     "ok": false,
+     "ok": true,
      "msg": "Kľúčové fakty (čísla) sú v prvej tretine textu",
      "details": []
     },
@@ -5658,7 +5657,7 @@ window.GRANULA_POSTS = {
      "id": "atomic",
      "level": "info",
      "ok": true,
-     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 18)",
+     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 20)",
      "details": []
     },
     {
@@ -5700,7 +5699,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1546 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1568 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -5715,7 +5714,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Čo je neofóbia voči krmivu u psa?",
      "kind": "definition",
-     "words": 54,
+     "words": 53,
      "numbers": 0,
      "question": true,
      "firstBold": true,
@@ -5728,8 +5727,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Prečo pes odmieta nové granule, aj keď je zdravý?",
      "kind": "main",
-     "words": 136,
-     "numbers": 2,
+     "words": 139,
+     "numbers": 3,
      "question": true,
      "firstBold": true,
      "table": false,
@@ -5741,33 +5740,33 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako maškrty a jedlo zo stola naučia psa byť vyberavý?",
      "kind": "main",
-     "words": 190,
+     "words": 194,
      "numbers": 1,
      "question": true,
      "firstBold": true,
      "table": false,
      "steps": false,
      "images": 0,
-     "charts": 0,
+     "charts": 1,
      "offers": 1
     },
     {
      "title": "Záleží na vôni a čerstvosti granúl?",
      "kind": "main",
-     "words": 152,
+     "words": 168,
      "numbers": 0,
      "question": true,
      "firstBold": true,
      "table": false,
      "steps": false,
-     "images": 1,
+     "images": 0,
      "charts": 0,
      "offers": 0
     },
     {
      "title": "Kedy je nechuť do jedla zdravotný problém?",
      "kind": "main",
-     "words": 217,
+     "words": 215,
      "numbers": 3,
      "question": true,
      "firstBold": true,
@@ -5806,8 +5805,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako naučiť psa jesť nové granule: 7 krokov",
      "kind": "main",
-     "words": 184,
-     "numbers": 5,
+     "words": 186,
+     "numbers": 7,
      "question": false,
      "firstBold": true,
      "table": false,
@@ -5833,7 +5832,7 @@ window.GRANULA_POSTS = {
      "title": "Zhrnutie",
      "kind": "summary",
      "words": 87,
-     "numbers": 5,
+     "numbers": 7,
      "question": false,
      "firstBold": false,
      "table": false,

@@ -11,7 +11,7 @@ hero: placeholder
 hero_alt: "Dospelý pes strednej veľkosti stojí nad plnou miskou nových granúl, ovoniava ich, ale neje; v pozadí kuchyňa, prirodzené denné svetlo"
 hero_caption: "Zdravý pes pri novom krmive často najprv len ovoniava a váha. Najmä v prvý deň je to bežné."
 published: 2026-11-18
-updated: 2026-11-24
+updated: 2026-12-09
 tldr: >
   Zdravý pes nové granule najčastejšie odmieta, lebo je opatrný voči neznámemu jedlu.
   Odborne sa to volá neofóbia. Druhou častou príčinou sú maškrty, ktoré ho naučili čakať
@@ -24,6 +24,7 @@ key_points:
   - "„Pravidlo 15 minút“ je praktický tip, nie veterinárna norma."
   - "Najčastejšia chyba: po odmietnutej miske dať psovi niečo lepšie. Tak sa naučí granule odmietať."
 changelog:
+  - "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-24: „čulý“ nahradené prirodzenejšími slovami (správa sa normálne, aktívny)"
   - "2026-11-20: Autorka MVDr. Marcela Glezgová"
@@ -36,6 +37,7 @@ sources:
   - "Pet Food Palatability Evaluation: A Review of Standard Assay Techniques – Aldrich a Koppel, Animals, 2015 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4494336/"
   - "How Do I Get My Picky Pet to Eat? – Petfoodology, Cummings School of Veterinary Medicine, Tufts University, 2017 | https://sites.tufts.edu/petfoodology/2017/03/16/how-do-i-get-my-picky-pet-to-eat/"
   - "My Dog Won't Eat: Feeding Picky Eaters – Canadian Academy of Veterinary Nutrition pre VCA Animal Hospitals, 2025 | https://vcahospitals.com/know-your-pet/feeding-canine-picky-eaters"
+  - "Modern Palatant Strategies in Dry and Wet Pet Food: Formulation Technologies, Patent Innovations, and Market Evolution – Foods, 2025 | https://pmc.ncbi.nlm.nih.gov/articles/PMC12386075/"
   - "My dog isn't eating properly – PDSA (texty píšu veterinári a veterinárne sestry), 2018 | https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/symptoms/my-dog-isn-t-eating-properly"
 cta_title: "Vyberavému psovi pomôže presná dávka"
 cta_text: "Dennú dávku granúl spočítame na gramy podľa hmotnosti, veku, plemena, aktivity, kastrácie a postavy tvojho psa. Ľahšie potom odpočítaš maškrty a pes príde k miske hladný."
@@ -44,7 +46,7 @@ cta_button: "Spočítaj dávku pre svojho psa"
 
 ## Čo je neofóbia voči krmivu u psa?
 
-**Neofóbia voči krmivu je prirodzená opatrnosť, pre ktorú pes váha pri neznámom jedle.** Je to ochrana pred otravou. Viac ju majú dospelé psy. Šteňatá skúmajú všetko okolo seba, a preto nové jedlo skôr vyskúšajú.[^watson]
+**Neofóbia voči krmivu je prirodzená opatrnosť, pre ktorú pes pri neznámom jedle váha.** Chráni psa pred otravou. Častejšia je u dospelých psov. Šteňatá skúmajú všetko okolo seba, a preto nové jedlo skôr vyskúšajú.[^watson]
 
 ==Neofóbia nie je vyberavosť. Pes s neofóbiou nové granule po pár dňoch prijme. Vyberavý pes čaká, či nedostane niečo lepšie.==
 
@@ -54,7 +56,7 @@ cta_button: "Spočítaj dávku pre svojho psa"
 
 ## Prečo pes odmieta nové granule, aj keď je zdravý?
 
-**Najčastejšie preto, že granule nepozná. Táto nedôvera po niekoľkých dňoch sama prejde.** V jednej štúdii psy v prvý deň nového krmiva jedli pomalšie, viac sa rozptyľovali a viac váhali. ==Na 8. a 9. deň už rozdiely neboli.==[^callon]
+**Najčastejšie preto, že granule nepozná. Táto nedôvera po niekoľkých dňoch sama prejde.** V kanadskej štúdii z roku 2017 psy v prvý deň nového krmiva jedli pomalšie, viac sa rozptyľovali a viac váhali. ==Na 8. a 9. deň už rozdiely neboli.==[^callon]
 
 Čo z toho vyplýva pre teba:
 
@@ -73,16 +75,29 @@ Strach z neznámeho jedla sa týka hlavne prvých dní. Ak pes nové granule odm
 
 Ak chceš granule ochutiť, pridaj doplnok skôr, ako ich pes stihne odmietnuť. Doplnok až po odmietnutí je preňho odmena za odmietnutie.[^tufts] ==Maškrty a všetko okrem hlavného krmiva majú tvoriť najviac 10 % dennej energie.==
 
+::: graf
+nazov: Koľko kalórií z maškŕt smie pes dostať za deň (10 % dennej energie)
+jednotka: kcal
+os: Hmotnosť psa
+zdroj: Výpočet 10 % z dennej energie kastrovaného dospelého psa (1,6 × pokojová potreba 70 × hmotnosť^0,75, WSAVA/AAHA); hranica 10 % podľa Tufts Petfoodology a VCA
+zvyraznit: 20 kg
+popis: Orientačné čísla. Pri aktívnom alebo nekastrovanom psovi sú vyššie, pri psovi, ktorý je väčšinou doma, nižšie.
+5 kg | 37
+10 kg | 63
+20 kg | 106
+30 kg | 144
+:::
+
 Pes, ktorý cez deň dostane pár pamlskov, kúsky rožka a zvyšky z obeda, je večer jednoducho sýty. Odmietnutá miska potom nie je vyberavosť, ale prekrmovanie. Časté zmeny krmiva a ľudské jedlo môžu psovi navyše rozhodiť trávenie.[^pdsa]
 
 Podľa čoho spoznáš naučenú vyberavosť:
 
 - pes je zdravý, aktívny a drží si váhu,
 - granule odmieta, ale maškrty a jedlo zo stola zje vždy,
-- je, keď pri ňom stojíš, prehováraš ho alebo ho kŕmiš z ruky,
+- zje granule, len keď pri ňom stojíš, prehováraš ho alebo ho kŕmiš z ruky,
 - problém trvá týždne, nielen prvé dni po zmene krmiva.
 
-Veterinári preto pri zdravom vyberavom psovi riešia najprv maškrty a režim, nie krmivo. Riešenie je totiž skôr na ľuďoch v domácnosti ako na psovi. Dohodnite sa, kto a koľko maškŕt dáva, a odpočítajte ich z dennej dávky.
+Veterinári preto pri zdravom vyberavom psovi riešia najprv maškrty a režim, nie krmivo. Riešenie je totiž skôr na ľuďoch v domácnosti ako na psovi. Dohodni sa s rodinou, kto a koľko maškŕt dáva, a odpočítaj ich z dennej dávky.
 
 [^tufts]: Petfoodology, Tufts University (Linder, 2017). Hranicu 10 % uvádza aj Kanadská akadémia veterinárnej výživy (VCA, 2025).
 [^pdsa]: PDSA, 2018.
@@ -98,7 +113,7 @@ odkaz: granule-na-mieru.html
 
 **Áno. Pes sa pri jedle riadi hlavne vôňou, takže zvetrané granule môže odmietnuť aj pes, ktorý nie je vyberavý.** Psy si v pokusoch vedeli vybrať obľúbené krmivo ešte predtým, ako ho ochutnali.[^vona]
 
-Psovi chutí krmivo aj podľa toho, čo jedol predtým.[^aldrich] Pes, ktorý roky jedol granule s výraznou vôňou, môže nové granule spočiatku brať ako menej lákavé. Výživovo pritom môžu byť v poriadku.
+Psovi chutí krmivo aj podľa toho, čo jedol predtým.[^aldrich] Niektoré granule majú vôňu zosilnenú látkami, ktoré sa nanášajú na povrch.[^palatanty] Naše granule sú bez umelých aróm. Psovi, ktorý roky jedol výrazne voňavé krmivo, môžu preto spočiatku pripadať menej lákavé. Väčšina psov si však po pár dňoch zvykne.
 
 Čo môžeš urobiť:
 
@@ -107,17 +122,17 @@ Psovi chutí krmivo aj podľa toho, čo jedol predtým.[^aldrich] Pes, ktorý ro
 - **Umy misku.** Ak pes krmivo odmieta, ponúkni ho v čistej alebo novej miske, aby necítil zvyšky starého jedla.[^miska]
 - **Nemeň krmivo každý týždeň.** Pes, ktorý zistí, že po odmietnutí príde iné balenie, sa nenaučí jesť žiadne.
 
-![Otvorené balenie granúl zrolované a zopnuté štipcom, uložené v suchej špajzi mimo slnka; vedľa čistá prázdna miska](placeholder "Uzavreté balenie v chlade a suchu udrží vôňu, podľa ktorej sa pes rozhoduje.")
 
 ==Vôňa vysvetľuje prvú reakciu psa, nie dlhé odmietanie.== Ak pes neje ani čerstvé granule po týždni, príčina je inde.
 
 [^vona]: Watson a kol., Animals, 2023: vôňa je u psov pravdepodobne hlavné, podľa čoho sa rozhodujú, či im krmivo chutí.
 [^aldrich]: Aldrich a Koppel, Animals, 2015 (prehľad testov chuťovosti). Ako kontrolu, ktorá by mala psom chutiť menej, uvádzajú krmivo bez tuku. Ukazuje to, aký dôležitý je pre chuť tuk.
 [^miska]: Petfoodology, Tufts University, 2017.
+[^palatanty]: Prehľadová štúdia v časopise Foods, 2025: látky na zlepšenie chuti a vône (palatanty) sa v tekutej alebo práškovej forme nanášajú na povrch granúl po ich výrobe.
 
 ## Kedy je nechuť do jedla zdravotný problém?
 
-**Keď pes neje nič viac ako 24 hodín alebo keď sa pridajú ďalšie príznaky.** Takého psa treba čo najskôr ukázať veterinárovi. Poradiť sa oplatí pri každej zmene v tom, ako pes žerie.[^pdsa24]
+**Keď pes neje nič viac ako 24 hodín alebo keď sa pridajú ďalšie príznaky.** Takého psa treba čo najskôr ukázať veterinárovi. Poradiť sa oplatí pri každej zmene chuti do jedla.[^pdsa24]
 
 Zdravý pes môže občas vynechať jedno jedlo. ==Ak však jedlo odmieta opakovane, nechaj ho vyšetriť.== Pri vyberavom psovi treba ako prvé vylúčiť zdravotnú príčinu.[^vca]
 
@@ -179,7 +194,7 @@ Prečo tip aj tak funguje:
 **Pes si na nové granule zvykne najrýchlejšie, keď ich dostáva postupne, v pevnom režime a bez náhrady za odmietnutú misku.** Postup je pre zdravého dospelého psa, pri ktorom si vylúčil zdravotnú príčinu.
 
 1. **Vylúč zdravotnú príčinu.** Ak pes neje nič viac ako 24 hodín, zvracia, má hnačku alebo je apatický, choď najprv k veterinárovi.
-2. **Primiešavaj nové granule postupne.** Začni malým podielom v starom krmive a počas niekoľkých dní ho zvyšuj. Pes potrebuje pár dní, aby si na nové jedlo zvykol.
+2. **Primiešavaj nové granule postupne.** Začni malým podielom v starom krmive a zvyšuj ho počas 2–3 týždňov. Presný plán nájdeš v článku [Ako prejsť na nové granule bez hnačky](/blog/ako-spravne-prejst-na-nove-granule/).
 3. **Kŕm v pevnom čase.** Jedlo dávaj 2-krát denne v rovnakom čase, v tichej miestnosti, kde psa nikto neruší.[^ticho]
 4. **Zdvihni misku po krátkom čase.** Po 15–20 minútach odnes, čo pes nezjedol. Ďalšie jedlo ponúkni až pri najbližšom kŕmení.
 5. **Nedávaj náhradu za odmietnutie.** Po odmietnutej miske žiadne mäso, syr ani maškrta. Ak chceš granule ochutiť, pridaj doplnok vopred.
@@ -205,4 +220,4 @@ Prečo tip aj tak funguje:
 - Zdravý pes nové granule najčastejšie odmieta pre strach z neznámeho jedla, ktorý v štúdii prešiel do 8.–9. dňa. Alebo preto, že ho maškrty naučili byť vyberavý.
 - Zdravému psovi pomôže trpezlivosť a pevný režim. Ak neje viac ako 24 hodín, zvracia, má hnačku alebo je unavený, patrí k veterinárovi.
 - „Pravidlo 15 minút“ je užitočný tip na rytmus kŕmenia, nie veterinárna norma. Nepoužívaj ho pri šteňati ani chorom psovi.
-- Ďalší krok: odváž dennú dávku, maškrty drž do 10 % energie a nové granule primiešavaj postupne počas niekoľkých dní.
+- Ďalší krok: odváž dennú dávku, maškrty drž do 10 % energie a nové granule primiešavaj postupne počas 2–3 týždňov.
