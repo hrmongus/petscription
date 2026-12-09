@@ -11,7 +11,7 @@ hero: placeholder
 hero_alt: "Pes strednej veľkosti leží na koberci v obývačke a olizuje si prednú labku, medzi prstami je vidieť začervenanú kožu a srsť sfarbenú do hneda od slín"
 hero_caption: "Olizovanie labiek a škrabanie môže spôsobiť krmivo. Častejšie však za ním sú blchy alebo alergia na peľ a roztoče."
 published: 2026-11-18
-updated: 2026-11-24
+updated: 2026-12-09
 tldr: >
   Svrbenie a olizovanie labiek spôsobuje krmivo len zriedka. Medzi psami, ktorých trápi svrbenie,
   má alergiu na krmivo 9–40 %. Častejšie ho spôsobujú blchy alebo alergia na peľ a roztoče.
@@ -23,6 +23,7 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
+  - "2026-12-09: Korektúra podľa kontrolného zoznamu: ponuky podľa dotazníka (alergie), bez menovania našej receptúry pri zložení, štylistika, predstavenie zdrojov"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-20: Autorka MVDr. Marcela Glezgová"
   - "2026-11-18: Jazyková prerábka podľa review: nový titulok, prirodzenejšia slovenčina, kratšie vety, technické detaily do poznámok, jedna ponuka v texte"
@@ -38,7 +39,7 @@ sources:
   - "Hair and saliva analysis fails to accurately identify atopic dogs or differentiate real and fake samples (Bernstein a kol.) – Veterinary Dermatology, 2019 | https://pubmed.ncbi.nlm.nih.gov/30680834/"
   - "Flea Allergy Dermatitis in Dogs and Cats (C. Gentry) – MSD Veterinary Manual, 2026 | https://www.msdvetmanual.com/integumentary-system/fleas-and-flea-allergy-dermatitis/flea-allergy-dermatitis-in-dogs-and-cats"
 cta_title: "Granule pre psa, ktorému nesedí každé mäso"
-cta_text: "Povedz nám o svojom psovi za dve minúty. Odporučíme granule s jedným druhom mäsa a dennú dávku spočítame na gramy."
+cta_text: "Povedz nám o svojom psovi za dve minúty. Odporučíme granule bez suroviny, ktorá mu vadí, a dennú dávku spočítame na gramy."
 cta_button: "Nájdi granule pre svojho psa"
 ---
 
@@ -71,14 +72,14 @@ Alergia na krmivo a atopia sa môžu aj kombinovať. Pes môže reagovať na hov
 
 ::: ponuka
 nadpis: Už vieš, ktoré mäso tvojmu psovi nesedí?
-text: Ukážeme ti granule s iným mäsom a dennú dávku spočítame na gramy.
+text: Povedz nám, na čo je tvoj pes alergický. Vyberieme granule bez tejto suroviny a dennú dávku spočítame na gramy.
 tlacidlo: Nájdi granule pre svojho psa
 odkaz: granule-na-mieru.html
 :::
 
 ## Ako rozlíšiš alergiu na krmivo od atopie a bĺch?
 
-**Podľa kože to s istotou nerozlíšiš, ale napovie ti, kedy a kde pes svrbí.** Takto sa tri najčastejšie príčiny zvyčajne líšia:[^tabulka]
+**Podľa kože to s istotou nerozlíšiš, ale napovie ti, kedy a kde psa svrbí.** Takto sa tri najčastejšie príčiny zvyčajne líšia:[^tabulka]
 
 | | Alergia na krmivo | Atopia (peľ, roztoče) | Reakcia na uhryznutie blchou |
 | --- | --- | --- | --- |
@@ -119,7 +120,7 @@ Ryža | 2
 
 Neznamená to, že hovädzie je samo osebe horšie. Psy ho jednoducho dlho a často jedia a alergia vzniká na to, čo pes už pozná. Jahňacie bolo kedysi „nové“ mäso. Dnes vadí 5 % alergických psov.
 
-==Pri alergickom psovi preto nerozhoduje, koľko druhov mäsa je v krmive, ale ktoré to sú.== Na otázku, na čo je konkrétny pes alergický, preto veterinár neodpovie podľa tabuľky. Spoľahlivú odpoveď dá až eliminačná diéta.
+==Pri alergickom psovi preto nerozhoduje, koľko druhov mäsa je v krmive, ale ktoré to sú.== Na otázku, na čo je konkrétny pes alergický, veterinár neodpovie podľa tabuľky. Spoľahlivú odpoveď dá až eliminačná diéta u veterinára.
 
 [^alergeny]: Mueller, Olivry a Prélaud, BMC Veterinary Research, 2016. Údaje o 297 psoch s potvrdenou alergiou na krmivo: hovädzie 102 psov, mliečne výrobky 51, kuracie 45, pšenica 38. Autori upozorňujú, že poradie môže len odrážať, čo psy najčastejšie jedli.
 
@@ -127,9 +128,9 @@ Neznamená to, že hovädzie je samo osebe horšie. Psy ho jednoducho dlho a ča
 
 **Nie. Testy z krvi, slín ani srsti nevedia spoľahlivo povedať, na čo je pes alergický.** Krvný test často označí za problém aj surovinu, ktorú pes bez ťažkostí znáša. A keď vyjde negatívny, alergiu tiež nevylúči.[^krv]
 
-==Medzinárodné smernice pre alergie psov to hovoria jasne: kožné ani krvné testy sa na zistenie alergie na krmivo nemajú používať.==
+==Medzinárodný výbor pre alergie zvierat (ICADA) to hovorí jasne: kožné ani krvné testy sa na zistenie alergie na krmivo nemajú používať.==
 
-Testy zo srsti a slín, ktoré si môžeš objednať domov, dopadli ešte horšie. V jednej štúdii označili za „alergické“ aj vzorky umelej kožušiny a obyčajného fyziologického roztoku.[^srst] Ak ti niekto ponúka „test intolerancií“ zo srsti, peniaze radšej daj za návštevu veterinára.
+Testy zo srsti a slín, ktoré si môžeš objednať domov, dopadli ešte horšie. V štúdii z roku 2019 označili za „alergické“ aj vzorky umelej kožušiny a obyčajného fyziologického roztoku.[^srst] Ak ti niekto ponúka „test intolerancií“ zo srsti, peniaze radšej daj za návštevu veterinára.
 
 ![Majiteľka drží v ruke obálku so vzorkou psej srsti a pozerá na výsledkový list s dlhým zoznamom potravín, pes sedí vedľa nej](placeholder "Testy zo srsti a slín označili za „alergickú“ aj umelú kožušinu.")
 
@@ -141,7 +142,7 @@ Testy zo srsti a slín, ktoré si môžeš objednať domov, dopadli ešte horši
 **Alergiu na krmivo potvrdí len eliminačná diéta, ktorá trvá aspoň 8 týždňov, a potom návrat k pôvodnému krmivu.** Postup určuje veterinár. Majiteľ sa stará o to, aby pes počas diéty nezjedol nič iné.
 
 1. **Vylúč blchy a infekcie.** Psa ošetri prípravkom proti blchám a nechaj veterinára pozrieť kožu a uši. Infekcie svrbenie zhoršujú a liečia sa zvlášť.
-2. **Zapíš všetko, čo pes je.** Granule, maškrty, zvyšky zo stola. Veterinár podľa toho vyberie bielkovinu, ktorú pes ešte nejedol.
+2. **Zapíš všetko, čo pes zje.** Granule, maškrty, zvyšky zo stola. Veterinár podľa toho vyberie bielkovinu, ktorú pes ešte nejedol.
 3. **Vyber s veterinárom diétu.** Býva to krmivo s mäsom, ktoré pes nepozná (napríklad králik alebo zverina), alebo krmivo so špeciálne upravenou (hydrolyzovanou) bielkovinou.
 4. **Dodržuj diétu aspoň 8 týždňov.** Za 5 týždňov sa ukáže asi 80 % alergických psov, za 8 týždňov viac ako 90 %.[^dlzka] Žiadne maškrty, ochutené lieky ani olizovanie tanierov.
 5. **Nasaď späť pôvodné krmivo a 2 týždne psa sleduj.** Ak sa svrbenie vráti, alergia je potvrdená. Polovici psov sa vráti do 5 dní.[^navrat]
@@ -154,7 +155,7 @@ Testy zo srsti a slín, ktoré si môžeš objednať domov, dopadli ešte horši
 
 ## Pomôžu granule s jedným druhom mäsa?
 
-**Pri potvrdenej alergii áno, ak neobsahujú mäso, ktoré psovi vadí. Na zistenie alergie však nestačia.** Pri diagnostike musí byť istota, že v miske nie je nič iné, a bežné krmivo ju nedá. V štúdiách sa v časti krmív našli aj suroviny, ktoré na obale neboli.[^obal]
+**Pri potvrdenej alergii áno, ak neobsahujú mäso, ktoré psovi vadí. Na zistenie alergie však nestačia.** Pri diagnóze potrebuješ istotu, že pes nedostáva nič iné. Bežné krmivo ju nedá. V štúdiách sa v časti krmív našli aj suroviny, ktoré na obale neboli.[^obal]
 
 Granule s jedným druhom mäsa majú zmysel, keď:
 
@@ -162,7 +163,7 @@ Granule s jedným druhom mäsa majú zmysel, keď:
 - pes má po krmive s viacerými druhmi mäsa opakovane mäkšiu stolicu,
 - po diéte hľadáš bežné krmivo bez mäsa, na ktoré pes reaguje.
 
-Jeden druh mäsa ešte neznamená, že v granulách nie je nič iné zo zvierat. Napríklad naše granule Jahňa s batátmi & čučoriedkami majú okrem jahňacieho mäsa aj bravčový tuk a hovädzí kolagén. ==Pri potvrdenej alergii preto ukáž veterinárovi celé zloženie, nielen názov na balení.==
+Jeden druh mäsa ešte neznamená, že v granulách nie je nič iné zo zvierat. Aj granule s jedným druhom mäsa môžu obsahovať tuk alebo kolagén z iného zvieraťa. ==Pri potvrdenej alergii preto ukáž veterinárovi celé zloženie, nielen názov na balení.==
 
 Psovi alergickému na hovädzie nepomôžu ani granule, ktoré majú len hovädzie.
 
@@ -172,9 +173,9 @@ Psovi alergickému na hovädzie nepomôžu ani granule, ktoré majú len hovädz
 
 **Ako rýchlo sa svrbenie po zmene krmiva zlepší?** Nie za pár dní. Polovici alergických psov sa výrazne uľaví okolo 3. týždňa diéty a celé zlepšenie trvá 5–8 týždňov.
 
-**Môže pes dostať alergiu na krmivo, ktoré jedol roky?** Áno. Alergia vzniká práve na bielkovinu, ktorú pes už pozná, preto sa často týka krmiva, ktoré je dlho.
+**Môže pes dostať alergiu na krmivo, ktoré jedol roky?** Áno. Alergia vzniká práve na bielkovinu, ktorú pes už pozná, preto sa často týka krmiva, ktoré pes dostáva roky.
 
-**Je pes alergický na kuracie mäso alergický aj na slepačie vajcia?** Nie nevyhnutne, ide o iné bielkoviny. Či vajcia znáša, ukáže až skúška po diéte.
+**Ak je pes alergický na kuracie mäso, je alergický aj na slepačie vajcia?** Nie nevyhnutne, ide o iné bielkoviny. Či vajcia znáša, ukáže až skúška po diéte.
 
 **Môžem počas diéty dávať maškrty?** Len tie, ktoré schváli veterinár a ktoré majú rovnakú bielkovinu ako diéta. Jedna bežná maškrta môže pokaziť týždne snahy.
 

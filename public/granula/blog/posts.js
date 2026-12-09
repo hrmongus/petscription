@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 11:45",
+ "built": "2026-12-09 12:08",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5982,7 +5982,7 @@ window.GRANULA_POSTS = {
    "wanted": "draft",
    "example": false,
    "published": "2026-11-18",
-   "updated": "2026-11-24",
+   "updated": "2026-12-09",
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
@@ -6055,9 +6055,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Korektúra podľa kontrolného zoznamu: ponuky podľa dotazníka (alergie), bez menovania našej receptúry pri zložení, štylistika, predstavenie zdrojov",
       "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)",
-      "2026-11-20: Autorka MVDr. Marcela Glezgová",
-      "2026-11-18: Jazyková prerábka podľa review: nový titulok, prirodzenejšia slovenčina, kratšie vety, technické detaily do poznámok, jedna ponuka v texte"
+      "2026-11-20: Autorka MVDr. Marcela Glezgová"
      ]
     },
     {
@@ -6280,7 +6280,7 @@ window.GRANULA_POSTS = {
      "id": "atomic",
      "level": "info",
      "ok": true,
-     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 9)",
+     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 10)",
      "details": []
     },
     {
@@ -6376,7 +6376,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Na aké krmivo sú psy najčastejšie alergické?",
      "kind": "main",
-     "words": 80,
+     "words": 81,
      "numbers": 1,
      "question": true,
      "firstBold": true,
@@ -6389,8 +6389,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Odhalí alergiu na krmivo test z krvi alebo zo srsti?",
      "kind": "main",
-     "words": 96,
-     "numbers": 0,
+     "words": 99,
+     "numbers": 1,
      "question": true,
      "firstBold": true,
      "table": false,
@@ -6415,7 +6415,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Pomôžu granule s jedným druhom mäsa?",
      "kind": "main",
-     "words": 138,
+     "words": 131,
      "numbers": 0,
      "question": true,
      "firstBold": true,
@@ -6428,7 +6428,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Časté otázky",
      "kind": "faq",
-     "words": 132,
+     "words": 135,
      "numbers": 5,
      "question": false,
      "firstBold": true,
