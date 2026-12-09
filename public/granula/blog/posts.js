@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 13:10",
+ "built": "2026-12-09 13:13",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5987,7 +5987,7 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/svrbenie-skrabanie-alergia-na-krmivo/hero.webp",
-   "words": 1101,
+   "words": 1104,
    "description": "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie. Potvrdí ju eliminačná diéta aspoň 8 týždňov, nie test z krvi ani zo srsti.",
    "id": "F6",
    "category": "Problémy",
@@ -6055,9 +6055,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: „Ak sa pes začne ošívať a škriabať“",
       "2026-12-09: Popis fotky labky: „býva výsledkom“",
-      "2026-12-09: „má rovnaké príznaky“ namiesto „vyzerá rovnako“",
-      "2026-12-09: Najčastejšie alergény: mäso spolu"
+      "2026-12-09: „má rovnaké príznaky“ namiesto „vyzerá rovnako“"
      ]
     },
     {
@@ -6318,7 +6318,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1101 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1104 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -6346,7 +6346,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako často spôsobuje svrbenie alergia na krmivo?",
      "kind": "main",
-     "words": 134,
+     "words": 137,
      "numbers": 6,
      "question": true,
      "firstBold": true,

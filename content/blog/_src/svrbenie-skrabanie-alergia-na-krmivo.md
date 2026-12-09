@@ -23,6 +23,7 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
+  - "2026-12-09: „Ak sa pes začne ošívať a škriabať“"
   - "2026-12-09: Popis fotky labky: „býva výsledkom“"
   - "2026-12-09: „má rovnaké príznaky“ namiesto „vyzerá rovnako“"
   - "2026-12-09: Najčastejšie alergény: mäso spolu"
@@ -66,7 +67,7 @@ Koľko psov má alergiu na krmivo:[^prevalencia]
 - 9–40 % zo psov, ktorých trápi svrbenie,
 - 9–50 % zo psov s atopiou.
 
-==Ak psa začalo svrbieť, nemeň hneď granule. Najprv ho ošetri proti blchám a zájdi s ním k veterinárovi.== Veterinár vylúči infekciu a parazity. Krmivo príde na rad až potom. Takéto poradie je vo veterinárnej praxi bežné.
+==Ak sa pes začne ošívať a škriabať, nemeň hneď granule. Najprv ho ošetri proti blchám a zájdi s ním k veterinárovi.== Veterinár vylúči infekciu a parazity. Krmivo príde na rad až potom. Takéto poradie je vo veterinárnej praxi bežné.
 
 Blchy pritom nemusíš vôbec vidieť. Pes, ktorý je alergický na uhryznutie blchou, si ich pri čistení často vyhryzie skôr, ako ich nájdeš.[^blchy]
 
