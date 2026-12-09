@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 13:41",
+ "built": "2026-12-09 13:43",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -6357,7 +6357,7 @@ window.GRANULA_POSTS = {
      "offers": 1
     },
     {
-     "title": "Ako rozlíšiš medzi alergiou na krmivo, alergiou na blchy a atopiou?",
+     "title": "Ako rozlíšiš alergiu na krmivo od alergie na blchy a atopie?",
      "kind": "main",
      "words": 138,
      "numbers": 1,
