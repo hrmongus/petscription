@@ -23,7 +23,7 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
-  - "2026-12-09: Hlavná fotka a detail labky (ilustrácie vygenerované AI, farba upravená)"
+  - "2026-12-09: Hlavná fotka, detail labky a test zo srsti (ilustrácie vygenerované AI, farba labiek upravená)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: ponuky podľa dotazníka (alergie), bez menovania našej receptúry pri zložení, štylistika, predstavenie zdrojov"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-20: Autorka MVDr. Marcela Glezgová"
@@ -133,7 +133,7 @@ Neznamená to, že hovädzie je samo osebe horšie. Psy ho jednoducho dlho a ča
 
 Testy zo srsti a slín, ktoré si môžeš objednať domov, dopadli ešte horšie. V štúdii z roku 2019 označili za „alergické“ aj vzorky umelej kožušiny a obyčajného fyziologického roztoku.[^srst] Ak ti niekto ponúka „test intolerancií“ zo srsti, peniaze radšej daj za návštevu veterinára.
 
-![Majiteľka drží v ruke obálku so vzorkou psej srsti a pozerá na výsledkový list s dlhým zoznamom potravín, pes sedí vedľa nej](placeholder "Testy zo srsti a slín označili za „alergickú“ aj umelú kožušinu.")
+![Žena sedí na gauči a so zamračeným výrazom číta list s výsledkom testu, v druhej ruke drží vrecúško so vzorkou bielej psej srsti. Westík sedí na koberci a pozerá na ňu.](img/blog/svrbenie-skrabanie-alergia-na-krmivo/test-srsti.webp "Testy zo srsti a slín označili za „alergickú“ aj umelú kožušinu. Ilustrácia vygenerovaná AI.")
 
 [^krv]: Mueller a Olivry, BMC Veterinary Research, 2017: presnosť krvných testov (IgE) bola u psov 58–87 %, pozitívny výsledok bol správny v 15–100 % prípadov. Smernice ICADA (Hensel a kol., 2015). Výnimkou je kožný náplasťový (patch) test: keď vyjde negatívny, pomôže veterinárovi vybrať surovinu na diétu.
 [^srst]: Bernstein a kol., Veterinary Dermatology, 2019. Z 35 vzoriek bolo 11 falošných (umelá kožušina, fyziologický roztok). Test vyhodnotil všetky ako pozitívne a pri opakovaní dával náhodné výsledky.

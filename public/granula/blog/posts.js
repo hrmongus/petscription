@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 12:47",
+ "built": "2026-12-09 12:53",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -6055,7 +6055,7 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
-      "2026-12-09: Hlavná fotka a detail labky (ilustrácie vygenerované AI, farba upravená)",
+      "2026-12-09: Hlavná fotka, detail labky a test zo srsti (ilustrácie vygenerované AI, farba labiek upravená)",
       "2026-12-09: Korektúra podľa kontrolného zoznamu: ponuky podľa dotazníka (alergie), bez menovania našej receptúry pri zložení, štylistika, predstavenie zdrojov",
       "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
      ]
@@ -6177,11 +6177,9 @@ window.GRANULA_POSTS = {
     {
      "id": "img-placeholder",
      "level": "error",
-     "ok": false,
+     "ok": true,
      "msg": "Zástupné obrázky sú nahradené skutočnými (pred publikovaním)",
-     "details": [
-      "obrázok: Majiteľka drží v ruke obálku so vzorkou psej srsti a pozerá na výsledkový list s dlhým zoznamom potravín, pes sedí vedľa nej"
-     ]
+     "details": []
     },
     {
      "id": "img-files",
