@@ -5,7 +5,7 @@ status: draft
 id: A2
 category: "Zloženie a suroviny"
 priority: P1
-description: "Uvarenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé."
+description: "Z uvarenej kukurice pes strávi viac ako 98 % škrobu. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé."
 author: marcela-glezgova
 hero: img/blog/je-kukurica-v-granulach-zla/hero.webp
 hero_alt: "Pes stojí v kuchyni pri miske s granulami a pozerá hore na linku, kde leží klas kukurice a miska kukuričnej krupice"
@@ -13,17 +13,18 @@ hero_caption: "Nerozhoduje samotné slovo kukurica na obale, ale jej forma, mno�
 published: 2026-11-18
 updated: 2026-12-09
 tldr: >
-  Kukurica sama psovi neškodí. Uvarenú dobre strávi, škrob z nej z viac ako 98 %.
+  Kukurica sama psovi neškodí. Z uvarenej kukurice pes strávi viac ako 98 % škrobu.
   Problém je, ako ju výrobcovia často používajú: ako lacnú náhradu mäsa. V mnohých
   granulách tvoria obilniny 30–60 % sušiny. Rozhoduje, či je v zložení pred mäsom, alebo
   za ním. Riziko je aj plesnivé zrno s jedom aflatoxínom.
 key_points:
-  - "Uvarenú kukuricu pes dobre strávi. Škrob z nej strávi z viac ako 98 %."
+  - "Z uvarenej kukurice pes strávi viac ako 98 % škrobu."
   - "Kukuričný glutén zvýši bielkoviny na obale, ale mäso nenahradí."
   - "V mnohých granulách tvoria obilniny 30–60 % sušiny. Rozhoduje, či je kukurica pred mäsom, alebo za ním."
   - "Plesnivá kukurica môže obsahovať aflatoxín. V USA po takom krmive zomrelo viac ako 110 zvierat."
   - "Najčastejší mýtus: kukurica je len lacná výplň. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
 changelog:
+  - "2026-12-09: Zrozumiteľnejšia veta o stráviteľnosti škrobu"
   - "2026-12-09: Prepracované podľa redakcie: hlavná pointa (kukurica ako lacná náhrada mäsa), nová sekcia o množstve kukurice, priamočiarejšia sekcia o bielkovinách, bez sekcie o alergii"
   - "2026-12-09: Záverečná kontrola: rada o čítaní zloženia aj pri granulách bez kukurice, poradie viet pri aflatoxíne, drobnosti"
   - "2026-12-09: Aflatoxín poškodzuje pečeň (prirodzenejšia formulácia)"
@@ -64,7 +65,7 @@ V mnohých krmivách tvoria obilniny 30–60 % sušiny.[^podiel] Kukurica je med
 
 **Kukurica sama výplňou nie je. Stáva sa ňou vtedy, keď ju výrobca použije namiesto mäsa.** Je lacnejšia ako mäso, a tak jej v granulách často býva viac než mäsa. Uvarenú kukuricu pes pritom dobre strávi a dostane z nej energiu. Surové zrno trávi zle. Pri výrobe granúl sa však kukurica varí pod tlakom, vďaka čomu pes škrob strávi.
 
-V dvoch štúdiách s granulami psy strávili škrob z kukurice z viac ako 98 %.[^stravitelnost] Rovnako dobre strávili aj škrob z ryže, jačmeňa či zemiakov. Kukurica navyše obsahuje kyselinu linolovú, vitamíny skupiny B, horčík, draslík a karotenoidy.[^tufts]
+V dvoch štúdiách s granulami psy strávili viac ako 98 % škrobu z kukurice.[^stravitelnost] Rovnako dobre strávili aj škrob z ryže, jačmeňa či zemiakov. Kukurica navyše obsahuje kyselinu linolovú, vitamíny skupiny B, horčík, draslík a karotenoidy.[^tufts]
 
 ==Dobre stráviteľná energia však nenahradí kvalitné bielkoviny z mäsa.== Granule s vysokým podielom škrobu majú navyše veľa energie. Pri nich si treba strážiť dávku, inak pes priberie.
 

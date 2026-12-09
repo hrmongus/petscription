@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 19:13",
+ "built": "2026-12-09 19:18",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -2526,8 +2526,8 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/je-kukurica-v-granulach-zla/hero.webp",
-   "words": 1270,
-   "description": "Uvarenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé.",
+   "words": 1268,
+   "description": "Z uvarenej kukurice pes strávi viac ako 98 % škrobu. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé.",
    "id": "A2",
    "category": "Zloženie a suroviny",
    "priority": "P1",
@@ -2562,7 +2562,7 @@ window.GRANULA_POSTS = {
      "id": "description",
      "level": "warn",
      "ok": true,
-     "msg": "Meta popis má 120–160 znakov (má 133)",
+     "msg": "Meta popis má 120–160 znakov (má 122)",
      "details": []
     },
     {
@@ -2594,23 +2594,23 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Zrozumiteľnejšia veta o stráviteľnosti škrobu",
       "2026-12-09: Prepracované podľa redakcie: hlavná pointa (kukurica ako lacná náhrada mäsa), nová sekcia o množstve kukurice, priamočiarejšia sekcia o bielkovinách, bez sekcie o alergii",
-      "2026-12-09: Záverečná kontrola: rada o čítaní zloženia aj pri granulách bez kukurice, poradie viet pri aflatoxíne, drobnosti",
-      "2026-12-09: Aflatoxín poškodzuje pečeň (prirodzenejšia formulácia)"
+      "2026-12-09: Záverečná kontrola: rada o čítaní zloženia aj pri granulách bez kukurice, poradie viet pri aflatoxíne, drobnosti"
      ]
     },
     {
      "id": "tldr",
      "level": "error",
      "ok": true,
-     "msg": "Krátka odpoveď (tldr) má 40–60 slov (má 52)",
+     "msg": "Krátka odpoveď (tldr) má 40–60 slov (má 51)",
      "details": []
     },
     {
      "id": "tldr-range",
      "level": "warn",
      "ok": true,
-     "msg": "Krátka odpoveď presne v rozsahu 40–60 slov (má 52)",
+     "msg": "Krátka odpoveď presne v rozsahu 40–60 slov (má 51)",
      "details": []
     },
     {
@@ -2857,7 +2857,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1270 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1268 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -2885,7 +2885,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Je kukurica v granulách len lacná výplň?",
      "kind": "main",
-     "words": 122,
+     "words": 121,
      "numbers": 1,
      "question": true,
      "firstBold": true,
