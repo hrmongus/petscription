@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 13:31",
+ "built": "2026-12-09 13:36",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -6055,9 +6055,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Zrozumiteľnejší nadpis sekcie o rozlíšení alergií",
       "2026-12-09: Prirodzenejšie vety o kombinácii alergie na krmivo a atopie",
-      "2026-12-09: „Ak sa pes začne ošívať a škriabať“",
-      "2026-12-09: Popis fotky labky: „býva výsledkom“"
+      "2026-12-09: „Ak sa pes začne ošívať a škriabať“"
      ]
     },
     {
@@ -6357,7 +6357,7 @@ window.GRANULA_POSTS = {
      "offers": 1
     },
     {
-     "title": "Ako rozlíšiš alergiu na krmivo od atopie a bĺch?",
+     "title": "Ako rozlíšiš alergiu na krmivo od alergie na peľ (atopie) alebo na blchy?",
      "kind": "main",
      "words": 138,
      "numbers": 1,
