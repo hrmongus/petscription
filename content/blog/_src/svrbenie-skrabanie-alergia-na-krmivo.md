@@ -23,6 +23,7 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
+  - "2026-12-09: „veľa ti napovie, v akom období a kde psa svrbí“"
   - "2026-12-09: Zrozumiteľnejší nadpis sekcie o rozlíšení alergií"
   - "2026-12-09: Prirodzenejšie vety o kombinácii alergie na krmivo a atopie"
   - "2026-12-09: „Ak sa pes začne ošívať a škriabať“"
@@ -87,7 +88,7 @@ odkaz: granule-na-mieru.html
 
 ## Ako rozlíšiš alergiu na krmivo od alergie na blchy a atopie?
 
-**Podľa kože to s istotou nerozlíšiš, ale napovie ti, kedy a kde psa svrbí.** Takto sa tri najčastejšie príčiny zvyčajne líšia:[^tabulka]
+**Podľa kože to s istotou nerozlíšiš, ale veľa ti napovie, v akom období a kde psa svrbí.** Takto sa tri najčastejšie príčiny zvyčajne líšia:[^tabulka]
 
 | | Alergia na krmivo | Atopia (peľ, roztoče) | Reakcia na uhryznutie blchou |
 | --- | --- | --- | --- |
