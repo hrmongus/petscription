@@ -8,7 +8,7 @@ priority: P1
 description: "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie. Potvrdí ju eliminačná diéta aspoň 8 týždňov, nie test z krvi ani zo srsti."
 author: marcela-glezgova
 hero: img/blog/svrbenie-skrabanie-alergia-na-krmivo/hero.webp
-hero_alt: "Westík leží v obývačke na koberci pri gauči a olizuje si prednú labku. Biela srsť na labke je od slín sfarbená do červenohneda."
+hero_alt: "Westík leží v obývačke na koberci pri gauči a olizuje si prednú labku. Biela srsť na labke je od slín sfarbená do hrdzavohneda."
 hero_caption: "Olizovanie labiek a škrabanie môže spôsobiť krmivo. Častejšie však za ním sú blchy alebo alergia na peľ a roztoče. Ilustrácia vygenerovaná AI."
 published: 2026-11-18
 updated: 2026-12-09
