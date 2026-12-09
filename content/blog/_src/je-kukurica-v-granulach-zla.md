@@ -15,8 +15,8 @@ updated: 2026-12-09
 tldr: >
   Kukurica sama psovi neškodí. Z uvarenej kukurice pes strávi viac ako 98 % škrobu.
   Problém je, ako ju výrobcovia často používajú: ako lacnú náhradu mäsa. V mnohých
-  granulách tvoria obilniny 30–60 % sušiny. Rozhoduje, či je v zložení pred mäsom, alebo
-  za ním. Riziko je aj plesnivé zrno s jedom aflatoxínom.
+  granulách tvoria obilniny 30–60 % sušiny. Rozhoduje, či je kukurica v zložení pred mäsom,
+  alebo za ním. Riziko je aj plesnivé zrno s jedom aflatoxínom.
 key_points:
   - "Z uvarenej kukurice pes strávi viac ako 98 % škrobu."
   - "Kukuričný glutén zvýši bielkoviny na obale, ale mäso nenahradí."
@@ -24,6 +24,7 @@ key_points:
   - "Plesnivá kukurica môže obsahovať aflatoxín. V USA po takom krmive zomrelo viac ako 110 zvierat."
   - "Najčastejší mýtus: kukurica je len lacná výplň. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
 changelog:
+  - "2026-12-09: Záverečná kontrola: presnejšie tvrdenia (časť mäsa, úbytok svalov), bez opakovaní"
   - "2026-12-09: Zrozumiteľnejšia veta o stráviteľnosti škrobu"
   - "2026-12-09: Prepracované podľa redakcie: hlavná pointa (kukurica ako lacná náhrada mäsa), nová sekcia o množstve kukurice, priamočiarejšia sekcia o bielkovinách, bez sekcie o alergii"
   - "2026-12-09: Záverečná kontrola: rada o čítaní zloženia aj pri granulách bez kukurice, poradie viet pri aflatoxíne, drobnosti"
@@ -63,7 +64,7 @@ V mnohých krmivách tvoria obilniny 30–60 % sušiny.[^podiel] Kukurica je med
 
 ## Je kukurica v granulách len lacná výplň?
 
-**Kukurica sama výplňou nie je. Stáva sa ňou vtedy, keď ju výrobca použije namiesto mäsa.** Je lacnejšia ako mäso, a tak jej v granulách často býva viac než mäsa. Uvarenú kukuricu pes pritom dobre strávi a dostane z nej energiu. Surové zrno trávi zle. Pri výrobe granúl sa však kukurica varí pod tlakom, vďaka čomu pes škrob strávi.
+**Kukurica sama výplňou nie je. Stáva sa ňou vtedy, keď ju výrobca použije namiesto mäsa.** Je lacnejšia ako mäso, a preto ju niektorí výrobcovia pridávajú namiesto časti mäsa. Pes ju pritom dobre strávi: surové zrno trávi zle, ale pri výrobe granúl sa kukurica varí pod tlakom.
 
 V dvoch štúdiách s granulami psy strávili viac ako 98 % škrobu z kukurice.[^stravitelnost] Rovnako dobre strávili aj škrob z ryže, jačmeňa či zemiakov. Kukurica navyše obsahuje kyselinu linolovú, vitamíny skupiny B, horčík, draslík a karotenoidy.[^tufts]
 
@@ -98,7 +99,7 @@ odkaz: granule-na-mieru.html
 
 Bielkovina sa skladá z aminokyselín. Niektoré si pes nevie vytvoriť sám a musí ich dostať v krmive. Mäso ich má všetky. Kukuričnej bielkovine chýba hlavne lyzín a tryptofán.
 
-Výrobcovia do granúl pridávajú kukuričný glutén, bielkovinu, ktorá ostane pri výrobe kukuričného škrobu. Zvýši percento bielkovín na obale, ale svaly z nej pes neudrží. V štúdii z roku 2003 strácali psy tým viac svalov, čím viac bielkovín v krmive pochádzalo z kukuričného gluténu namiesto kuracieho mäsa.[^svaly] Lyzínu v ňom nie je dosť pre psa v žiadnom veku.[^lyzin]
+Výrobcovia do granúl pridávajú kukuričný glutén, bielkovinu, ktorá ostane pri výrobe kukuričného škrobu. Zvýši percento bielkovín na obale, ale svaly si z nej pes udrží horšie. V štúdii z roku 2003 strácali psy tým viac svalov, čím viac bielkovín v krmive pochádzalo z kukuričného gluténu namiesto kuracieho mäsa.[^svaly] Lyzínu v ňom nie je dosť pre psa v žiadnom veku.[^lyzin]
 
 ==Rovnaké percento bielkovín na obale preto neznamená rovnako kvalitné bielkoviny.== Výrobca môže chýbajúce aminokyseliny doplniť, napríklad čistým lyzínom. Z obalu to však nevyčítaš.
 
@@ -158,7 +159,7 @@ V našich granulách kukurica nie je. Škrob v nich pochádza podľa receptúry 
 4. **Skladuj granule v suchu a v uzavretom balení.** V teple a vlhku rastú plesne. Granule, ktoré páchnu plesňou, vyhoď.
 5. **Sleduj psa, nielen obal.** Ak má pevnú stolicu, peknú srsť a stálu hmotnosť, kukurica mu pravdepodobne nevadí. Pri svrbení alebo opakovanej hnačke rieš s veterinárom celé zloženie, nielen kukuricu.
 
-==Aj pri granulách bez kukurice čítaj celé zloženie.== Môžu mať veľa iného škrobu alebo málo mäsa. Vždy preto čítaj celé zloženie.
+==Aj pri granulách bez kukurice čítaj celé zloženie.== Môžu mať veľa iného škrobu alebo málo mäsa.
 
 ## Časté otázky
 
@@ -175,7 +176,7 @@ V našich granulách kukurica nie je. Škrob v nich pochádza podľa receptúry 
 ## Zhrnutie
 
 - Kukurica sama psovi neškodí. Problém je, keď ju výrobca použije namiesto mäsa ako lacnú výplň.
-- Problém je, keď kukurica a kukuričný glutén nahrádzajú mäso. Glutén má málo lyzínu a tryptofánu.
+- Kukuričný glutén zvýši bielkoviny na obale, ale mäso nenahradí. Má málo lyzínu a tryptofánu.
 - Pevná hranica pre množstvo kukurice neexistuje. V poriadku je, keď je na prvom mieste mäso a kukurica až za ním.
 - Najväčšie riziko je aflatoxín z plesnivého zrna. Chráni pred ním kontrola u výrobcu a suché skladovanie doma.
 - Ďalší krok: vezmi balenie granúl svojho psa, pozri prvé tri zložky a spočítaj všetky kukuričné suroviny.
