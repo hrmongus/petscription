@@ -24,7 +24,7 @@ key_points:
   - "„Pravidlo 15 minút“ je praktický tip, nie veterinárna norma."
   - "Najčastejšia chyba: po odmietnutej miske dať psovi niečo lepšie. Tak sa naučí granule odmietať."
 changelog:
-  - "2026-12-09: Hlavná fotka, ovoniavanie granúl a prehliadka zubov (ilustrácie vygenerované AI)"
+  - "2026-12-09: Hlavná fotka, ovoniavanie granúl, prehliadka zubov a váženie dávky (ilustrácie vygenerované AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-24: „čulý“ nahradené prirodzenejšími slovami (správa sa normálne, aktívny)"
@@ -202,7 +202,7 @@ Prečo tip aj tak funguje:
 6. **Obmedz maškrty na 10 % energie.** Odváž dennú dávku granúl a maškrty z nej odpočítaj. Dohodni sa s rodinou, kto psovi čo dáva.
 7. **Sleduj váhu a stolicu.** Psa raz týždenne odváž. ==Ak drží váhu, je aktívny a má normálnu stolicu, je všetko v poriadku, aj keď občas vynechá jedlo.==
 
-![Majiteľ odváži dennú dávku granúl na kuchynskej váhe, vedľa stojí miska a malá kôpka maškŕt odložená bokom](placeholder "Maškrty odpočítaj z dennej dávky, aby pes prišiel k miske hladný.")
+![Majiteľ sype granule z veľkého balenia do misky na kuchynskej váhe, vedľa stojí tanierik s maškrtami odloženými bokom a z podlahy sa pozerá bígel](img/blog/preco-moj-pes-nechce-jest-nove-granule/vazenie.webp "Maškrty odpočítaj z dennej dávky, aby pes prišiel k miske hladný. Ilustrácia vygenerovaná AI.")
 
 [^ticho]: Petfoodology, Tufts University, 2017.
 
