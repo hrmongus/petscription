@@ -5,7 +5,7 @@ status: draft
 id: A2
 category: "Zloženie a suroviny"
 priority: P1
-description: "Varenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé."
+description: "Uvarenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé."
 author: marcela-glezgova
 hero: img/blog/je-kukurica-v-granulach-zla/hero.webp
 hero_alt: "Pes stojí v kuchyni pri miske s granulami a pozerá hore na linku, kde leží klas kukurice a miska kukuričnej krupice"
@@ -13,17 +13,18 @@ hero_caption: "Nerozhoduje samotné slovo kukurica na obale, ale jej forma, mno�
 published: 2026-11-18
 updated: 2026-12-09
 tldr: >
-  Kukurica v granulách psovi zvyčajne neškodí. Varenú kukuricu pes dobre strávi.
+  Kukurica v granulách psovi zvyčajne neškodí. Uvarenú kukuricu pes dobre strávi.
   Škrob z nej strávi z viac ako 98 %. Problém nastáva, keď kukurica v granulách nahrádza mäso. Riziko je aj plesnivé
   zrno, ktoré môže obsahovať jed aflatoxín. Alergia na kukuricu je zriedkavá: týka sa asi 4 % psov
   s alergiou na krmivo.
 key_points:
-  - "Varenú kukuricu pes dobre strávi. Škrob z nej strávi z viac ako 98 %."
+  - "Uvarenú kukuricu pes dobre strávi. Škrob z nej strávi z viac ako 98 %."
   - "Kukuričný glutén zvýši bielkoviny na obale, ale mäso nenahradí."
   - "Na kukuricu reagujú len 4 % psov s alergiou na krmivo. Na hovädzie 34 %."
   - "Plesnivá kukurica môže obsahovať aflatoxín. V USA po takom krmive zomrelo viac ako 110 zvierat."
   - "Najčastejší mýtus: kukurica je len lacná výplň. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
 changelog:
+  - "2026-12-09: Záverečná kontrola: rada o čítaní zloženia aj pri granulách bez kukurice, poradie viet pri aflatoxíne, drobnosti"
   - "2026-12-09: Aflatoxín poškodzuje pečeň (prirodzenejšia formulácia)"
   - "2026-12-09: „plnáč“ nahradené slovom „výplň“"
   - "2026-12-09: Hlavná fotka, formy kukurice a čítanie zloženia (ilustrácie vygenerované AI)"
@@ -114,7 +115,7 @@ Ryža | 2
 
 ^ Jeden pes môže reagovať na viacero surovín, preto je súčet vyšší ako 100 %.
 
-Kukurica patrí spolu s vajcami medzi menej časté spúšťače. Poradie čiastočne odráža, čo psy najčastejšie jedli. Alergia totiž vzniká na to, čo pes dostáva roky. ==Kukurica teda nie je bezpečná pre každého psa. Ako alergén je však oveľa zriedkavejšia ako mäso.==
+Kukurica patrí spolu s vajcami medzi menej časté alergény. Poradie čiastočne odráža, čo psy najčastejšie jedli. Alergia totiž vzniká na to, čo pes dostáva roky. ==Kukurica teda nie je bezpečná pre každého psa. Ako alergén je však oveľa zriedkavejšia ako mäso.==
 
 Ak psa trápi svrbenie alebo má často problémy s trávením, samotné vyradenie kukurice väčšinou nepomôže.[^zriedka] S istotou príčinu zistí len eliminačná diéta pod dohľadom veterinára. Vo veterinárnej praxi je to jediný spoľahlivý spôsob, ako alergiu na krmivo potvrdiť.
 
@@ -127,9 +128,9 @@ Ak psa trápi svrbenie alebo má často problémy s trávením, samotné vyraden
 
 V USA v rokoch 2020 a 2021 zomrelo po krmive s kontaminovanou kukuricou viac ako 110 zvierat. Ďalších viac ako 210 ochorelo.[^fda] V EÚ je pre aflatoxín v krmivách stanovený najvyšší povolený obsah.[^limit]
 
-Príznaky otravy aflatoxínom sú malátnosť, nechuť do jedla, zvracanie, hnačka a žltačka (žlté oči, ďasná alebo koža). Pečeň môže byť poškodená aj bez viditeľných príznakov. ==Ak pes po novom balení granúl prestane jesť, zvracia alebo mu zožltnú ďasná, choď hneď k veterinárovi.== Balenie si odlož aj s číslom šarže.
+Príznaky otravy aflatoxínom sú malátnosť, nechuť do jedla, zvracanie, hnačka a žltačka (žlté oči, ďasná alebo koža). Pečeň môže byť poškodená aj bez viditeľných príznakov. ==Ak pes po načatí nového balenia granúl prestane jesť, zvracia alebo mu zožltnú ďasná, choď hneď k veterinárovi.== Pri podozrení na otravu aflatoxínom veterinár kontroluje hlavne pečeňové hodnoty v krvi, preto s návštevou nečakaj. Balenie si odlož aj s číslom šarže.
 
-Riziko nie je v kukurici samotnej, ale v kvalite zrna a v tom, ako ho výrobca kontroluje. Pri podozrení na otravu aflatoxínom veterinár kontroluje hlavne pečeňové hodnoty v krvi, preto s návštevou nečakaj. Doma skladuj granule v suchu, v uzavretom pôvodnom balení. Ak sú vlhké, zapáchajú alebo majú povlak, nepoužívaj ich.
+Riziko nie je v kukurici samotnej, ale v kvalite zrna a v tom, ako ho výrobca kontroluje. Doma skladuj granule v suchu, v uzavretom pôvodnom balení. Ak sú vlhké, zapáchajú alebo majú povlak, nepoužívaj ich.
 
 [^fda]: FDA, 2021. Americký výrobca v decembri 2020 sťahoval krmivá po úmrtí najmenej 28 psov. V januári 2021 rozšíril sťahovanie na všetky krmivá s kukuricou z jedného svojho závodu. Čísla platia k 21. januáru 2021. Podľa FDA nie všetky prípady boli potvrdené ako otrava aflatoxínom a skutočný počet môže byť iný.
 [^limit]: Nariadenie Komisie (EÚ) č. 574/2011: aflatoxín B1 najviac 0,02 mg/kg v kŕmnych surovinách a 0,01 mg/kg v kompletných krmivách, pri vlhkosti 12 %. Aflatoxín tvorí pleseň *Aspergillus flavus*. Podľa prehľadu Leung a kol. (Journal of Agricultural and Food Chemistry, 2006) spôsobil aflatoxín u psov viacero hromadných otráv a v mnohých krajinách je jeho obsah v krmivách regulovaný.
@@ -140,7 +141,7 @@ Riziko nie je v kukurici samotnej, ale v kvalite zrna a v tom, ako ho výrobca k
 
 | Na obale | Čo to je | Na čo slúži v granulách | Na čo si dať pozor |
 | --- | --- | --- | --- |
-| Kukurica, mletá kukurica | celé zrno pomleté na múčku | energia zo škrobu, trochu vlákniny a kyselina linolová | či nie je v zložení pred mäsom; kvalita zrna (plesne) |
+| Kukurica, mletá kukurica | celé zrno pomleté na múku | energia zo škrobu, trochu vlákniny a kyselina linolová | či nie je v zložení pred mäsom; kvalita zrna (plesne) |
 | Kukuričná múka, krupica | zrno bez väčšiny obalu | energia zo škrobu | to isté ako pri mletej kukurici |
 | Kukuričný škrob | čistý škrob | energia, spája granulu | žiadne bielkoviny ani vláknina, len energia |
 | Kukuričný glutén (lepok) | koncentrovaná bielkovina z kukurice | zvýši percento bielkovín | málo lyzínu a tryptofánu; môže nahrádzať mäso |
@@ -163,7 +164,7 @@ V našich granulách kukurica nie je. Škrob v nich pochádza podľa receptúry 
 4. **Skladuj granule v suchu a v uzavretom balení.** V teple a vlhku rastú plesne. Granule, ktoré páchnu plesňou, vyhoď.
 5. **Sleduj psa, nielen obal.** Ak má pevnú stolicu, peknú srsť a stálu hmotnosť, kukurica mu pravdepodobne nevadí. Pri svrbení alebo opakovanej hnačke rieš s veterinárom celé zloženie, nielen kukuricu.
 
-==Granule bez kukurice nie sú automaticky lepšie.== Môžu mať veľa iného škrobu alebo málo mäsa. Vždy preto čítaj celé zloženie.
+==Aj pri granulách bez kukurice čítaj celé zloženie.== Môžu mať veľa iného škrobu alebo málo mäsa. Vždy preto čítaj celé zloženie.
 
 ## Časté otázky
 

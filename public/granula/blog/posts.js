@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 18:14",
+ "built": "2026-12-09 18:24",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -2526,8 +2526,8 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/je-kukurica-v-granulach-zla/hero.webp",
-   "words": 1290,
-   "description": "Varenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé.",
+   "words": 1292,
+   "description": "Uvarenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé.",
    "id": "A2",
    "category": "Zloženie a suroviny",
    "priority": "P1",
@@ -2562,7 +2562,7 @@ window.GRANULA_POSTS = {
      "id": "description",
      "level": "warn",
      "ok": true,
-     "msg": "Meta popis má 120–160 znakov (má 132)",
+     "msg": "Meta popis má 120–160 znakov (má 133)",
      "details": []
     },
     {
@@ -2594,9 +2594,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Záverečná kontrola: rada o čítaní zloženia aj pri granulách bez kukurice, poradie viet pri aflatoxíne, drobnosti",
       "2026-12-09: Aflatoxín poškodzuje pečeň (prirodzenejšia formulácia)",
-      "2026-12-09: „plnáč“ nahradené slovom „výplň“",
-      "2026-12-09: Hlavná fotka, formy kukurice a čítanie zloženia (ilustrácie vygenerované AI)"
+      "2026-12-09: „plnáč“ nahradené slovom „výplň“"
      ]
     },
     {
@@ -2857,7 +2857,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1290 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1292 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -2924,7 +2924,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Prečo je nebezpečná plesnivá kukurica?",
      "kind": "main",
-     "words": 168,
+     "words": 169,
      "numbers": 4,
      "question": true,
      "firstBold": true,
@@ -2950,7 +2950,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako posúdiš kukuricu v granulách svojho psa: 5 krokov",
      "kind": "main",
-     "words": 152,
+     "words": 153,
      "numbers": 1,
      "question": false,
      "firstBold": true,
