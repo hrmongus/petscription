@@ -43,6 +43,7 @@ Najväčší problém prvých konceptov (review 2026-11-18): text znel ako doslo
   - „nebol lepší ako náhoda“ → „výsledky boli náhodné“
   - „po jednej“ (suroviny) → „jednu po druhej“
   - „kuracie vajcia“ → „slepačie vajcia“
+  - „plnáč“ (preklad „filler“) → „výplň“, „lacná výplň“ (redakcia, 2026-12-09)
   - „čulý“, „inak čulý“ → „správa sa normálne“, „správa sa ako zvyčajne“ (keď ide o to, že pes nie je apatický); v tabuľkách a krátkych výpočtoch „aktívny“, prípadne „aktívny ako vždy“. Nezopakuj „normálne“ ani „zvyčajne“ v jednej vete. (redakcia, 2026-11-24)
   - „Zo všetkých psov u veterinára má kožnú alergiu na krmivo len 1 až 2 %, zo svrbiacich psov 9 až 40 %“ → nezrozumiteľné; rozdeľ: „Alergiu na krmivo má len 1–2 % psov, ktorých prinesú k veterinárovi. Medzi psami, ktorých trápi svrbenie, je to 9–40 %.“
 - **Správne slová:** labka → labky, labiek (nie „láp“). Pes → psy (nie „psi“ pri zvieratách, ak to nie je ustálené), nadpisy gramaticky: „Na aké krmivo sú psy najčastejšie alergické?“

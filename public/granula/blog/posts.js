@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 15:22",
+ "built": "2026-12-09 17:53",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -2526,7 +2526,7 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/je-kukurica-v-granulach-zla/hero.webp",
-   "words": 1289,
+   "words": 1288,
    "description": "Varenú kukuricu pes dobre strávi, škrob z nej z viac ako 98 %. Problém je, keď v granulách nahrádza mäso alebo keď je zrno plesnivé.",
    "id": "A2",
    "category": "Zloženie a suroviny",
@@ -2594,9 +2594,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: „plnáč“ nahradené slovom „výplň“",
       "2026-12-09: Hlavná fotka, formy kukurice a čítanie zloženia (ilustrácie vygenerované AI)",
-      "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika",
-      "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
+      "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika"
      ]
     },
     {
@@ -2857,7 +2857,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1289 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1288 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -2883,9 +2883,9 @@ window.GRANULA_POSTS = {
      "offers": 0
     },
     {
-     "title": "Je kukurica v granulách len lacný plnáč?",
+     "title": "Je kukurica v granulách len lacná výplň?",
      "kind": "main",
-     "words": 116,
+     "words": 115,
      "numbers": 1,
      "question": true,
      "firstBold": true,
@@ -5919,7 +5919,7 @@ window.GRANULA_POSTS = {
    "kind": "blog",
    "slug": "ryza-v-granulach-plnac-alebo-dobry-sacharid",
    "file": "content/blog/_src/ryza-v-granulach-plnac-alebo-dobry-sacharid.md",
-   "title": "Ryža v granulách: plnáč alebo dobrý sacharid?",
+   "title": "Ryža v granulách: lacná výplň alebo dobrý sacharid?",
    "status": "namet",
    "wanted": "namet",
    "example": false,

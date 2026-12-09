@@ -22,8 +22,9 @@ key_points:
   - "Kukuričný glutén zvýši bielkoviny na obale, ale mäso nenahradí."
   - "Na kukuricu reagujú len 4 % psov s alergiou na krmivo. Na hovädzie 34 %."
   - "Plesnivá kukurica môže obsahovať aflatoxín. V USA po takom krmive zomrelo viac ako 110 zvierat."
-  - "Najčastejší mýtus: kukurica je len plnáč. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
+  - "Najčastejší mýtus: kukurica je len lacná výplň. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
 changelog:
+  - "2026-12-09: „plnáč“ nahradené slovom „výplň“"
   - "2026-12-09: Hlavná fotka, formy kukurice a čítanie zloženia (ilustrácie vygenerované AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
@@ -56,13 +57,13 @@ V mnohých krmivách tvoria obilniny 30–60 % sušiny.[^podiel] Kukurica je med
 
 [^podiel]: Murray a kol., Journal of Animal Science, 1999.
 
-## Je kukurica v granulách len lacný plnáč?
+## Je kukurica v granulách len lacná výplň?
 
 **Nie. Uvarenú kukuricu pes dobre strávi a dostane z nej energiu.** Surové zrno pes trávi zle. Pri výrobe granúl sa však kukurica varí pod tlakom, vďaka čomu pes škrob strávi.
 
 V dvoch štúdiách s granulami psy strávili škrob z kukurice z viac ako 98 %.[^stravitelnost] Rovnako dobre strávili aj škrob z ryže, jačmeňa či zemiakov. Kukurica navyše obsahuje kyselinu linolovú, vitamíny skupiny B, horčík, draslík a karotenoidy.[^tufts]
 
-==O plnáči sa dá hovoriť až vtedy, keď kukurica a iné obilniny tvoria väčšinu granúl a mäso je v zložení až za nimi.== Dobre stráviteľná energia nenahradí kvalitné bielkoviny z mäsa. Granule s vysokým podielom škrobu majú navyše veľa energie. Pri nich si treba strážiť dávku, inak pes priberie.
+==Lacnou výplňou sa stáva až vtedy, keď kukurica a iné obilniny tvoria väčšinu granúl a mäso je v zložení až za nimi.== Dobre stráviteľná energia nenahradí kvalitné bielkoviny z mäsa. Granule s vysokým podielom škrobu majú navyše veľa energie. Pri nich si treba strážiť dávku, inak pes priberie.
 
 [^stravitelnost]: Murray a kol., Journal of Animal Science, 1999: granule so šiestimi druhmi múky (jačmenná, kukuričná, zemiaková, ryžová, ciroková a pšeničná). Škrob psy strávili z viac ako 99 %, bielkoviny najlepšie pri kukurici (87 %). Podľa autorov sa dá použiť ktorákoľvek z týchto múk bez zlého vplyvu na trávenie. Carciofi a kol., Journal of Animal Physiology and Animal Nutrition, 2008: 36 psov, šesť zdrojov škrobu, stráviteľnosť škrobu vo všetkých diétach nad 98 %. Kukurica a cirok mali celkovú stráviteľnosť nižšiu ako ryža a maniok, ale vyššiu ako hrach a šošovica. Kukurica, ryža a maniok zvýšili hladinu glukózy a inzulínu po jedle skôr ako strukoviny.
 [^tufts]: C. R. Heinze, veterinárna nutričná špecialistka, Tufts Petfoodology, 2023. Škrob z mletej kukurice a kukuričnej múky je podľa nej v štúdiách stráviteľný na 90–99 %.
