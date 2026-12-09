@@ -14,9 +14,9 @@ published: 2026-11-18
 updated: 2026-12-09
 tldr: >
   Zdravý pes nové granule najčastejšie odmieta, lebo je opatrný voči neznámemu jedlu.
-  Odborne sa to volá neofóbia. Druhou častou príčinou sú maškrty, ktoré ho naučili čakať
-  na niečo lepšie. V štúdii s 8 bíglami psy najviac váhali v prvý deň a do 8.–9. dňa
-  to prešlo. Ak pes neje nič viac ako 24 hodín, choď k veterinárovi.
+  Odborne sa to volá neofóbia. Druhým častým dôvodom sú maškrty. Pes sa naučí, že keď
+  granule nezje, dostane niečo chutnejšie. V štúdii s 8 bíglami psy najviac váhali v prvý deň
+  a do 8.–9. dňa to prešlo. Ak pes neje nič viac ako 24 hodín, choď k veterinárovi.
 key_points:
   - "Strach z nového jedla je najsilnejší v prvý deň. V štúdii prešiel do 8.–9. dňa."
   - "Maškrty a jedlo zo stola majú tvoriť najviac 10 % dennej energie. Inak pes nepríde k miske hladný."
@@ -24,6 +24,7 @@ key_points:
   - "„Pravidlo 15 minút“ je praktický tip, nie veterinárna norma."
   - "Najčastejšia chyba: po odmietnutej miske dať psovi niečo lepšie. Tak sa naučí granule odmietať."
 changelog:
+  - "2026-12-09: Zrozumiteľnejšia veta o maškrtách v sumári"
   - "2026-12-09: Jednoznačná rada v tabuľke pri zdravotnom probléme"
   - "2026-12-09: Prirodzenejší popis príznakov bolesti zubov a ďasien"
   - "2026-12-09: Hlavná fotka, ovoniavanie granúl, prehliadka zubov a váženie dávky (ilustrácie vygenerované AI)"

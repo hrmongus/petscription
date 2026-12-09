@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 11:38",
+ "built": "2026-12-09 11:45",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5362,7 +5362,7 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/preco-moj-pes-nechce-jest-nove-granule/hero.webp",
-   "words": 1572,
+   "words": 1575,
    "description": "Zdravý pes nové granule často odmieta zo strachu z neznámeho jedla. V štúdii to prešlo do 8–9 dní. Ak neje viac ako 24 hodín, patrí k veterinárovi.",
    "id": "F3",
    "category": "Problémy",
@@ -5430,23 +5430,23 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Zrozumiteľnejšia veta o maškrtách v sumári",
       "2026-12-09: Jednoznačná rada v tabuľke pri zdravotnom probléme",
-      "2026-12-09: Prirodzenejší popis príznakov bolesti zubov a ďasien",
-      "2026-12-09: Hlavná fotka, ovoniavanie granúl, prehliadka zubov a váženie dávky (ilustrácie vygenerované AI)"
+      "2026-12-09: Prirodzenejší popis príznakov bolesti zubov a ďasien"
      ]
     },
     {
      "id": "tldr",
      "level": "error",
      "ok": true,
-     "msg": "Krátka odpoveď (tldr) má 40–60 slov (má 58)",
+     "msg": "Krátka odpoveď (tldr) má 40–60 slov (má 61)",
      "details": []
     },
     {
      "id": "tldr-range",
      "level": "warn",
-     "ok": true,
-     "msg": "Krátka odpoveď presne v rozsahu 40–60 slov (má 58)",
+     "ok": false,
+     "msg": "Krátka odpoveď presne v rozsahu 40–60 slov (má 61)",
      "details": []
     },
     {
@@ -5694,7 +5694,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1572 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1575 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
