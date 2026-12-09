@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 15:18",
+ "built": "2026-12-09 15:20",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -2594,7 +2594,7 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
-      "2026-12-09: Hlavná fotka (ilustrácia vygenerovaná AI)",
+      "2026-12-09: Hlavná fotka a formy kukurice (ilustrácie vygenerované AI)",
       "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika",
       "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
      ]
@@ -2719,7 +2719,6 @@ window.GRANULA_POSTS = {
      "ok": false,
      "msg": "Zástupné obrázky sú nahradené skutočnými (pred publikovaním)",
      "details": [
-      "obrázok: Na stole vedľa seba celý klas kukurice, kukuričné zrná, kukuričná múka a hrsť granúl",
       "obrázok: Majiteľka v kuchyni drží balenie granúl a pozorne číta zloženie na zadnej strane, pes sedí pri jej nohách"
      ]
     },

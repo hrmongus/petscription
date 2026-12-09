@@ -24,7 +24,7 @@ key_points:
   - "Plesnivá kukurica môže obsahovať aflatoxín. V USA po takom krmive zomrelo viac ako 110 zvierat."
   - "Najčastejší mýtus: kukurica je len plnáč. Problém je, keď nahrádza mäso alebo keď je zle skladovaná."
 changelog:
-  - "2026-12-09: Hlavná fotka (ilustrácia vygenerovaná AI)"
+  - "2026-12-09: Hlavná fotka a formy kukurice (ilustrácie vygenerované AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: vecné spresnenia (štúdia na kohútoch, prvé miesto v zložení), jednotné „sú alergické“, štylistika"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-24: Zdroje pri prvej zmienke predstavené (kto to je a prečo mu veriť)"
@@ -52,7 +52,7 @@ cta_button: "Nájdi granule pre svojho psa"
 
 V mnohých krmivách tvoria obilniny 30–60 % sušiny.[^podiel] Kukurica je medzi nimi častá. Je dostupná a granule z nej dobre držia tvar. ==Nerozhoduje teda, či je kukurica v granulách, ale v akej forme, v akom množstve a v akej kvalite.==
 
-![Na stole vedľa seba celý klas kukurice, kukuričné zrná, kukuričná múka a hrsť granúl](placeholder "Kukurica sa do granúl dostáva v rôznych formách: ako mleté zrno, múka, škrob či glutén.")
+![Na kuchynskej linke leží klas kukurice, kôpka sušených kukuričných zŕn, miska kukuričnej krupice a hrsť granúl](img/blog/je-kukurica-v-granulach-zla/formy.webp "Kukurica sa do granúl dostáva v rôznych formách: ako mleté zrno, múka, škrob či glutén. Ilustrácia vygenerovaná AI.")
 
 [^podiel]: Murray a kol., Journal of Animal Science, 1999.
 
