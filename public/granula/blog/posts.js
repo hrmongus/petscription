@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 10:34",
+ "built": "2026-12-09 10:43",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5430,7 +5430,7 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
-      "2026-12-09: Hlavná fotka (ilustrácia vygenerovaná AI)",
+      "2026-12-09: Hlavná fotka a fotka ovoniavania granúl (ilustrácie vygenerované AI)",
       "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm",
       "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
      ]
@@ -5556,7 +5556,6 @@ window.GRANULA_POSTS = {
      "ok": false,
      "msg": "Zástupné obrázky sú nahradené skutočnými (pred publikovaním)",
      "details": [
-      "obrázok: Pes opatrne ovoniava jednu granulu na dlani majiteľa, telo trochu vzadu, uši nastražené; detailný záber",
       "obrázok: Veterinárka pri prehliadke pozerá psovi do papule na zuby a ďasná, pes sedí na vyšetrovacom stole",
       "obrázok: Majiteľ odváži dennú dávku granúl na kuchynskej váhe, vedľa stojí miska a malá kôpka maškŕt odložená bokom"
      ]

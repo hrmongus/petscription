@@ -24,7 +24,7 @@ key_points:
   - "„Pravidlo 15 minút“ je praktický tip, nie veterinárna norma."
   - "Najčastejšia chyba: po odmietnutej miske dať psovi niečo lepšie. Tak sa naučí granule odmietať."
 changelog:
-  - "2026-12-09: Hlavná fotka (ilustrácia vygenerovaná AI)"
+  - "2026-12-09: Hlavná fotka a fotka ovoniavania granúl (ilustrácie vygenerované AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-24: „čulý“ nahradené prirodzenejšími slovami (správa sa normálne, aktívny)"
@@ -51,7 +51,7 @@ cta_button: "Spočítaj dávku pre svojho psa"
 
 ==Neofóbia nie je vyberavosť. Pes s neofóbiou nové granule po pár dňoch prijme. Vyberavý pes čaká, či nedostane niečo lepšie.==
 
-![Pes opatrne ovoniava jednu granulu na dlani majiteľa, telo trochu vzadu, uši nastražené; detailný záber](placeholder "Pes s neofóbiou nové jedlo najprv ovoniava a skúša, až potom ho zje.")
+![Majiteľ kľačí v kuchyni a podáva bíglovi na dlani niekoľko granúl, bígel ich opatrne ovoniava](img/blog/preco-moj-pes-nechce-jest-nove-granule/dlan.webp "Pes s neofóbiou nové jedlo najprv ovoniava a skúša, až potom ho zje. Ilustrácia vygenerovaná AI.")
 
 [^watson]: Watson a kol., Animals, 2023 (prehľad štúdií). Opak neofóbie sa volá neofília, záľuba v novom jedle.
 
