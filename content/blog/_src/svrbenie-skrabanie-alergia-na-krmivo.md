@@ -23,6 +23,7 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
+  - "2026-12-09: Jasnejšie vety o granulách s jedným druhom mäsa a o veterinárnej diéte"
   - "2026-12-09: „Psy sú najčastejšie alergické na…“ namiesto „Psom najčastejšie vadí…“"
   - "2026-12-09: „spôsobuje skôr krmivo“ namiesto „ukazuje skôr na“"
   - "2026-12-09: „veľa ti napovie, v akom období a kde psa svrbí“"
@@ -166,7 +167,7 @@ Testy zo srsti a slín, ktoré si môžeš objednať domov, dopadli ešte horši
 
 ## Pomôžu granule s jedným druhom mäsa?
 
-**Pri potvrdenej alergii áno, ak neobsahujú mäso, ktoré psovi vadí. Na zistenie alergie však nestačia.** Pri diagnóze potrebuješ istotu, že pes nedostáva nič iné. Bežné krmivo ju nedá. V štúdiách sa v časti krmív našli aj suroviny, ktoré na obale neboli.[^obal]
+**Pri potvrdenej alergii áno, ak neobsahujú mäso, ktoré psovi vadí. Na zistenie alergie však nestačia.** Na diagnózu sa používa špeciálna veterinárna diéta, ktorá trvá aspoň 8 týždňov.[^dlzka] Pri nej má veterinár istotu, že pes nedostáva nič iné. Granule s jedným druhom mäsa majú zmysel až potom, keď vieš, čo psovi vadí.
 
 Granule s jedným druhom mäsa majú zmysel, keď:
 
@@ -176,9 +177,8 @@ Granule s jedným druhom mäsa majú zmysel, keď:
 
 Jeden druh mäsa ešte neznamená, že v granulách nie je nič iné zo zvierat. Aj granule s jedným druhom mäsa môžu obsahovať tuk alebo kolagén z iného zvieraťa. ==Pri potvrdenej alergii preto ukáž veterinárovi celé zloženie, nielen názov na balení.==
 
-Psovi alergickému na hovädzie nepomôžu ani granule, ktoré majú len hovädzie.
+Pri výbere granúl s jedným druhom mäsa sa pozri, ktoré mäso to je. Ak je pes alergický na hovädzie, musíš mu vybrať granule s iným mäsom, ktoré pes ešte nejedol. Skontroluj aj ostatné živočíšne suroviny v zložení, napríklad tuk či kolagén.
 
-[^obal]: Olivry a Mueller, BMC Veterinary Research, 2018: nezhodu medzi zložením a obalom našli v 33–83 % krmív s „novými“ alebo „obmedzenými“ surovinami. Nie je známe, či také stopy u alergických psov vyvolajú reakciu.
 
 ## Časté otázky
 

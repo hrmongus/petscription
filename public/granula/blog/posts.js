@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 14:01",
+ "built": "2026-12-09 14:40",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5987,7 +5987,7 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/svrbenie-skrabanie-alergia-na-krmivo/hero.webp",
-   "words": 1112,
+   "words": 1152,
    "description": "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie. Potvrdí ju eliminačná diéta aspoň 8 týždňov, nie test z krvi ani zo srsti.",
    "id": "F6",
    "category": "Problémy",
@@ -6055,9 +6055,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Jasnejšie vety o granulách s jedným druhom mäsa a o veterinárnej diéte",
       "2026-12-09: „Psy sú najčastejšie alergické na…“ namiesto „Psom najčastejšie vadí…“",
-      "2026-12-09: „spôsobuje skôr krmivo“ namiesto „ukazuje skôr na“",
-      "2026-12-09: „veľa ti napovie, v akom období a kde psa svrbí“"
+      "2026-12-09: „spôsobuje skôr krmivo“ namiesto „ukazuje skôr na“"
      ]
     },
     {
@@ -6276,7 +6276,7 @@ window.GRANULA_POSTS = {
      "id": "atomic",
      "level": "info",
      "ok": true,
-     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 10)",
+     "msg": "Atomické fakty: vety so 6–20 slovami a číslom (má 11)",
      "details": []
     },
     {
@@ -6318,7 +6318,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1112 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1152 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -6411,8 +6411,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Pomôžu granule s jedným druhom mäsa?",
      "kind": "main",
-     "words": 131,
-     "numbers": 0,
+     "words": 171,
+     "numbers": 1,
      "question": true,
      "firstBold": true,
      "table": false,
