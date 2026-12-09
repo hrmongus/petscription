@@ -19,10 +19,11 @@ tldr: >
   Testy z krvi, slín ani srsti to neodhalia.
 key_points:
   - "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie."
-  - "Psom najčastejšie vadí hovädzie, mliečne výrobky, kuracie a pšenica."
+  - "Psom najčastejšie vadí hovädzie a kuracie mäso, mliečne výrobky a pšenica."
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
+  - "2026-12-09: Najčastejšie alergény: mäso spolu"
   - "2026-12-09: Prirodzenejší slovosled v popise hlavnej fotky"
   - "2026-12-09: Hlavná fotka, detail labky a test zo srsti (ilustrácie vygenerované AI, farba labiek upravená)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: ponuky podľa dotazníka (alergie), bez menovania našej receptúry pri zložení, štylistika, predstavenie zdrojov"
@@ -97,7 +98,7 @@ odkaz: granule-na-mieru.html
 
 ## Na aké krmivo sú psy najčastejšie alergické?
 
-**Psom najčastejšie vadí hovädzie mäso, mliečne výrobky, kuracie mäso a pšenica.**[^alergeny]
+**Psom najčastejšie vadí hovädzie a kuracie mäso, mliečne výrobky a pšenica.**[^alergeny]
 
 ::: graf
 nazov: Koľko psov s alergiou na krmivo reagovalo na danú surovinu
