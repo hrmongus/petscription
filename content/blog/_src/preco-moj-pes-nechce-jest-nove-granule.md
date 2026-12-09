@@ -7,9 +7,9 @@ category: "Problémy"
 priority: P1
 description: "Zdravý pes nové granule často odmieta zo strachu z neznámeho jedla. V štúdii to prešlo do 8–9 dní. Ak neje viac ako 24 hodín, patrí k veterinárovi."
 author: marcela-glezgova
-hero: placeholder
-hero_alt: "Dospelý pes strednej veľkosti stojí nad plnou miskou nových granúl, ovoniava ich, ale neje; v pozadí kuchyňa, prirodzené denné svetlo"
-hero_caption: "Zdravý pes pri novom krmive často najprv len ovoniava a váha. Najmä v prvý deň je to bežné."
+hero: img/blog/preco-moj-pes-nechce-jest-nove-granule/hero.webp
+hero_alt: "Bígel v modernej kuchyni ovoniava misku s novými granulami. Misky stoja na podložke pri stene, vedľa je miska s vodou a na kraji fotky nohy majiteľa."
+hero_caption: "Zdravý pes pri novom krmive často najprv len ovoniava a váha. Najmä v prvý deň je to bežné. Ilustrácia vygenerovaná AI."
 published: 2026-11-18
 updated: 2026-12-09
 tldr: >
@@ -24,6 +24,7 @@ key_points:
   - "„Pravidlo 15 minút“ je praktický tip, nie veterinárna norma."
   - "Najčastejšia chyba: po odmietnutej miske dať psovi niečo lepšie. Tak sa naučí granule odmietať."
 changelog:
+  - "2026-12-09: Hlavná fotka (ilustrácia vygenerovaná AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-24: „čulý“ nahradené prirodzenejšími slovami (správa sa normálne, aktívny)"

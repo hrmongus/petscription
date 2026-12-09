@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 09:14",
+ "built": "2026-12-09 10:34",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5361,7 +5361,7 @@ window.GRANULA_POSTS = {
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
-   "hero": "placeholder",
+   "hero": "img/blog/preco-moj-pes-nechce-jest-nove-granule/hero.webp",
    "words": 1568,
    "description": "Zdravý pes nové granule často odmieta zo strachu z neznámeho jedla. V štúdii to prešlo do 8–9 dní. Ak neje viac ako 24 hodín, patrí k veterinárovi.",
    "id": "F3",
@@ -5430,9 +5430,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Hlavná fotka (ilustrácia vygenerovaná AI)",
       "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm",
-      "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)",
-      "2026-11-24: „čulý“ nahradené prirodzenejšími slovami (správa sa normálne, aktívny)"
+      "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
      ]
     },
     {
@@ -5556,7 +5556,6 @@ window.GRANULA_POSTS = {
      "ok": false,
      "msg": "Zástupné obrázky sú nahradené skutočnými (pred publikovaním)",
      "details": [
-      "hero: Dospelý pes strednej veľkosti stojí nad plnou miskou nových granúl, ovoniava ich, ale neje; v pozadí kuchyňa, prirodzené denné svetlo",
       "obrázok: Pes opatrne ovoniava jednu granulu na dlani majiteľa, telo trochu vzadu, uši nastražené; detailný záber",
       "obrázok: Veterinárka pri prehliadke pozerá psovi do papule na zuby a ďasná, pes sedí na vyšetrovacom stole",
       "obrázok: Majiteľ odváži dennú dávku granúl na kuchynskej váhe, vedľa stojí miska a malá kôpka maškŕt odložená bokom"
