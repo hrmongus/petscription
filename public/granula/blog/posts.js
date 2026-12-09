@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 13:08",
+ "built": "2026-12-09 13:10",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -6055,9 +6055,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Popis fotky labky: „býva výsledkom“",
       "2026-12-09: „má rovnaké príznaky“ namiesto „vyzerá rovnako“",
-      "2026-12-09: Najčastejšie alergény: mäso spolu",
-      "2026-12-09: Prirodzenejší slovosled v popise hlavnej fotky"
+      "2026-12-09: Najčastejšie alergény: mäso spolu"
      ]
     },
     {

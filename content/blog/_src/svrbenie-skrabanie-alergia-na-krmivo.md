@@ -23,6 +23,7 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
+  - "2026-12-09: Popis fotky labky: „býva výsledkom“"
   - "2026-12-09: „má rovnaké príznaky“ namiesto „vyzerá rovnako“"
   - "2026-12-09: Najčastejšie alergény: mäso spolu"
   - "2026-12-09: Prirodzenejší slovosled v popise hlavnej fotky"
@@ -53,7 +54,7 @@ cta_button: "Nájdi granule pre svojho psa"
 
 Nepleť si ju s intoleranciou. Pri intolerancii imunita nereaguje a pes má skôr problémy s trávením. ==Svrbenie z krmiva má rovnaké príznaky ako svrbenie z inej alergie, takže ich doma nerozlíšiš.==
 
-![Ruka drží prednú labku westíka, ktorý leží na koberci. Biela srsť na labkách je od častého olizovania sfarbená do svetlohneda.](img/blog/svrbenie-skrabanie-alergia-na-krmivo/labka.webp "Hnedastá srsť medzi prstami býva stopa po častom olizovaní labiek. Ilustrácia vygenerovaná AI.")
+![Ruka drží prednú labku westíka, ktorý leží na koberci. Biela srsť na labkách je od častého olizovania sfarbená do svetlohneda.](img/blog/svrbenie-skrabanie-alergia-na-krmivo/labka.webp "Hnedastá srsť medzi prstami býva výsledkom častého olizovania labiek. Ilustrácia vygenerovaná AI.")
 
 ## Ako často spôsobuje svrbenie alergia na krmivo?
 
