@@ -99,7 +99,7 @@ odkaz: granule-na-mieru.html
 | Ako sa potvrdí | eliminačná diéta aspoň 8 týždňov | veterinár vylúči ostatné príčiny | zlepšenie po dôslednej ochrane proti blchám |
 | Čo nepomôže | test z krvi, slín alebo srsti | zmena krmiva | zmena krmiva |
 
-==Svrbenie pri koreni chvosta spôsobujú skôr blchy. Svrbenie labiek, uší a papule počas celého roka, najmä s mäkšou stolicou, spôsobuje skôr krmivo.== S istotou to potvrdí až eliminačná diéta.
+==Svrbenie pri koreni chvosta spôsobujú pravdepodobne blchy. Svrbenie labiek, uší a papule počas celého roka, najmä s mäkšou stolicou, bude skôr z krmiva.== S istotou to potvrdí až eliminačná diéta.
 
 [^tabulka]: Podľa smerníc ICADA (Hensel a kol., 2015) a MSD Veterinary Manual (2026). Smernice uvádzajú, že alergiu na krmivo a atopiu niekedy nedokáže od seba odlíšiť ani veterinár.
 

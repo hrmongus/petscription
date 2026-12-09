@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 13:52",
+ "built": "2026-12-09 13:54",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5987,7 +5987,7 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/svrbenie-skrabanie-alergia-na-krmivo/hero.webp",
-   "words": 1109,
+   "words": 1110,
    "description": "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie. Potvrdí ju eliminačná diéta aspoň 8 týždňov, nie test z krvi ani zo srsti.",
    "id": "F6",
    "category": "Problémy",
@@ -6318,7 +6318,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1109 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1110 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -6359,7 +6359,7 @@ window.GRANULA_POSTS = {
     {
      "title": "Ako rozlíšiš alergiu na krmivo od alergie na blchy a atopie?",
      "kind": "main",
-     "words": 140,
+     "words": 141,
      "numbers": 1,
      "question": true,
      "firstBold": true,
