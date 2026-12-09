@@ -23,6 +23,7 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
+  - "2026-12-09: Prirodzenejšie vety o kombinácii alergie na krmivo a atopie"
   - "2026-12-09: „Ak sa pes začne ošívať a škriabať“"
   - "2026-12-09: Popis fotky labky: „býva výsledkom“"
   - "2026-12-09: „má rovnaké príznaky“ namiesto „vyzerá rovnako“"
@@ -71,7 +72,7 @@ Koľko psov má alergiu na krmivo:[^prevalencia]
 
 Blchy pritom nemusíš vôbec vidieť. Pes, ktorý je alergický na uhryznutie blchou, si ich pri čistení často vyhryzie skôr, ako ich nájdeš.[^blchy]
 
-Alergia na krmivo a atopia sa môžu aj kombinovať. Pes môže reagovať na hovädzie aj na peľ. Zmena krmiva mu potom pomôže len čiastočne.
+Pes môže mať aj obe alergie naraz, napríklad na hovädzie mäso aj na peľ. Vtedy mu zmena krmiva uľaví len čiastočne.
 
 [^prevalencia]: Prehľad štúdií Olivry a Mueller, BMC Veterinary Research, 2017. Rozpätia sú široké, lebo štúdie skúmali rôzne skupiny psov. Medzi psami s akýmkoľvek kožným ochorením to bolo 0–24 %.
 [^blchy]: MSD Veterinary Manual, 2026. Podľa neho je alergia na uhryznutie blchou najčastejšie kožné ochorenie psov na juhu USA. Údaj pre Slovensko nemáme.
