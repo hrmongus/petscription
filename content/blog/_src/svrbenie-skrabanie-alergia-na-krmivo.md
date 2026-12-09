@@ -23,7 +23,6 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
-  - "2026-12-09: Text ponuky: granule, ktoré nežiaducu surovinu neobsahujú"
   - "2026-12-09: Prirodzenejšie vety o kombinácii alergie na krmivo a atopie"
   - "2026-12-09: „Ak sa pes začne ošívať a škriabať“"
   - "2026-12-09: Popis fotky labky: „býva výsledkom“"
@@ -80,7 +79,7 @@ Pes môže mať naraz alergiu na krmivo aj alergiu na peľ a roztoče, napríkla
 
 ::: ponuka
 nadpis: Už vieš, ktoré mäso tvojmu psovi nesedí?
-text: Povedz nám, na čo je tvoj pes alergický. Vyberieme granule, ktoré nežiaducu surovinu neobsahujú, a dennú dávku spočítame na gramy.
+text: Povedz nám, na čo je tvoj pes alergický. Vyberieme granule bez tejto suroviny a dennú dávku spočítame na gramy.
 tlacidlo: Nájdi granule pre svojho psa
 odkaz: granule-na-mieru.html
 :::
