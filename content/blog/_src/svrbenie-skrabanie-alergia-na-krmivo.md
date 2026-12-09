@@ -7,9 +7,9 @@ category: "Problémy"
 priority: P1
 description: "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie. Potvrdí ju eliminačná diéta aspoň 8 týždňov, nie test z krvi ani zo srsti."
 author: marcela-glezgova
-hero: placeholder
-hero_alt: "Pes strednej veľkosti leží na koberci v obývačke a olizuje si prednú labku, medzi prstami je vidieť začervenanú kožu a srsť sfarbenú do hneda od slín"
-hero_caption: "Olizovanie labiek a škrabanie môže spôsobiť krmivo. Častejšie však za ním sú blchy alebo alergia na peľ a roztoče."
+hero: img/blog/svrbenie-skrabanie-alergia-na-krmivo/hero.webp
+hero_alt: "Westík leží v obývačke na koberci pri gauči a olizuje si prednú labku. Biela srsť na labke je od slín sfarbená do červenohneda."
+hero_caption: "Olizovanie labiek a škrabanie môže spôsobiť krmivo. Častejšie však za ním sú blchy alebo alergia na peľ a roztoče. Ilustrácia vygenerovaná AI."
 published: 2026-11-18
 updated: 2026-12-09
 tldr: >
@@ -23,6 +23,7 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
+  - "2026-12-09: Hlavná fotka (ilustrácia vygenerovaná AI)"
   - "2026-12-09: Korektúra podľa kontrolného zoznamu: ponuky podľa dotazníka (alergie), bez menovania našej receptúry pri zložení, štylistika, predstavenie zdrojov"
   - "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
   - "2026-11-20: Autorka MVDr. Marcela Glezgová"

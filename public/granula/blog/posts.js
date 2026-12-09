@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 12:08",
+ "built": "2026-12-09 12:22",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5986,7 +5986,7 @@ window.GRANULA_POSTS = {
    "author": "MVDr. Marcela Glezgová",
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
-   "hero": "placeholder",
+   "hero": "img/blog/svrbenie-skrabanie-alergia-na-krmivo/hero.webp",
    "words": 1100,
    "description": "Alergiu na krmivo má len 9–40 % psov, ktorých trápi svrbenie. Potvrdí ju eliminačná diéta aspoň 8 týždňov, nie test z krvi ani zo srsti.",
    "id": "F6",
@@ -6055,9 +6055,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Hlavná fotka (ilustrácia vygenerovaná AI)",
       "2026-12-09: Korektúra podľa kontrolného zoznamu: ponuky podľa dotazníka (alergie), bez menovania našej receptúry pri zložení, štylistika, predstavenie zdrojov",
-      "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)",
-      "2026-11-20: Autorka MVDr. Marcela Glezgová"
+      "2026-11-24: Hinty z veterinárnej praxe (len všeobecné, podložené zdrojmi)"
      ]
     },
     {
@@ -6180,7 +6180,6 @@ window.GRANULA_POSTS = {
      "ok": false,
      "msg": "Zástupné obrázky sú nahradené skutočnými (pred publikovaním)",
      "details": [
-      "hero: Pes strednej veľkosti leží na koberci v obývačke a olizuje si prednú labku, medzi prstami je vidieť začervenanú kožu a srsť sfarbenú do hneda od slín",
       "obrázok: Detail prednej labky psa s červenou kožou medzi prstami a hnedastým sfarbením srsti od olizovania, labku drží ruka majiteľa",
       "obrázok: Majiteľka drží v ruke obálku so vzorkou psej srsti a pozerá na výsledkový list s dlhým zoznamom potravín, pes sedí vedľa nej"
      ]
