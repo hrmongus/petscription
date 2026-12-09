@@ -85,7 +85,7 @@ tlacidlo: Nájdi granule pre svojho psa
 odkaz: granule-na-mieru.html
 :::
 
-## Ako rozlíšiš alergiu na krmivo od alergie na peľ (atopie) alebo na blchy?
+## Ako rozlíšiš alergiu na krmivo od alergie na blchy a atopie?
 
 **Podľa kože to s istotou nerozlíšiš, ale napovie ti, kedy a kde psa svrbí.** Takto sa tri najčastejšie príčiny zvyčajne líšia:[^tabulka]
 
