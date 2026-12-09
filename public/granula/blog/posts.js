@@ -22,7 +22,7 @@ window.GRANULA_POSTS = {
    ]
   }
  ],
- "built": "2026-12-09 11:26",
+ "built": "2026-12-09 11:38",
  "base": "https://www.granula.sk",
  "problems": [],
  "posts": [
@@ -5362,7 +5362,7 @@ window.GRANULA_POSTS = {
    "authorId": "marcela-glezgova",
    "authorPhoto": "img/autori/marcela-glezgova.webp",
    "hero": "img/blog/preco-moj-pes-nechce-jest-nove-granule/hero.webp",
-   "words": 1576,
+   "words": 1572,
    "description": "Zdravý pes nové granule často odmieta zo strachu z neznámeho jedla. V štúdii to prešlo do 8–9 dní. Ak neje viac ako 24 hodín, patrí k veterinárovi.",
    "id": "F3",
    "category": "Problémy",
@@ -5430,9 +5430,9 @@ window.GRANULA_POSTS = {
      "ok": true,
      "msg": "Viditeľný changelog: prvý záznam má dátum aktualizácie",
      "details": [
+      "2026-12-09: Jednoznačná rada v tabuľke pri zdravotnom probléme",
       "2026-12-09: Prirodzenejší popis príznakov bolesti zubov a ďasien",
-      "2026-12-09: Hlavná fotka, ovoniavanie granúl, prehliadka zubov a váženie dávky (ilustrácie vygenerované AI)",
-      "2026-12-09: Korektúra podľa kontrolného zoznamu: prechod 2–3 týždne s odkazom, štylistika, graf kalórií z maškŕt, zmienka o granulách bez umelých aróm"
+      "2026-12-09: Hlavná fotka, ovoniavanie granúl, prehliadka zubov a váženie dávky (ilustrácie vygenerované AI)"
      ]
     },
     {
@@ -5694,7 +5694,7 @@ window.GRANULA_POSTS = {
      "id": "length",
      "level": "info",
      "ok": true,
-     "msg": "Dĺžka článku: 1576 slov (dĺžka nerozhoduje, hustota áno)",
+     "msg": "Dĺžka článku: 1572 slov (dĺžka nerozhoduje, hustota áno)",
      "details": []
     },
     {
@@ -5774,8 +5774,8 @@ window.GRANULA_POSTS = {
     {
      "title": "Neofóbia vs. naučená vyberavosť vs. zdravotný problém: porovnanie",
      "kind": "main",
-     "words": 192,
-     "numbers": 4,
+     "words": 188,
+     "numbers": 3,
      "question": false,
      "firstBold": true,
      "table": true,
