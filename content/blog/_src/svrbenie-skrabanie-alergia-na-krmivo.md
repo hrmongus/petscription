@@ -23,6 +23,7 @@ key_points:
   - "Eliminačná diéta trvá aspoň 8 týždňov. Kratšia nemusí nič ukázať."
   - "Najčastejší omyl: test zo srsti. V štúdii označil za „alergickú“ aj umelú kožušinu."
 changelog:
+  - "2026-12-09: Prirodzenejšia odpoveď v otázke, ako rýchlo sa svrbenie zlepší"
   - "2026-12-09: Jasnejšie vety o granulách s jedným druhom mäsa a o veterinárnej diéte"
   - "2026-12-09: „Psy sú najčastejšie alergické na…“ namiesto „Psom najčastejšie vadí…“"
   - "2026-12-09: „spôsobuje skôr krmivo“ namiesto „ukazuje skôr na“"
@@ -182,7 +183,7 @@ Pri výbere granúl s jedným druhom mäsa sa pozri, ktoré mäso to je. Ak je p
 
 ## Časté otázky
 
-**Ako rýchlo sa svrbenie po zmene krmiva zlepší?** Nie za pár dní. Polovici alergických psov sa výrazne uľaví okolo 3. týždňa diéty a celé zlepšenie trvá 5–8 týždňov.
+**Ako rýchlo sa svrbenie po zmene krmiva zlepší?** Rátaj skôr s týždňami ako s dňami. Polovici alergických psov sa výrazne uľaví okolo 3. týždňa diéty a celé zlepšenie trvá 5–8 týždňov.
 
 **Môže pes dostať alergiu na krmivo, ktoré jedol roky?** Áno. Alergia vzniká práve na bielkovinu, ktorú pes už pozná, preto sa často týka krmiva, ktoré pes dostáva roky.
 
