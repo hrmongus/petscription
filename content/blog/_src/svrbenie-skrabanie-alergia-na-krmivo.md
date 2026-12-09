@@ -127,7 +127,7 @@ Ryby | 2
 Ryža | 2
 :::
 
-^ Jeden pes môže reagovať na viac surovín, preto je súčet vyšší ako 100 %.
+^ Jeden pes môže reagovať na viacero surovín, preto je súčet vyšší ako 100 %.
 
 Neznamená to, že hovädzie je samo osebe horšie. Psy ho jednoducho dlho a často jedia a alergia vzniká na to, čo pes už pozná. Jahňacie bolo kedysi „nové“ mäso. Dnes vadí 5 % alergických psov.
 
