@@ -136,8 +136,8 @@ neposielajú** a čísla karty sa po odoslaní mažú.
 1. **Výživa.** Energiu (FEDIAF), hranice veku a veľkosti a pravidlá výberu má potvrdiť
    veterinár. Bežný pes je pri „Hovädzie s ryžou“ 0 až +7 % od dávkovacej tabuľky
    výrobcu (sekcia 6 na kontrolnej stránke); tabuľky ostatných receptúr chýbajú.
-2. **Jeleň & králik s batátmi.** Chýba cena, popis vhodnosti, popol, vláknina,
-   vlhkosť, minerály, vitamíny a stopové prvky. Vhodnosť je zatiaľ predpoklad.
+2. **Jeleň & králik s batátmi.** Analytické zložky, minerály, vitamíny a stopové prvky dodal
+   výrobca 12/2026. Chýba cena, popis vhodnosti a veľkosť granuly; vhodnosť je zatiaľ predpoklad.
 3. **Ceny.** Jednotné pre všetky receptúry (`PARAMS.bagPrices`): 4 kg 35 €, 9 kg 75 €
    (−5 % za kg), 2 × 9 kg 140 € (−11 % za kg). Ceny €/kg bez DPH z podkladov výrobcu
    ostávajú v katalógu len ako informácia. Predplatné (doručenie každých X dní podľa veľkosti balenia, 3 dni pred minutím) dáva navyše −10 %; ďalšia možnosť je jednorazový nákup.

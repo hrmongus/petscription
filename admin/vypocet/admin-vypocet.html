@@ -147,8 +147,8 @@ code{font-size:12px;background:var(--m);padding:1px 4px}
       <h2 style="margin-top:18px">Energia krmiva a dávka pre každý produkt</h2>
       <p class="lead2">Metabolizovateľná energia (ME) podľa rovnice NRC 2006, ktorú odporúča FEDIAF. Bezdusíkaté látky (BNLV) = 100 − bielkoviny − tuk − popol − vláknina − vlhkosť. GE = 5,7·B + 9,4·T + 4,1·(BNLV + vláknina). Stráviteľnosť % = 91,2 − 1,43 · vláknina v sušine. ME = GE · stráviteľnosť − 1,04·B. Dávka = energia psa / ME.</p>
       <div class="scroll" id="o-me"></div></section>
-    <section class="panel"><h2>6 · Kontrola voči dávkovacej tabuľke výrobcu (Hovädzie s ryžou)</h2>
-      <p class="lead2">Jediná dávkovacia tabuľka v podkladoch. Model počíta pre aktuálne odpovede, len s hmotnosťou z tabuľky. „Implikovaný násobok“ = koľko × RER zodpovedá dávke výrobcu pri našej ME. Tabuľka zodpovedá ~84–90 kcal × kg^0,75, teda nízkej aktivite podľa FEDIAF.</p>
+    <section class="panel"><h2>6 · Kontrola voči dávkovacím tabuľkám výrobcu</h2>
+      <p class="lead2">Najprv pôvodná tabuľka Hovädzie s ryžou, pod ňou tabuľky výrobcu z 12/2026 (Feda Puppy = Hovädzie, morka & jahňa; Duncho = Morka, hus & kačica; Jahňacie; Jeleň & králik). Model počíta pre aktuálne odpovede, len s hmotnosťou z tabuľky. „Implikovaný násobok“ = koľko × RER zodpovedá dávke výrobcu pri našej ME. Tabuľka zodpovedá ~84–90 kcal × kg^0,75, teda nízkej aktivite podľa FEDIAF.</p>
       <div class="scroll" id="o-maker"></div></section>
     <section class="panel"><h2>7 · Vrecia a ceny</h2><div class="scroll" id="o-bags"></div></section>
     <section class="panel"><h2>8 · Poznámky k zameraniu</h2><p class="lead2">Tieto voľby výber ani dávku nemenia, len informujú.</p><div id="o-notes"></div></section>
@@ -164,7 +164,7 @@ code{font-size:12px;background:var(--m);padding:1px 4px}
     <section class="panel cat"><h2>10 · Katalóg produktov</h2><div id="o-cat"></div></section>
     <section class="panel"><h2>11 · Predpoklady a otvorené otázky</h2>
       <ol class="list">
-        <li><b>Jeleň & králik s batátmi</b>: výrobca neposlal popis vhodnosti, cenu, popol, vlákninu, vlhkosť, vápnik, fosfor, vitamíny ani stopové prvky. Vhodnosť je PREDPOKLAD (dospelí a seniori, nie šteňatá; pri nadváhe a pankrease vyhráva, lebo má najmenej tuku – 12&nbsp;%). Energia počíta s popolom 7&nbsp;%, vlákninou 3&nbsp;% a vlhkosťou 8&nbsp;%.</li>
+        <li><b>Jeleň & králik s batátmi</b>: analytické zložky, vápnik, fosfor, vitamíny a stopové prvky dodal výrobca 12/2026 (popol 7,5&nbsp;%, vláknina 3,5&nbsp;%; ME podľa NRC 2006 = deklarovaná 3&nbsp;596 kcal/kg). Chýba cena, popis vhodnosti a veľkosť granuly; vhodnosť je PREDPOKLAD (dospelí a seniori, nie šteňatá; pri nadváhe a pankrease vyhráva, lebo má najmenej tuku – 12&nbsp;%).</li>
         <li><b>Zloženie Jeleň & králik</b>: podklady uvádzajú dve verzie (s ryžou 15&nbsp;% a batátmi 8&nbsp;%, alebo bez ryže s batátmi 23&nbsp;%). Obal ukazuje 23&nbsp;% batátov, preto je v katalógu verzia bez ryže.</li>
         <li><b>Dávka vs. výrobca</b> (od 12/2026, <code>NAVRH-DAVKA.md</code>): energia psa podľa FEDIAF 2025 (dospelý kcal × kg^0,75 podľa pohybu, šteňa podľa rastovej rovnice, gravidita podľa tab. VII-8b) namiesto násobkov WSAVA. Mierne aktívny kastrovaný pes je pri Hovädzom s ryžou 0 až +7&nbsp;% od tabuľky výrobcu (5 kg +14&nbsp;%), predtým +24 až +43&nbsp;%. Tabuľku výrobcu máme len pre jednu receptúru.</li>
         <li><b>Ceny</b>: v podkladoch sú ceny „€/kg bez DPH“. Nie je jasné, či sú predajné alebo nákupné. Web ich zatiaľ zobrazuje ako predajné × (1 + DPH 23&nbsp;%), bez marže. Zľavy predplatného (−10 / −20&nbsp;%) sú z pôvodného návrhu.</li>
@@ -368,6 +368,20 @@ code{font-size:12px;background:var(--m);padding:1px 4px}
       }).join("") + "</table>" +
       '<p style="font-size:13px;margin-top:10px">Kalibrácia, pri ktorej by model v priemere sedel s tabuľkou (pri aktuálnych odpovediach): <b>' +
       fmt(P.calibration * ratios.reduce(function (s, x) { return s + x; }, 0) / ratios.length, 2) + "</b>. Tabuľka výrobcu nerozlišuje aktivitu, kastráciu ani vek.</p>";
+
+    // 6b nové dávkovacie tabuľky výrobcu (12/2026): g/deň a energia výrobcu v kcal × kg^0,75 pri jeho deklarovanej ME
+    $("o-maker").innerHTML += E.PRODUCTS.filter(function (q) { return q.makerDosing; }).map(function (q) {
+      var me = E.metabolizable(q), md = q.makerDosing, puppyCols = md.cols.length > 3 ? 2 : 0;
+      return "<h3 style=\"margin:18px 0 6px\">" + esc(q.name) + " — ME výrobcu " + fmt(q.meDeclared, 0) + " kcal/kg, NRC 2006 " + fmt(me.me * 10, 0) +
+        " kcal/kg</h3><table><tr><th class=n>Hmotnosť</th>" + md.cols.map(function (c, i) { return "<th class=n>" + esc(c) + (i >= md.cols.length - puppyCols ? "*" : "") + "</th>"; }).join("") +
+        "<th class=n>Model g (aktuálne odpovede)</th><th class=n>Model kcal × kg^0,75</th></tr>" +
+        md.rows.map(function (row) {
+          var rr = E.compute(Object.assign({}, a, { kg: row[0] }), override), mg = rr.doses.filter(function (x) { return x.product.id === q.id; })[0];
+          return "<tr><td class=n>" + row[0] + " kg</td>" + row.slice(1).map(function (g) {
+            return "<td class=n>" + (g == null ? "—" : g + " g <span class=miss>(" + fmt(g * q.meDeclared / 1000 / Math.pow(row[0], 0.75), 0) + ")</span>") + "</td>";
+          }).join("") + "<td class=n>" + mg.grams + "</td><td class=n>" + fmt(rr.energy.kcal / Math.pow(row[0], 0.75), 0) + "</td></tr>";
+        }).join("") + "</table>";
+    }).join("") + '<p style="font-size:13px;margin-top:10px">V zátvorke = energia výrobcu v kcal × kg^0,75. FEDIAF 2025: menej než 1 h pohybu 95, 1–3 h 110 / 125, pracovné psy 150–175. * Stĺpce šteniat výrobca počíta z <i>odhadovanej dospelej</i> hmotnosti (≈ 3,0 a 2,0 × RER dospelej hmotnosti), model z aktuálnej hmotnosti šteňaťa (FEDIAF).</p>';
 
     // 7 vrecia
     $("o-bags").innerHTML = !p ? "—" : "<table><tr><th>Vrece</th><th class=n>Výdrž</th><th class=n>Cena s DPH</th><th class=n>Predplatné</th><th class=n>€/deň (mesačne)</th><th class=n>Ďalšie vrece</th></tr>" +

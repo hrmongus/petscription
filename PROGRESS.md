@@ -40,6 +40,7 @@ Projekt 7 (analytika): `PROGRESS-P7.md`.
 - [ ] Stripe účet vedený na Spark Link, s. r. o.
 - [ ] Zmazať staré branche (Carbone Company)
 - [x] **Denná dávka (7. 12.):** energia psa podľa FEDIAF 2025 (SPEC §10.40, `NAVRH-DAVKA.md`), testy v `lib/engine-server.test.ts`. ⚠️ Zostáva: potvrdiť rovnicu pre šteňatá (FEDIAF namiesto NRC), blogový článok o nadváhe (náhľad) opisuje starý výpočet 1,0 × RER, potvrdenie veterinárom.
+- [ ] **Podklady výrobcu 11. 12. (SPEC §10.41):** doplnené do engine; rozhodnúť ME na etiketách (Duncho, Jahňacie podľa Atwatera), dávkovanie šteniat na etiketách, prípadne „super aktívny“. Výrobca žiada na etiketách: glukozamín zo „Nutričných doplnkových látok“ do zloženia, „hrubý/hrubá“ pri analytických zložkách.
 - [ ] Záverečná bezpečnostná kontrola: kľúče v histórii gitu, webhooky (podpis, idempotencia), RLS
 
 ---

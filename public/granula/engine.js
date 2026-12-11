@@ -200,10 +200,15 @@
       kibbleMm: 6, monoprotein: false, glucosamine: 600, chondroitin: 800,
       pricePerKgExVat: 2.60,
       highlights: [["krava", "Hovädzie", 33], ["morka", "Morka", 15], ["jahna", "Jahňa", 5], ["ryza", "Ryža", 15]],
-      suitability: "Multiproteín (hovädzie, morčacie a jahňacie), superprémiová, malá granula cca 6 mm, zvýšený chondroitín a glukozamín. Vhodné aj ako štartér pre šteňatá všetkých plemien – cca do 9. týždňa, následne vhodné pre šteňatá malých a stredných plemien. Pre malé plemená vhodné aj v dospelosti a seniornom veku (pokiaľ nemá pes problémy s pankreasom a obezitu).",
+      suitability: "Multiproteín (hovädzie, morčacie a jahňacie), superprémiová, malá granula cca 6 mm, zvýšený chondroitín a glukozamín. Vhodné aj ako štartér pre šteňatá všetkých plemien – cca do 9. týždňa, pre gravidné a dojčiace feny malých a stredných plemien, následne pre šteňatá malých a stredných plemien. Pre malé plemená vhodné aj v dospelosti a seniornom veku (pokiaľ nemá pes problémy s pankreasom a obezitu). Nie je vhodné pre šteňatá a dospelé psy veľkých a obrích plemien.",
       composition: "33 % hovädzie mäso (20 % sušené hovädzie mäso, 13 % čerstvo spracované hovädzie mäso), hovädzí a bravčový tuk (prírodné tokoferoly a zdroj vitamínu E), 15 % morčacie mäso, 15 % ryža, 13 % zelenina (zemiakové vločky, mrkva, petržlen, zelený špenát), 5 % jahňacie mäso, sušené jablká, repná vláknina, pivovarské kvasnice, kolagén, lososový olej, ľanové semienka, humínové látky, hliva ustricová, tanín (výťažok z jedlého gaštana).",
       additives: "Vit. A (3a672a) 11 200 m. j., vit. D3 (3a671) 1 100 m. j., vit. E (alfa-tokoferol) (3a700) 500 m. j., niacínamid (3a315) 50 mg, pantotenan vápenatý (3a841) 15 mg, vit. B1 (3a821) 4 mg, vit. B2 (3a825i) 8 mg, cholínchlorid (3a890) 500 mg, biotín (3a880) 1 mg, kyselina listová (3a316) 1 mg.",
       trace: "Meď – Cu (síran meďnatý pentahydrát) (3b405) 10 mg, mangán – Mn (oxid manganatý) (3b502) 64 mg, železo – Fe (síran železnatý monohydrát) (3b103) 210 mg, zinok – Zn (oxid zinočnatý) (3b603) 180 mg, jód – I (jodid draselný) (3b201) 3 mg, selén – Se (seleničitan sodný) (3b801) 0,25 mg, glukozamín 600 mg/kg, chondroitín 800 mg/kg.",
+      // podklady výrobcu 12/2026 („Feda Puppy 30/20“): deklarovaná ME (kcal/kg) a dávkovanie (g/deň).
+      // Stĺpce šteniat výrobca indexuje odhadovanou dospelou hmotnosťou; pri 10 a 20 kg sú „do 4 mes.“ a „od 4 mes.“ zrejme prehodené.
+      meDeclared: 3980,
+      makerDosing: { cols: ["nízka aktivita", "bežná aktivita", "vysoká aktivita", "šteňa do 4 mes.", "šteňa od 4 mes."],
+        rows: [[5, 80, 92, 109, 176, 118], [10, 130, 155, 185, 200, 300], [20, 220, 260, 310, 330, 500], [30, 300, 350, 420, null, null], [40, 380, 440, 520, null, null], [50, 440, 520, 614, null, null]] },
       missing: []
     },
     {
@@ -221,6 +226,10 @@
       composition: "Čerstvo spracované morčacie mäso v sušenom stave 25 %, sušené husacie mäso 15 %, sušená tekvica 15 %, ryža 13 %, kačací a bravčový tuk (prírodné tokoferoly, zdroj vitamínu E), sušené kačacie mäso 8 %, kuracia pečeň 3 %, lososový olej 3 %, konopná múka 2 %, sušené celé vajcia 2 %, sušené jablká, maliny, ľanové výlisky, bovinný kolagén, pestrec mariánsky, hliva ustricová, humínové látky, pivovarnícke kvasnice, yucca schidigera, petržlenová vňať, rozmarín, chondroitín 800 mg/kg, glukozamín 600 mg/kg, omega-3 a omega-6 mastné kyseliny.",
       additives: "Vit. A (3a672a) 11 200 m. j., vit. D3 (3a671) 1 100 m. j., vit. E (alfa-tokoferol) (3a700) 500 m. j., niacínamid (3a315) 50 mg, pantotenan vápenatý (3a841) 15 mg, vit. B1 (3a821) 4 mg, vit. B2 (3a825i) 8 mg, cholínchlorid (3a890) 500 mg, biotín (3a880) 1 mg, kyselina listová (3a316) 1 mg.",
       trace: "Meď – Cu (síran meďnatý pentahydrát) (3b405) 10 mg, mangán – Mn (oxid manganatý) (3b502) 64 mg, železo – Fe (síran železnatý monohydrát) (3b103) 210 mg, zinok – Zn (oxid zinočnatý) (3b603) 180 mg, jód – I (jodid draselný) (3b201) 3 mg, selén – Se (seleničitan sodný) (3b801) 0,25 mg.",
+      // podklady výrobcu 12/2026 („Duncho superpremium“); ME výrobcu = Atwater, podľa NRC 2006 (FEDIAF) vychádza 3 909
+      meDeclared: 3712,
+      makerDosing: { cols: ["nízka aktivita", "bežná aktivita", "vysoká aktivita / šteňa veľkého plemena", "šteňa stredného plemena do 4 mes.", "šteňa stredného plemena od 4 mes."],
+        rows: [[5, 80, 100, 125, 190, 160], [10, 140, 170, 212, 320, 260], [20, 230, 280, 360, 530, 440], [30, 314, 380, 480, 720, 600], [40, 390, 480, 600, 900, 750], [50, 460, 560, 700, 1060, 880]] },
       missing: []
     },
     {
@@ -253,10 +262,14 @@
       kibbleMm: null, monoprotein: true, glucosamine: 350, chondroitin: null,
       pricePerKgExVat: 2.80,
       highlights: [["jahna", "Jahňa", 51], ["bataty", "Batáty", 19], ["cucoriedky", "Čučoriedky", 4], ["jablko", "Jablká", 3]],
-      suitability: "Monoproteín, vhodné pre dospelé psy všetkých plemien, pre šteňatá veľkých a obrích plemien. Pre psy s potravinovými intoleranciami.",
+      suitability: "Monoproteín, vhodné pre dospelé psy všetkých plemien, pre šteňatá stredných, veľkých a obrích plemien. Pre psy s potravinovými intoleranciami.",
       composition: "Čerstvo spracované jahňacie mäso v sušenom stave 51 %, batáty 19 %, jahňací tuk a bravčový tuk (prírodné tokoferoly, zdroj vit. E), sušená zelenina 10 % (mrkva, repa, špenát), čučoriedky 4 %, jablká 3 %, konopná múka 2 %, pivovarnícke kvasnice, bovinný kolagén, humínové látky, tanín (výťažok z jedlého gaštana), pestrec mariánsky, petržlenová vňať, yucca schidigera.",
       additives: "Vit. A (3a672a) 11 200 m. j., vit. D3 (3a671) 1 100 m. j., vit. E (alfa-tokoferol) (3a700) 250 m. j., vit. B1 (3a821) 4 mg, vit. B2 (3a825i) 8 mg, cholínchlorid (3a890) 500 mg, niacínamid (3a315) 50 mg, pantotenan vápenatý (3a841) 15 mg, kyselina listová (3a316) 1 mg.",
       trace: "Železo – Fe (síran železnatý monohydrát) (3b103) 210 mg, zinok – Zn (oxid zinočnatý) (3b603) 190 mg, mangán – Mn (oxid manganatý) (3b502) 64 mg, meď – Cu (síran meďnatý pentahydrát) (3b405) 10 mg, jód – I (jodid draselný) (3b201) 3 mg, selén – Se (seleničitan sodný) (3b801) 0,12 mg, glukozamín 350 mg.",
+      // podklady výrobcu 12/2026 („Jahňacie s batátmi 26/16“); ME výrobcu = Atwater, podľa NRC 2006 (FEDIAF) vychádza 3 872
+      meDeclared: 3695,
+      makerDosing: { cols: ["nízka aktivita / kastrát / obézny", "bežná aktivita", "vysoká aktivita", "šteňa do 4 mes.", "šteňa od 4 mes."],
+        rows: [[5, 90, 100, 130, 190, 130], [10, 150, 170, 210, 320, 210], [20, 250, 290, 360, 530, 360], [30, 340, 380, 490, 720, 490], [40, 420, 480, 600, 900, 600], [50, 499, 570, 700, 1070, 700]] },
       missing: ["veľkosť granuly"]
     },
     {
@@ -266,16 +279,20 @@
       name: "Jeleň & králik s batátmi",
       img: "img/produkty/jelen-kralik-s-batatmi.webp",
       bg: "#000000",
-      // popol, vláknina a vlhkosť NIE SÚ v podkladoch — dočasne prevzaté z podobných receptúr
-      protein: 24, fat: 12, ash: 7, fiber: 3, moisture: 8, calcium: null, phosphorus: null,
-      kibbleMm: null, monoprotein: false, glucosamine: null, chondroitin: null,
+      // analytické zložky z podkladov výrobcu 12/2026 („Receptúra na mieru“); ME podľa NRC 2006 = deklarovaná 3 596
+      protein: 24, fat: 12, ash: 7.5, fiber: 3.5, moisture: 8, calcium: 1.7, phosphorus: 0.9,
+      kibbleMm: null, monoprotein: false, glucosamine: 350, chondroitin: null,
       pricePerKgExVat: null,
       highlights: [["jelen", "Jeleň", 35], ["kralik", "Králik", 15], ["bataty", "Batáty", 23], ["cucoriedky", "Čučoriedky", 3]],
       suitability: "",
       composition: "Čerstvo spracované jelenie mäso v sušenom stave 35 %, batáty 23 %, čerstvo spracované králičie mäso v sušenom stave 15 %, jelení loj a bravčový tuk (prírodné tokoferoly, zdroj vit. E), sušená zelenina 7 % (mrkva, petržlen, zelený špenát), čučoriedky 3 %, repná vláknina 2 %, pivovarnícke kvasnice, bovinný kolagén, konopná múka, humac natur (humínové látky), tanín (výťažok z jedlého gaštana), pestrec mariánsky, fenikel, sušený plod šípky, harmanček.",
-      additives: "",
-      trace: "",
-      missing: ["cena", "popis vhodnosti", "popol, vláknina, vlhkosť (pre výpočet energie použité 7 / 3 / 8 %)", "vápnik a fosfor", "nutričné doplnkové látky", "stopové prvky", "veľkosť granuly"]
+      additives: "Vit. A (3a672a) 11 200 m. j., vit. D3 (3a671) 1 100 m. j., vit. E (alfa-tokoferol) (3a700) 250 m. j., vit. B1 (3a821) 4 mg, vit. B2 (3a825i) 8 mg, cholínchlorid (3a890) 500 mg, niacínamid (3a315) 50 mg, pantotenan vápenatý (3a841) 15 mg, kyselina listová (3a316) 1 mg.",
+      trace: "Železo – Fe (síran železnatý monohydrát) (3b103) 210 mg, zinok – Zn (oxid zinočnatý) (3b603) 180 mg, mangán – Mn (oxid manganatý) (3b502) 64 mg, meď – Cu (síran meďnatý pentahydrát) (3b405) 10 mg, jód – I (jodid draselný) (3b201) 3 mg, selén – Se (seleničitan sodný) (3b801) 0,12 mg, glukozamín 350 mg.",
+      meDeclared: 3596,
+      // výrobca dáva pre túto receptúru len rozpätie dennej dávky (g/deň), bez rozlíšenia aktivity
+      makerDosing: { cols: ["denná dávka od", "denná dávka do"],
+        rows: [[5, 75, 100], [10, 150, 200], [20, 250, 300], [30, 350, 400], [40, 450, 500], [50, 550, 600]] },
+      missing: ["cena", "popis vhodnosti", "veľkosť granuly"]
     }
   ];
 
@@ -367,7 +384,8 @@
         fitFor: [
           c("štartér pre šteňatá všetkých plemien do 9. týždňa", d.stage === "starter"),
           c("šteňa malého alebo stredného plemena", d.stage === "puppy" && d.smallMid),
-          c("dospelý alebo senior malého plemena", (d.stage === "adult" || d.stage === "senior") && d.small)
+          c("dospelý alebo senior malého plemena", (d.stage === "adult" || d.stage === "senior") && d.small),
+          c("gravidná fena malého alebo stredného plemena", !!d.pregnant && d.smallMid)
         ],
         unfitFor: [
           c("dospelý/senior s problémami s pankreasom", !d.isPuppy && d.pancreas),
@@ -403,7 +421,7 @@
       return {
         fitFor: [
           c("dospelý pes (všetky plemená; senior sa ráta ako dospelý)", d.stage === "adult" || d.stage === "senior"),
-          c("šteňa veľkého alebo obrieho plemena", d.isPuppy && d.largeGiant)
+          c("šteňa stredného, veľkého alebo obrieho plemena", d.isPuppy && (d.size === "stredne" || d.largeGiant))
         ],
         unfitFor: []
       };
@@ -447,7 +465,7 @@
       prefer: function () { return ["hovadzie-morka-jahna"]; },
       why: "je to šteňa do 9. týždňa a tieto granule sú štartér pre šteňatá všetkých plemien" },
     { id: "R2", strict: true, label: "Gravidná fena", when: function (d) { return !!d.pregnant; },
-      prefer: function () { return ["hovadzie"]; },
+      prefer: function () { return ["hovadzie", "hovadzie-morka-jahna"]; },
       why: "výrobca ich odporúča pre gravidné feny" },
     { id: "R3", strict: true, label: "Nadváha alebo pankreas → najnižší tuk spomedzi vhodných", when: function (d) { return d.obese || d.pancreas; },
       prefer: function () { return PRODUCTS.slice().sort(function (x, y) { return x.fat - y.fat; }).map(function (p) { return p.id; }); },
